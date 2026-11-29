@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-11-28T23:52:26.399420+00:00",
+  "generated_at_utc": "2026-11-29T05:39:32.454601+00:00",
   "window_days": 8,
   "summary": {
     "verified": 0,
     "unverified": 0,
     "missing_near_kickoff": 0,
-    "pending": 23
+    "pending": 24
   },
   "games": [
     {
@@ -188,6 +188,14 @@
       "game_id": "2026_13_BUF_NE",
       "week": 13,
       "kickoff_utc": "2026-12-06T21:25:00+00:00",
+      "status": "pending",
+      "official_inactives_verified": false,
+      "source_url": null
+    },
+    {
+      "game_id": "2026_13_HOU_PIT",
+      "week": 13,
+      "kickoff_utc": "2026-12-07T01:20:00+00:00",
       "status": "pending",
       "official_inactives_verified": false,
       "source_url": null
