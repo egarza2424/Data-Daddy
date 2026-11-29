@@ -1,14 +1,20 @@
 player_id,player_name,position,team,status,source,week
 13302,Adam Randall,RB,BAL,OUT,"Sleeper (preliminary, not NFL-verified)",12
 12517,Colston Loveland,TE,CHI,OUT,"Sleeper (preliminary, not NFL-verified)",12
+13418,Robert Henry Jr.,RB,WAS,OUT,"Sleeper (preliminary, not NFL-verified)",12
+11610,Malik Washington,WR,MIA,OUT,"Sleeper (preliminary, not NFL-verified)",12
 13047,Jacardia Wright,RB,SEA,OUT,"Sleeper (preliminary, not NFL-verified)",12
+13380,Brenen Thompson,WR,LAC,OUT,"Sleeper (preliminary, not NFL-verified)",12
 13400,Justin Joly,TE,MIA,OUT,"Sleeper (preliminary, not NFL-verified)",12
 13268,Elijah Sarratt,WR,BAL,OUT,"Sleeper (preliminary, not NFL-verified)",12
 7538,Zach Wilson,QB,NO,OUT,"Sleeper (preliminary, not NFL-verified)",12
 7583,Sam Ehlinger,QB,DEN,OUT,"Sleeper (preliminary, not NFL-verified)",12
+13557,Athan Kaliakmanis,QB,WAS,OUT,"Sleeper (preliminary, not NFL-verified)",12
 8177,Grant Calcaterra,TE,PHI,OUT,"Sleeper (preliminary, not NFL-verified)",12
 6801,Tee Higgins,WR,CIN,OUT,"Sleeper (preliminary, not NFL-verified)",12
 1737,Case Keenum,QB,CHI,OUT,"Sleeper (preliminary, not NFL-verified)",12
+13428,Joey Aguilar,QB,ARI,OUT,"Sleeper (preliminary, not NFL-verified)",12
+9480,Brenton Strange,TE,JAX,OUT,"Sleeper (preliminary, not NFL-verified)",12
 8167,Christian Watson,WR,GB,OUT,"Sleeper (preliminary, not NFL-verified)",12
 3271,Tyler Higbee,TE,LAR,OUT,"Sleeper (preliminary, not NFL-verified)",12
 11597,Theo Johnson,TE,NYG,OUT,"Sleeper (preliminary, not NFL-verified)",12
@@ -29,8 +35,11 @@ player_id,player_name,position,team,status,source,week
 13577,Dallen Bentley,TE,DEN,OUT,"Sleeper (preliminary, not NFL-verified)",12
 3161,Carson Wentz,QB,MIN,OUT,"Sleeper (preliminary, not NFL-verified)",12
 13404,Garrett Nussmeier,QB,KC,OUT,"Sleeper (preliminary, not NFL-verified)",12
+8122,Zonovan Knight,RB,ARI,OUT,"Sleeper (preliminary, not NFL-verified)",12
 13402,Skyler Bell,WR,BUF,OUT,"Sleeper (preliminary, not NFL-verified)",12
+11435,Emanuel Wilson,RB,SEA,OUT,"Sleeper (preliminary, not NFL-verified)",12
 11588,Jawhar Jordan,RB,HOU,OUT,"Sleeper (preliminary, not NFL-verified)",12
+12510,Jalen Milroe,QB,SEA,OUT,"Sleeper (preliminary, not NFL-verified)",12
 5850,Josh Jacobs,RB,GB,OUT,"Sleeper (preliminary, not NFL-verified)",12
 13491,Kaden Wetjen,WR,PIT,OUT,"Sleeper (preliminary, not NFL-verified)",12
 13289,Drew Allar,QB,PIT,OUT,"Sleeper (preliminary, not NFL-verified)",12
