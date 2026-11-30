@@ -1,69 +1,13 @@
 {
-  "generated_at_utc": "2026-11-29T21:55:42.564201+00:00",
+  "generated_at_utc": "2026-11-30T03:16:07.708549+00:00",
   "window_days": 8,
   "summary": {
     "verified": 0,
     "unverified": 0,
-    "missing_near_kickoff": 9,
+    "missing_near_kickoff": 3,
     "pending": 15
   },
   "games": [
-    {
-      "game_id": "2026_12_NO_CIN",
-      "week": 12,
-      "kickoff_utc": "2026-11-29T18:00:00+00:00",
-      "status": "missing_near_kickoff",
-      "official_inactives_verified": false,
-      "source_url": null
-    },
-    {
-      "game_id": "2026_12_BAL_HOU",
-      "week": 12,
-      "kickoff_utc": "2026-11-29T18:00:00+00:00",
-      "status": "missing_near_kickoff",
-      "official_inactives_verified": false,
-      "source_url": null
-    },
-    {
-      "game_id": "2026_12_NYG_IND",
-      "week": 12,
-      "kickoff_utc": "2026-11-29T18:00:00+00:00",
-      "status": "missing_near_kickoff",
-      "official_inactives_verified": false,
-      "source_url": null
-    },
-    {
-      "game_id": "2026_12_TEN_JAX",
-      "week": 12,
-      "kickoff_utc": "2026-11-29T18:00:00+00:00",
-      "status": "missing_near_kickoff",
-      "official_inactives_verified": false,
-      "source_url": null
-    },
-    {
-      "game_id": "2026_12_NYJ_MIA",
-      "week": 12,
-      "kickoff_utc": "2026-11-29T18:00:00+00:00",
-      "status": "missing_near_kickoff",
-      "official_inactives_verified": false,
-      "source_url": null
-    },
-    {
-      "game_id": "2026_12_ATL_MIN",
-      "week": 12,
-      "kickoff_utc": "2026-11-29T18:00:00+00:00",
-      "status": "missing_near_kickoff",
-      "official_inactives_verified": false,
-      "source_url": null
-    },
-    {
-      "game_id": "2026_12_NE_LAC",
-      "week": 12,
-      "kickoff_utc": "2026-11-29T21:05:00+00:00",
-      "status": "missing_near_kickoff",
-      "official_inactives_verified": false,
-      "source_url": null
-    },
     {
       "game_id": "2026_12_WAS_ARI",
       "week": 12,
@@ -84,7 +28,7 @@
       "game_id": "2026_12_LV_CLE",
       "week": 12,
       "kickoff_utc": "2026-11-30T01:20:00+00:00",
-      "status": "pending",
+      "status": "missing_near_kickoff",
       "official_inactives_verified": false,
       "source_url": null
     },
@@ -196,6 +140,14 @@
       "game_id": "2026_13_HOU_PIT",
       "week": 13,
       "kickoff_utc": "2026-12-07T01:20:00+00:00",
+      "status": "pending",
+      "official_inactives_verified": false,
+      "source_url": null
+    },
+    {
+      "game_id": "2026_13_DAL_SEA",
+      "week": 13,
+      "kickoff_utc": "2026-12-08T01:15:00+00:00",
       "status": "pending",
       "official_inactives_verified": false,
       "source_url": null
