@@ -2,6 +2,16 @@
   "use strict";
   const root = document.getElementById("weeklyPerformanceTracker");
   if (!root) return;
+  // Temporary public display hold; historical reports remain intact.
+  root.replaceChildren();
+  const heading = document.createElement("h3");
+  heading.textContent = "Performance Tracker";
+  const notice = document.createElement("p");
+  notice.setAttribute("role", "status");
+  notice.textContent = "Weekly performance audit in progress.";
+  root.append(heading, notice);
+  return;
+
   const state = { category: "rankings", position: "ALL", week: null, reports: {} };
   const esc = value => String(value ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const number = value => Number(value);
