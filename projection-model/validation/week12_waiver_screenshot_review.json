@@ -1,0 +1,247 @@
+{
+  "week": 12,
+  "status": "PRELIMINARY_SCREENSHOT_RECONSTRUCTION",
+  "source": "User-provided published waiver screenshots; kickoff timing and actuals not independently verified",
+  "rows": [
+    {
+      "name": "Antonio Williams",
+      "position": "WR",
+      "rank": 1,
+      "actual_ppr": 7.2,
+      "threshold": 10,
+      "hit": false
+    },
+    {
+      "name": "Konata Mumpfield",
+      "position": "WR",
+      "rank": 2,
+      "actual_ppr": 10.9,
+      "threshold": 10,
+      "hit": true
+    },
+    {
+      "name": "Caleb Douglas",
+      "position": "WR",
+      "rank": 3,
+      "actual_ppr": 7.9,
+      "threshold": 10,
+      "hit": false
+    },
+    {
+      "name": "Tre Tucker",
+      "position": "WR",
+      "rank": 4,
+      "actual_ppr": 3.4,
+      "threshold": 10,
+      "hit": false
+    },
+    {
+      "name": "Adonai Mitchell",
+      "position": "WR",
+      "rank": 5,
+      "actual_ppr": 15.5,
+      "threshold": 10,
+      "hit": true
+    },
+    {
+      "name": "Chimere Dike",
+      "position": "WR",
+      "rank": 6,
+      "actual_ppr": 8.9,
+      "threshold": 10,
+      "hit": false
+    },
+    {
+      "name": "Xavier Hutchinson",
+      "position": "WR",
+      "rank": 7,
+      "actual_ppr": 2.1,
+      "threshold": 10,
+      "hit": false
+    },
+    {
+      "name": "Germie Bernard",
+      "position": "WR",
+      "rank": 8,
+      "actual_ppr": 6.8,
+      "threshold": 10,
+      "hit": false
+    },
+    {
+      "name": "Ted Hurst III",
+      "position": "WR",
+      "rank": 9,
+      "actual_ppr": 7.6,
+      "threshold": 10,
+      "hit": false
+    },
+    {
+      "name": "Rashod Bateman",
+      "position": "WR",
+      "rank": 10,
+      "actual_ppr": 0,
+      "threshold": 10,
+      "hit": false
+    },
+    {
+      "name": "Jacory Croskey-Merritt",
+      "position": "RB",
+      "rank": 1,
+      "actual_ppr": 15.7,
+      "threshold": 10,
+      "hit": true
+    },
+    {
+      "name": "Chris Rodriguez Jr.",
+      "position": "RB",
+      "rank": 2,
+      "actual_ppr": 21.8,
+      "threshold": 10,
+      "hit": true
+    },
+    {
+      "name": "Kenneth Gainwell",
+      "position": "RB",
+      "rank": 3,
+      "actual_ppr": 6.3,
+      "threshold": 10,
+      "hit": false
+    },
+    {
+      "name": "Kaelon Black",
+      "position": "RB",
+      "rank": 4,
+      "actual_ppr": 0.6,
+      "threshold": 10,
+      "hit": false
+    },
+    {
+      "name": "Justice Hill",
+      "position": "RB",
+      "rank": 5,
+      "actual_ppr": 14.5,
+      "threshold": 10,
+      "hit": true
+    },
+    {
+      "name": "Dylan Sampson",
+      "position": "RB",
+      "rank": 6,
+      "actual_ppr": 6.1,
+      "threshold": 10,
+      "hit": false
+    },
+    {
+      "name": "Will Shipley",
+      "position": "RB",
+      "rank": 7,
+      "actual_ppr": 4.6,
+      "threshold": 10,
+      "hit": false
+    },
+    {
+      "name": "Bam Knight",
+      "position": "RB",
+      "rank": 8,
+      "actual_ppr": 5.4,
+      "threshold": 10,
+      "hit": false
+    },
+    {
+      "name": "Kaleb Johnson",
+      "position": "RB",
+      "rank": 9,
+      "actual_ppr": 4.2,
+      "threshold": 10,
+      "hit": false
+    },
+    {
+      "name": "Samaje Perine",
+      "position": "RB",
+      "rank": 10,
+      "actual_ppr": 6.4,
+      "threshold": 10,
+      "hit": false
+    },
+    {
+      "name": "Fernando Mendoza",
+      "position": "QB",
+      "rank": 1,
+      "actual_ppr": 11.96,
+      "threshold": 16,
+      "hit": false
+    },
+    {
+      "name": "Cam Ward",
+      "position": "QB",
+      "rank": 2,
+      "actual_ppr": 24.42,
+      "threshold": 16,
+      "hit": true
+    },
+    {
+      "name": "Justin Herbert",
+      "position": "QB",
+      "rank": 3,
+      "actual_ppr": null,
+      "threshold": 16,
+      "hit": false
+    },
+    {
+      "name": "Deshaun Watson",
+      "position": "QB",
+      "rank": 4,
+      "actual_ppr": 17.4,
+      "threshold": 16,
+      "hit": true
+    },
+    {
+      "name": "Anthony Richardson Sr.",
+      "position": "QB",
+      "rank": 5,
+      "actual_ppr": null,
+      "threshold": 16,
+      "hit": false
+    },
+    {
+      "name": "Tyler Higbee",
+      "position": "TE",
+      "rank": 1,
+      "actual_ppr": 2.4,
+      "threshold": 8,
+      "hit": false
+    },
+    {
+      "name": "Chig Okonkwo",
+      "position": "TE",
+      "rank": 2,
+      "actual_ppr": 6.8,
+      "threshold": 8,
+      "hit": false
+    },
+    {
+      "name": "Mike Gesicki",
+      "position": "TE",
+      "rank": 3,
+      "actual_ppr": 2.1,
+      "threshold": 8,
+      "hit": false
+    },
+    {
+      "name": "Pat Freiermuth",
+      "position": "TE",
+      "rank": 4,
+      "actual_ppr": 1.1,
+      "threshold": 8,
+      "hit": false
+    },
+    {
+      "name": "Darren Waller",
+      "position": "TE",
+      "rank": 5,
+      "actual_ppr": 2.4,
+      "threshold": 8,
+      "hit": false
+    }
+  ]
+}
