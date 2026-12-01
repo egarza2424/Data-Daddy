@@ -2,16 +2,6 @@
   "use strict";
   const root = document.getElementById("weeklyPerformanceTracker");
   if (!root) return;
-  // Temporary public display hold; historical reports remain intact.
-  root.replaceChildren();
-  const heading = document.createElement("h3");
-  heading.textContent = "Performance Tracker";
-  const notice = document.createElement("p");
-  notice.setAttribute("role", "status");
-  notice.textContent = "Weekly performance audit in progress.";
-  root.append(heading, notice);
-  return;
-
   const state = { category: "rankings", position: "ALL", week: null, reports: {} };
   const esc = value => String(value ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   const number = value => Number(value);
@@ -102,13 +92,14 @@
         const verified=(reports.sleepers||[]).filter(r=>Number(r.target_week)===week&&r.timing_status==="verified_pregame"&&r.result_status==="recorded_game"&&r.sleeper_hit==="True"&&(position==="ALL"||r.position===position));
         note.textContent="Week "+week+" · kickoff-verified frozen sleeper picks: actual PPR ≥ QB 16 / RB-WR 10 / TE 8, and at least 20% above frozen projected PPR. Sleeper Score is not projected PPR.";
         const allPicks=(reports.sleepers||[]).filter(r=>Number(r.target_week)===week&&r.timing_status==="verified_pregame"&&(position==="ALL"||r.position===position));
+        if(week===12){note.textContent="Week 12 · No sleeper recommendations published.";list.innerHTML="<p>Not applicable.</p>";return;}
         const scored=allPicks.filter(r=>r.result_status==="recorded_game"&&r.actual_ppr!==""&&Number.isFinite(number(r.actual_ppr)));
         const pending=allPicks.length-scored.length;
         note.textContent="Sleeper picks are under-the-radar, high-risk/high-reward players with the upside to significantly swing a fantasy matchup—not simply safe projections. Week "+week+" results: "+verified.length+" verified hits from "+scored.length+" scored picks"+(pending?" · "+pending+" unmatched or unverified picks":"")+". Current retrospective hit test requires the position PPR threshold and 20% above frozen projected PPR; it does not measure under-the-radar status or breakout upside.";
         list.innerHTML=verified.sort((a,b)=>number(b.actual_ppr)-number(a.actual_ppr)).slice(0,12).map(r=>card(r.player_name+" · "+r.position,"Sleeper pick #"+r.rank+" · Sleeper Score "+r.sleeper_score,number(r.actual_ppr).toFixed(1)+" actual PPR · "+number(r.ppr_lift_pct).toFixed(1)+"% over projection"+(r.breakout_hit==="True"?" · Breakout":""))).join("")||(scored.length?'<p>No sleeper picks met both hit thresholds among the '+scored.length+' scored picks.'+(pending?' '+pending+' pick(s) remain unmatched or unverified.':'')+'</p>':'<p>No scored sleeper picks are available for this week; results remain unverified.</p>');
         return;
       }
-      note.textContent="Week "+week+(state.preliminaryMatched?" · PRELIMINARY: 249 matched; 95 unmatched.":"")+(week===8?" · PROVISIONAL: 268 matched players; 86 unmatched pending participation/injury verification.":"")+" · matched-player cohort only. Predicted and actual ranks are recalculated among matched players by position. This is ranking agreement, not PPR projection accuracy.";
+      note.textContent="Week "+week+(state.preliminaryMatched?(week===12?" · PRELIMINARY: 288 matched; 110 unmatched; participation unverified.":" · PRELIMINARY: 249 matched; 95 unmatched."):"")+(week===8?" · PROVISIONAL: 268 matched players; 86 unmatched pending participation/injury verification.":"")+" · matched-player cohort only. Predicted and actual ranks are recalculated among matched players by position. This is ranking agreement, not PPR projection accuracy.";
       list.innerHTML=items.map(r=>card(r.player_name+" · "+r.position,
         "Predicted #"+r.predicted+" → actual #"+r.actual,
         number(r.actual_ppr).toFixed(1)+" actual PPR"+(r.projectedPpr===null?"": " vs "+r.projectedPpr.toFixed(1)+" projected ("+(r.pprError>=0?"+":"")+r.pprError.toFixed(1)+")")+" · "+r.delta+"-rank difference"+(category==="misses" && (reports.injuries||[]).some(i=>Number(i.week)===week && i.player_name===r.player_name && i.position===r.position && i.in_game_injury_verified==="True") ? " · Injured During Game" : ""))).join("")||"<p>No qualifying examples.</p>";
@@ -138,7 +129,7 @@
       let latest=null, ranking=null;
       for(let week=22;week>=1;week--){
         try { let result; try { result=await load("model-validation/2026-week"+week+"-validation.csv"); } catch(e) { result=await load("model-validation/2026-week"+week+"-provisional-validation.csv"); state.provisional=true; } if(result.length){latest=week;ranking=result;break;} }
-        catch(e){if(week===11){try{const rows=await load("projection-model/validation/week11_preliminary_player_level.csv");if(rows.length){latest=11;ranking=rows;state.preliminaryMatched=true;break;}}catch(_){} }continue;}
+        catch(e){if(week===11||week===12){try{const rows=await load("projection-model/validation/week"+week+"_preliminary_player_level.csv");if(rows.length){latest=week;ranking=rows;state.preliminaryMatched=true;break;}}catch(_){} }continue;}
       }
       if(state.provisional){
         state.week=latest;
@@ -253,5 +244,6 @@
       const newer=root.querySelector("[data-week11-summary]"); if(newer)newer.after(banner);else root.prepend(banner);
     }catch(e){ /* Historical tracker remains usable when review file is unavailable. */ }
   })();
+  (async function showWeek12(){try{const response=await fetch("projection-model/validation/week12_preliminary_accuracy_review.json",{cache:"no-store"});if(!response.ok)return;const a=await response.json();const banner=document.createElement("div");banner.className="tracker-audit-pending";banner.setAttribute("role","status");banner.textContent="Week 12 · Preliminary audit: "+a.matched+"/"+a.projection_rows+" matched · MAE "+a.overall.mae.toFixed(2)+" · RMSE "+a.overall.rmse.toFixed(2)+" · 56 zero scores with participation unverified · 6 reported OUT, unverified · 104 other unmatched. No sleeper recommendations published. Waiver results unavailable. Not final predictive accuracy.";root.prepend(banner);}catch(e){console.warn(e);}})();
   initialize();
 })();
