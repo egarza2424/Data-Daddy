@@ -200,50 +200,6 @@
       if(state.provisional){const note=root.querySelector("#trackerNote");note.textContent="PRELIMINARY · Monday players excluded · "+note.textContent;}
     }catch(e){status.textContent="Weekly audit data is not available yet.";const chart=document.getElementById("trackerAccuracyChart");if(chart)chart.textContent="No completed weekly accuracy audit available yet.";root.querySelector("#trackerCards").innerHTML="";}
   }
-  (async function showWeek11Preliminary(){
-    try {
-      const response=await fetch("projection-model/validation/week11_preliminary_accuracy_review.json?t="+Date.now(),{cache:"no-store"});
-      if(!response.ok)return;
-      const a=await response.json();
-      if(a.week!==11 || a.status!=="PRELIMINARY_MATCHED_COHORT")return;
-      const banner=document.createElement("div"); banner.className="tracker-audit-pending"; banner.setAttribute("data-week11-summary",""); banner.setAttribute("role","status");
-      const add=(tag,value)=>{const el=document.createElement(tag);el.textContent=value;banner.append(el);};
-      add("strong","Week 11 · Preliminary matched-player accuracy");
-      add("p",a.matched+"/"+a.projection_rows+" matched · MAE "+a.overall.mae.toFixed(2)+" PPR · RMSE "+a.overall.rmse.toFixed(2)+" · "+a.reported_inactive+" reported inactive · "+a.unresolved+" unresolved. Not final predictive accuracy.");
-      add("p","Position MAE: "+Object.entries(a.positions).map(([p,v])=>p+" "+v.mae.toFixed(2)).join(" · "));
-      add("p","Matched-cohort AI / PPR top-group hits: "+a.overlap.map(r=>r.position+" "+r.ai_hits+"/"+r.cutoff+" vs "+r.ppr_hits+"/"+r.cutoff).join(" · "));
-      add("p","Largest projection misses: "+a.misses.slice(0,5).map(r=>r.name+" "+r.projected.toFixed(2)+" projected / "+r.actual.toFixed(2)+" actual").join(" · "));
-      add("p","Final editorial, participation, injury, waiver and sleeper verification pending. Earlier finalized reports remain separate.");
-      root.prepend(banner);
-    } catch(e) { console.warn("Week 11 preliminary audit unavailable",e); }
-  })();
-  // Week 10 exploratory audit status. Never label unverified comparisons as final accuracy.
-  (async function showWeek10AuditStatus(){
-    try {
-      const response=await fetch("projection-model/validation/week10_exploratory_accuracy_review.json?t="+Date.now(),{cache:"no-store"});
-      if(!response.ok)return;
-      const audit=await response.json();
-      if(audit.week!==10 || audit.status!=="REVIEW_ONLY_NOT_KICKOFF_VERIFIED")return;
-      const banner=document.createElement("div");
-      banner.className="tracker-audit-pending";
-      banner.setAttribute("role","status");
-      const heading=document.createElement("strong");
-      heading.textContent="Week 10 · Preliminary accuracy audit";
-      const detail=document.createElement("p");
-      detail.textContent=audit.matched+" of "+audit.projection_rows+" projections matched; exploratory PPR MAE "+Number(audit.overall_mae).toFixed(2)+". "+audit.unmatched+" unmatched. Kickoff snapshot, injury status, and actuals reconciliation pending. Not final predictive accuracy.";
-      banner.append(heading,detail);
-      if(audit.ranking_overlap){
-        const table=document.createElement("p");
-        table.textContent="Preliminary matched-cohort top-group hits (AI / PPR): "+["QB","RB","WR","TE"].map(pos=>{const r=audit.ranking_overlap[pos];return pos+" "+r.ai_hits+"/"+r.cutoff+" vs "+r.ppr_hits+"/"+r.cutoff;}).join(" · ")+". Not kickoff-verified.";
-        banner.append(table);
-        const link=document.createElement("a");
-        link.href="projection-model/validation/week10_exploratory_player_level.csv";
-        link.textContent="Full preliminary player-level audit";
-        banner.append(link);
-      }
-      const newer=root.querySelector("[data-week11-summary]"); if(newer)newer.after(banner);else root.prepend(banner);
-    }catch(e){ /* Historical tracker remains usable when review file is unavailable. */ }
-  })();
   (async function showWeek12(){try{const response=await fetch("projection-model/validation/week12_preliminary_accuracy_review.json",{cache:"no-store"});if(!response.ok)return;const a=await response.json();const banner=document.createElement("div");banner.className="tracker-audit-pending";banner.setAttribute("role","status");banner.textContent="Week 12 · Preliminary audit: "+a.matched+"/"+a.projection_rows+" matched · MAE "+a.overall.mae.toFixed(2)+" · RMSE "+a.overall.rmse.toFixed(2)+" · 56 zero scores with participation unverified · 6 reported OUT, unverified · 104 other unmatched. No sleeper recommendations published. Waiver results unavailable. Not final predictive accuracy.";root.prepend(banner);}catch(e){console.warn(e);}})();
   initialize();
 })();
