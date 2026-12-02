@@ -1595,8 +1595,18 @@ const WEEK13_PUBLISHED_SLEEPERS = [{"position":"RB","name":"Chris Rodriguez Jr."
 function renderWeek13PublishedSleepers(grid, weekBadge) {
   if (weekBadge) weekBadge.textContent = "WEEK 13";
   grid.replaceChildren();
+  const sections={RB:["Running Backs","#60a5fa"],WR:["Wide Receivers","#34d399"],QB:["Quarterbacks","#c084fc"],TE:["Tight Ends","#fbbf24"]};
   for (const p of WEEK13_PUBLISHED_SLEEPERS.filter(p=>currentSleeperPosition==="ALL"||currentSleeperPosition===p.position)) {
+    const [sectionName,accent]=sections[p.position];
+    if(currentSleeperPosition==="ALL" && p.rank===1){
+      const section=document.createElement("div");
+      section.style.cssText="grid-column:1 / -1;display:flex;align-items:center;gap:12px;padding:16px 14px 12px;margin-top:12px;border-bottom:2px solid "+accent+";border-left:4px solid "+accent+";background:rgba(255,255,255,.035);border-radius:8px 8px 0 0";
+      const title=document.createElement("h2");title.textContent=sectionName;title.style.cssText="margin:0;font-size:1.3rem;color:"+accent;
+      const count=document.createElement("span");count.textContent="TOP 5 "+p.position+" SLEEPERS";count.style.cssText="margin-left:auto;font-size:.72rem;font-weight:700;letter-spacing:.06em;color:"+accent;
+      section.append(title,count);grid.appendChild(section);
+    }
     const card=document.createElement("article"); card.className="sleeper-card";
+    if(currentSleeperPosition==="ALL")card.style.borderTop="3px solid "+accent;
     const top=document.createElement("div"); top.className="sleeper-card-top"; top.textContent="#"+p.rank+" • "+p.position+" • WEEK 13 SLEEPER";
     const heading=document.createElement("h3"); heading.textContent=p.name;
     const subtitle=document.createElement("p"); subtitle.textContent="Opponent: "+p.opponent;
