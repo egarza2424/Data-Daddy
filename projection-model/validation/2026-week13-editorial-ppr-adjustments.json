@@ -1,6 +1,6 @@
 {
   "week": 13,
-  "method": "Display only; redistribute existing positional PPR values in descending order to approved players with source projections, then remaining players. Missing source projections stay null. Not a pregame baseline.",
+  "method": "Display only; missing model projections use labeled rank-interpolated editorial estimates, not model outputs.",
   "source_blob_sha": "72c6fba0a5f70ac3c529f2ce1a0848f7321a9dc2",
   "adjustments": [
     {
@@ -9,7 +9,11 @@
       "player_id": "9221",
       "rank": 1,
       "original_ppr": 26.57,
-      "display_ppr": 26.57
+      "display_ppr": 26.57,
+      "team": "DET",
+      "opponent": "ATL",
+      "model_score": 82.7,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -17,7 +21,11 @@
       "player_id": "9509",
       "rank": 2,
       "original_ppr": 20.16,
-      "display_ppr": 20.37
+      "display_ppr": 20.37,
+      "team": "ATL",
+      "opponent": "DET",
+      "model_score": 72.8,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -25,7 +33,11 @@
       "player_id": "11584",
       "rank": 3,
       "original_ppr": 18.73,
-      "display_ppr": 20.16
+      "display_ppr": 20.16,
+      "team": "TB",
+      "opponent": "LAC",
+      "model_score": 70.5,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -33,7 +45,11 @@
       "player_id": "4034",
       "rank": 4,
       "original_ppr": 17.41,
-      "display_ppr": 18.73
+      "display_ppr": 18.73,
+      "team": "SF",
+      "opponent": "NYG",
+      "model_score": 60.7,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -41,7 +57,11 @@
       "player_id": "8138",
       "rank": 5,
       "original_ppr": 17.9,
-      "display_ppr": 17.9
+      "display_ppr": 17.9,
+      "team": "BUF",
+      "opponent": "NE",
+      "model_score": 68,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -49,15 +69,24 @@
       "player_id": "13345",
       "rank": 6,
       "original_ppr": 15.61,
-      "display_ppr": 17.41
+      "display_ppr": 17.41,
+      "team": "DEN",
+      "opponent": "MIA",
+      "model_score": 69.7,
+      "warning": ""
     },
     {
       "position": "RB",
       "name": "Kenneth Walker III",
-      "player_id": null,
+      "player_id": "8151",
       "rank": 7,
       "original_ppr": null,
-      "display_ppr": null
+      "display_ppr": 16.68,
+      "team": "KC",
+      "opponent": "LAR",
+      "model_score": 62.6,
+      "warning": "Preliminary OUT — availability unverified",
+      "editorial_estimate": true
     },
     {
       "position": "RB",
@@ -65,7 +94,11 @@
       "player_id": "7594",
       "rank": 8,
       "original_ppr": 20.37,
-      "display_ppr": 15.94
+      "display_ppr": 15.94,
+      "team": "CAR",
+      "opponent": "MIN",
+      "model_score": 77.4,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -73,7 +106,11 @@
       "player_id": "7588",
       "rank": 9,
       "original_ppr": 14.69,
-      "display_ppr": 15.62
+      "display_ppr": 15.62,
+      "team": "DAL",
+      "opponent": "SEA",
+      "model_score": 67.7,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -81,7 +118,11 @@
       "player_id": "11586",
       "rank": 10,
       "original_ppr": 13.2,
-      "display_ppr": 15.61
+      "display_ppr": 15.61,
+      "team": "LA",
+      "opponent": "KC",
+      "model_score": 58.3,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -89,7 +130,11 @@
       "player_id": "5967",
       "rank": 11,
       "original_ppr": 14.26,
-      "display_ppr": 15.44
+      "display_ppr": 15.44,
+      "team": "TEN",
+      "opponent": "WAS",
+      "model_score": 59,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -97,15 +142,24 @@
       "player_id": "6790",
       "rank": 12,
       "original_ppr": 15.62,
-      "display_ppr": 14.69
+      "display_ppr": 14.69,
+      "team": "CHI",
+      "opponent": "JAX",
+      "model_score": 53,
+      "warning": ""
     },
     {
       "position": "RB",
       "name": "Josh Jacobs",
-      "player_id": null,
+      "player_id": "5850",
       "rank": 13,
       "original_ppr": null,
-      "display_ppr": null
+      "display_ppr": 14.48,
+      "team": "GB",
+      "opponent": "NO",
+      "model_score": 53.2,
+      "warning": "Preliminary OUT — availability unverified",
+      "editorial_estimate": true
     },
     {
       "position": "RB",
@@ -113,7 +167,11 @@
       "player_id": "7611",
       "rank": 14,
       "original_ppr": 11.84,
-      "display_ppr": 14.26
+      "display_ppr": 14.26,
+      "team": "NE",
+      "opponent": "BUF",
+      "model_score": 51.9,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -121,7 +179,11 @@
       "player_id": "9753",
       "rank": 15,
       "original_ppr": 11.07,
-      "display_ppr": 13.73
+      "display_ppr": 13.73,
+      "team": "SEA",
+      "opponent": "DAL",
+      "model_score": 53.2,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -129,7 +191,11 @@
       "player_id": "8228",
       "rank": 16,
       "original_ppr": 13.58,
-      "display_ppr": 13.58
+      "display_ppr": 13.58,
+      "team": "PIT",
+      "opponent": "HOU",
+      "model_score": 44.9,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -137,7 +203,11 @@
       "player_id": "10219",
       "rank": 17,
       "original_ppr": 6.25,
-      "display_ppr": 13.2
+      "display_ppr": 13.2,
+      "team": "JAX",
+      "opponent": "CHI",
+      "model_score": 41.9,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -145,7 +215,11 @@
       "player_id": "12533",
       "rank": 18,
       "original_ppr": 11.33,
-      "display_ppr": 12.96
+      "display_ppr": 12.96,
+      "team": "WAS",
+      "opponent": "TEN",
+      "model_score": 53.1,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -153,7 +227,11 @@
       "player_id": "8150",
       "rank": 19,
       "original_ppr": 15.94,
-      "display_ppr": 12.78
+      "display_ppr": 12.78,
+      "team": "LA",
+      "opponent": "KC",
+      "model_score": 46.9,
+      "warning": "Questionable — availability unverified"
     },
     {
       "position": "RB",
@@ -161,7 +239,11 @@
       "player_id": "12481",
       "rank": 20,
       "original_ppr": 13.73,
-      "display_ppr": 12.35
+      "display_ppr": 12.35,
+      "team": "NYG",
+      "opponent": "SF",
+      "model_score": 50,
+      "warning": "Questionable — availability unverified"
     },
     {
       "position": "RB",
@@ -169,7 +251,11 @@
       "player_id": "4199",
       "rank": 21,
       "original_ppr": 12.01,
-      "display_ppr": 12.01
+      "display_ppr": 12.01,
+      "team": "MIN",
+      "opponent": "CAR",
+      "model_score": 49.8,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -177,7 +263,11 @@
       "player_id": "12495",
       "rank": 22,
       "original_ppr": 9.93,
-      "display_ppr": 11.84
+      "display_ppr": 11.84,
+      "team": "MIA",
+      "opponent": "DEN",
+      "model_score": 53.7,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -185,7 +275,11 @@
       "player_id": "12507",
       "rank": 23,
       "original_ppr": 10.79,
-      "display_ppr": 11.77
+      "display_ppr": 11.77,
+      "team": "LAC",
+      "opponent": "TB",
+      "model_score": 58.6,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -193,7 +287,11 @@
       "player_id": "12512",
       "rank": 24,
       "original_ppr": 11.77,
-      "display_ppr": 11.73
+      "display_ppr": 11.73,
+      "team": "CLE",
+      "opponent": "CIN",
+      "model_score": 48.5,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -201,7 +299,11 @@
       "player_id": "9224",
       "rank": 25,
       "original_ppr": 15.44,
-      "display_ppr": 11.64
+      "display_ppr": 11.64,
+      "team": "CIN",
+      "opponent": "CLE",
+      "model_score": 49.5,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -209,7 +311,11 @@
       "player_id": "8132",
       "rank": 26,
       "original_ppr": 6.97,
-      "display_ppr": 11.33
+      "display_ppr": 11.33,
+      "team": "ARI",
+      "opponent": "PHI",
+      "model_score": 47.5,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -217,7 +323,11 @@
       "player_id": "11577",
       "rank": 27,
       "original_ppr": 4.53,
-      "display_ppr": 11.07
+      "display_ppr": 11.07,
+      "team": "PHI",
+      "opponent": "ARI",
+      "model_score": 43.4,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -225,7 +335,11 @@
       "player_id": "7543",
       "rank": 28,
       "original_ppr": 12.78,
-      "display_ppr": 10.79
+      "display_ppr": 10.79,
+      "team": "NO",
+      "opponent": "GB",
+      "model_score": 52.2,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -233,7 +347,11 @@
       "player_id": "8408",
       "rank": 29,
       "original_ppr": 8.49,
-      "display_ppr": 10.46
+      "display_ppr": 10.46,
+      "team": "MIN",
+      "opponent": "CAR",
+      "model_score": 48.8,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -241,7 +359,11 @@
       "player_id": "12534",
       "rank": 30,
       "original_ppr": 12.35,
-      "display_ppr": 9.93
+      "display_ppr": 9.93,
+      "team": "CHI",
+      "opponent": "JAX",
+      "model_score": 51.5,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -249,7 +371,11 @@
       "player_id": "5892",
       "rank": 31,
       "original_ppr": 9.27,
-      "display_ppr": 9.93
+      "display_ppr": 9.92,
+      "team": "HOU",
+      "opponent": "PIT",
+      "model_score": 48.4,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -257,7 +383,11 @@
       "player_id": "12469",
       "rank": 32,
       "original_ppr": 9.61,
-      "display_ppr": 9.77
+      "display_ppr": 9.77,
+      "team": "CLE",
+      "opponent": "CIN",
+      "model_score": 38.9,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -265,7 +395,11 @@
       "player_id": "4147",
       "rank": 33,
       "original_ppr": 8.81,
-      "display_ppr": 9.71
+      "display_ppr": 9.71,
+      "team": "CIN",
+      "opponent": "CLE",
+      "model_score": 44,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -273,7 +407,11 @@
       "player_id": "13286",
       "rank": 34,
       "original_ppr": 10.46,
-      "display_ppr": 9.61
+      "display_ppr": 9.61,
+      "team": "SEA",
+      "opponent": "DAL",
+      "model_score": 43.8,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -281,7 +419,11 @@
       "player_id": "13337",
       "rank": 35,
       "original_ppr": 12.96,
-      "display_ppr": 9.27
+      "display_ppr": 9.27,
+      "team": "KC",
+      "opponent": "LAR",
+      "model_score": 65,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -289,7 +431,12 @@
       "player_id": null,
       "rank": 36,
       "original_ppr": null,
-      "display_ppr": null
+      "display_ppr": 9.04,
+      "team": "",
+      "opponent": "",
+      "model_score": null,
+      "warning": "Model data unavailable; eligibility unverified",
+      "editorial_estimate": true
     },
     {
       "position": "RB",
@@ -297,7 +444,11 @@
       "player_id": "7567",
       "rank": 37,
       "original_ppr": 9.71,
-      "display_ppr": 8.81
+      "display_ppr": 8.81,
+      "team": "TB",
+      "opponent": "LAC",
+      "model_score": 38.5,
+      "warning": "Questionable — availability unverified"
     },
     {
       "position": "RB",
@@ -305,7 +456,11 @@
       "player_id": "12474",
       "rank": 38,
       "original_ppr": 11.73,
-      "display_ppr": 8.73
+      "display_ppr": 8.73,
+      "team": "HOU",
+      "opponent": "PIT",
+      "model_score": 54.5,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -313,7 +468,11 @@
       "player_id": "7021",
       "rank": 39,
       "original_ppr": 8.73,
-      "display_ppr": 8.7
+      "display_ppr": 8.7,
+      "team": "PIT",
+      "opponent": "HOU",
+      "model_score": 38.7,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -321,7 +480,11 @@
       "player_id": "4866",
       "rank": 40,
       "original_ppr": 6.76,
-      "display_ppr": 8.63
+      "display_ppr": 8.63,
+      "team": "PHI",
+      "opponent": "ARI",
+      "model_score": 45.6,
+      "warning": "Questionable — availability unverified"
     },
     {
       "position": "RB",
@@ -329,7 +492,11 @@
       "player_id": "4663",
       "rank": 41,
       "original_ppr": 7.95,
-      "display_ppr": 8.49
+      "display_ppr": 8.49,
+      "team": "WAS",
+      "opponent": "TEN",
+      "model_score": 43,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -337,7 +504,11 @@
       "player_id": "13414",
       "rank": 42,
       "original_ppr": 6.26,
-      "display_ppr": 8.43
+      "display_ppr": 8.43,
+      "team": "SF",
+      "opponent": "NYG",
+      "model_score": 35.3,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -345,7 +516,11 @@
       "player_id": "4035",
       "rank": 43,
       "original_ppr": 8.43,
-      "display_ppr": 7.95
+      "display_ppr": 7.95,
+      "team": "NO",
+      "opponent": "GB",
+      "model_score": 34,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -353,7 +528,11 @@
       "player_id": "8136",
       "rank": 44,
       "original_ppr": 8.63,
-      "display_ppr": 7.71
+      "display_ppr": 7.71,
+      "team": "WAS",
+      "opponent": "TEN",
+      "model_score": 33.6,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -361,7 +540,11 @@
       "player_id": "6130",
       "rank": 45,
       "original_ppr": 6.19,
-      "display_ppr": 7.39
+      "display_ppr": 7.39,
+      "team": "NYG",
+      "opponent": "SF",
+      "model_score": 27.7,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -369,7 +552,11 @@
       "player_id": "6039",
       "rank": 46,
       "original_ppr": 8.7,
-      "display_ppr": 6.97
+      "display_ppr": 6.97,
+      "team": "BUF",
+      "opponent": "NE",
+      "model_score": 33.8,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -377,7 +564,11 @@
       "player_id": "12491",
       "rank": 47,
       "original_ppr": 2.5,
-      "display_ppr": 6.89
+      "display_ppr": 6.89,
+      "team": "NE",
+      "opponent": "BUF",
+      "model_score": 41,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -385,7 +576,11 @@
       "player_id": "2359",
       "rank": 48,
       "original_ppr": 4.38,
-      "display_ppr": 6.76
+      "display_ppr": 6.76,
+      "team": "JAX",
+      "opponent": "CHI",
+      "model_score": 34.6,
+      "warning": ""
     },
     {
       "position": "RB",
@@ -457,7 +652,7 @@
       "player_id": "11729",
       "rank": 57,
       "original_ppr": 5.74,
-      "display_ppr": 5.52
+      "display_ppr": 5.51
     },
     {
       "position": "RB",
@@ -465,7 +660,7 @@
       "player_id": "11579",
       "rank": 58,
       "original_ppr": 5.58,
-      "display_ppr": 5.52
+      "display_ppr": 5.5
     },
     {
       "position": "RB",
@@ -585,7 +780,7 @@
       "player_id": "12472",
       "rank": 73,
       "original_ppr": 3.49,
-      "display_ppr": 3.49
+      "display_ppr": 3.48
     },
     {
       "position": "RB",
@@ -681,7 +876,7 @@
       "player_id": "11280",
       "rank": 85,
       "original_ppr": 2.54,
-      "display_ppr": 2.54
+      "display_ppr": 2.53
     },
     {
       "position": "RB",
@@ -705,7 +900,7 @@
       "player_id": "8139",
       "rank": 88,
       "original_ppr": 2.41,
-      "display_ppr": 2.41
+      "display_ppr": 2.4
     },
     {
       "position": "RB",
@@ -745,7 +940,7 @@
       "player_id": "12467",
       "rank": 93,
       "original_ppr": 2.13,
-      "display_ppr": 2.13
+      "display_ppr": 2.12
     },
     {
       "position": "RB",
@@ -785,7 +980,7 @@
       "player_id": "12787",
       "rank": 98,
       "original_ppr": 1.98,
-      "display_ppr": 1.98
+      "display_ppr": 1.97
     },
     {
       "position": "RB",
@@ -793,7 +988,7 @@
       "player_id": "00-0038614",
       "rank": 99,
       "original_ppr": 1.97,
-      "display_ppr": 1.97
+      "display_ppr": 1.96
     },
     {
       "position": "RB",
@@ -913,7 +1108,11 @@
       "player_id": "9488",
       "rank": 1,
       "original_ppr": 18.59,
-      "display_ppr": 19.91
+      "display_ppr": 19.91,
+      "team": "SEA",
+      "opponent": "DAL",
+      "model_score": 62,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -921,7 +1120,11 @@
       "player_id": "7564",
       "rank": 2,
       "original_ppr": 12.82,
-      "display_ppr": 18.59
+      "display_ppr": 18.59,
+      "team": "CIN",
+      "opponent": "CLE",
+      "model_score": 49.4,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -929,7 +1132,11 @@
       "player_id": "7547",
       "rank": 3,
       "original_ppr": 12.88,
-      "display_ppr": 17.93
+      "display_ppr": 17.93,
+      "team": "DET",
+      "opponent": "ATL",
+      "model_score": 54.7,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -937,7 +1144,11 @@
       "player_id": "6786",
       "rank": 4,
       "original_ppr": 17.01,
-      "display_ppr": 17.01
+      "display_ppr": 17.01,
+      "team": "DAL",
+      "opponent": "SEA",
+      "model_score": 59.5,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -945,7 +1156,11 @@
       "player_id": "7525",
       "rank": 5,
       "original_ppr": 19.91,
-      "display_ppr": 16.2
+      "display_ppr": 16.2,
+      "team": "PHI",
+      "opponent": "ARI",
+      "model_score": 60.4,
+      "warning": "Questionable — availability unverified"
     },
     {
       "position": "WR",
@@ -953,7 +1168,11 @@
       "player_id": "6794",
       "rank": 6,
       "original_ppr": 16.2,
-      "display_ppr": 13.98
+      "display_ppr": 13.98,
+      "team": "MIN",
+      "opponent": "CAR",
+      "model_score": 58.1,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -961,7 +1180,11 @@
       "player_id": "8112",
       "rank": 7,
       "original_ppr": 13.94,
-      "display_ppr": 13.94
+      "display_ppr": 13.94,
+      "team": "ATL",
+      "opponent": "DET",
+      "model_score": 50.3,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -969,15 +1192,24 @@
       "player_id": "11632",
       "rank": 8,
       "original_ppr": 12.02,
-      "display_ppr": 13.41
+      "display_ppr": 13.41,
+      "team": "NYG",
+      "opponent": "SF",
+      "model_score": 50.2,
+      "warning": ""
     },
     {
       "position": "WR",
       "name": "Christian Watson",
-      "player_id": null,
+      "player_id": "8167",
       "rank": 9,
       "original_ppr": null,
-      "display_ppr": null
+      "display_ppr": 13.22,
+      "team": "GB",
+      "opponent": "NO",
+      "model_score": 43.5,
+      "warning": "Questionable — availability unverified",
+      "editorial_estimate": true
     },
     {
       "position": "WR",
@@ -985,7 +1217,11 @@
       "player_id": "12501",
       "rank": 10,
       "original_ppr": 13.02,
-      "display_ppr": 13.02
+      "display_ppr": 13.02,
+      "team": "GB",
+      "opponent": "NO",
+      "model_score": 47.2,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -993,15 +1229,24 @@
       "player_id": "7569",
       "rank": 11,
       "original_ppr": 13.98,
-      "display_ppr": 12.9
+      "display_ppr": 12.9,
+      "team": "HOU",
+      "opponent": "PIT",
+      "model_score": 52,
+      "warning": ""
     },
     {
       "position": "WR",
       "name": "Tee Higgins",
-      "player_id": null,
+      "player_id": "6801",
       "rank": 12,
       "original_ppr": null,
-      "display_ppr": null
+      "display_ppr": 12.89,
+      "team": "CIN",
+      "opponent": "CLE",
+      "model_score": 42.7,
+      "warning": "Questionable — availability unverified",
+      "editorial_estimate": true
     },
     {
       "position": "WR",
@@ -1009,7 +1254,11 @@
       "player_id": "13279",
       "rank": 13,
       "original_ppr": 11.64,
-      "display_ppr": 12.88
+      "display_ppr": 12.88,
+      "team": "TEN",
+      "opponent": "WAS",
+      "model_score": 46.2,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1017,7 +1266,11 @@
       "player_id": "2449",
       "rank": 14,
       "original_ppr": 11.72,
-      "display_ppr": 12.82
+      "display_ppr": 12.82,
+      "team": "WAS",
+      "opponent": "TEN",
+      "model_score": 52,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1025,7 +1278,11 @@
       "player_id": "8144",
       "rank": 15,
       "original_ppr": 12.9,
-      "display_ppr": 12.81
+      "display_ppr": 12.81,
+      "team": "NO",
+      "opponent": "GB",
+      "model_score": 49.6,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1033,7 +1290,11 @@
       "player_id": "12519",
       "rank": 16,
       "original_ppr": 10.17,
-      "display_ppr": 12.13
+      "display_ppr": 12.13,
+      "team": "CHI",
+      "opponent": "JAX",
+      "model_score": 45.1,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1041,7 +1302,11 @@
       "player_id": "5947",
       "rank": 17,
       "original_ppr": 10.91,
-      "display_ppr": 12.02
+      "display_ppr": 12.02,
+      "team": "JAX",
+      "opponent": "CHI",
+      "model_score": 47,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1049,7 +1314,11 @@
       "player_id": "8137",
       "rank": 18,
       "original_ppr": 17.93,
-      "display_ppr": 11.72
+      "display_ppr": 11.72,
+      "team": "DAL",
+      "opponent": "SEA",
+      "model_score": 61.1,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1057,7 +1326,11 @@
       "player_id": "4983",
       "rank": 19,
       "original_ppr": 12.81,
-      "display_ppr": 11.64
+      "display_ppr": 11.64,
+      "team": "BUF",
+      "opponent": "NE",
+      "model_score": 52.8,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1065,7 +1338,11 @@
       "player_id": "8148",
       "rank": 20,
       "original_ppr": 11.04,
-      "display_ppr": 11.6
+      "display_ppr": 11.6,
+      "team": "DET",
+      "opponent": "ATL",
+      "model_score": 49.2,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1073,7 +1350,11 @@
       "player_id": "2216",
       "rank": 21,
       "original_ppr": 11.3,
-      "display_ppr": 11.34
+      "display_ppr": 11.34,
+      "team": "SF",
+      "opponent": "NYG",
+      "model_score": 48,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1081,7 +1362,11 @@
       "player_id": "12526",
       "rank": 22,
       "original_ppr": 11.3,
-      "display_ppr": 11.3
+      "display_ppr": 11.3,
+      "team": "CAR",
+      "opponent": "MIN",
+      "model_score": 45.4,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1089,7 +1374,11 @@
       "player_id": "13298",
       "rank": 23,
       "original_ppr": 12.13,
-      "display_ppr": 11.3
+      "display_ppr": 11.29,
+      "team": "CLE",
+      "opponent": "CIN",
+      "model_score": 45.9,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1097,7 +1386,11 @@
       "player_id": "11620",
       "rank": 24,
       "original_ppr": 11.34,
-      "display_ppr": 11.09
+      "display_ppr": 11.09,
+      "team": "CHI",
+      "opponent": "JAX",
+      "model_score": 49.1,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1105,7 +1398,11 @@
       "player_id": "13394",
       "rank": 25,
       "original_ppr": 8.44,
-      "display_ppr": 11.04
+      "display_ppr": 11.04,
+      "team": "JAX",
+      "opponent": "CHI",
+      "model_score": 41.4,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1113,7 +1410,11 @@
       "player_id": "10229",
       "rank": 26,
       "original_ppr": 8.65,
-      "display_ppr": 10.91
+      "display_ppr": 10.91,
+      "team": "KC",
+      "opponent": "LAR",
+      "model_score": 41.2,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1121,7 +1422,11 @@
       "player_id": "12514",
       "rank": 27,
       "original_ppr": 10.66,
-      "display_ppr": 10.76
+      "display_ppr": 10.76,
+      "team": "TB",
+      "opponent": "LAC",
+      "model_score": 42.2,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1129,15 +1434,24 @@
       "player_id": "1479",
       "rank": 28,
       "original_ppr": 7.52,
-      "display_ppr": 10.66
+      "display_ppr": 10.66,
+      "team": "SF",
+      "opponent": "NYG",
+      "model_score": 37.6,
+      "warning": ""
     },
     {
       "position": "WR",
       "name": "Denzel Boston",
-      "player_id": null,
+      "player_id": "13346",
       "rank": 29,
       "original_ppr": null,
-      "display_ppr": null
+      "display_ppr": 10.42,
+      "team": "CLE",
+      "opponent": "CIN",
+      "model_score": 39,
+      "warning": "Questionable — availability unverified",
+      "editorial_estimate": true
     },
     {
       "position": "WR",
@@ -1145,7 +1459,11 @@
       "player_id": "13281",
       "rank": 30,
       "original_ppr": 9.52,
-      "display_ppr": 10.17
+      "display_ppr": 10.17,
+      "team": "NO",
+      "opponent": "GB",
+      "model_score": 40.6,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1153,7 +1471,11 @@
       "player_id": "11646",
       "rank": 31,
       "original_ppr": 8.03,
-      "display_ppr": 9.77
+      "display_ppr": 9.77,
+      "team": "CAR",
+      "opponent": "MIN",
+      "model_score": 42.4,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1161,7 +1483,11 @@
       "player_id": "7526",
       "rank": 32,
       "original_ppr": 7.02,
-      "display_ppr": 9.76
+      "display_ppr": 9.76,
+      "team": "DEN",
+      "opponent": "MIA",
+      "model_score": 39.1,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1169,7 +1495,11 @@
       "player_id": "11635",
       "rank": 33,
       "original_ppr": 11.6,
-      "display_ppr": 9.52
+      "display_ppr": 9.52,
+      "team": "LAC",
+      "opponent": "TB",
+      "model_score": 45,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1177,7 +1507,11 @@
       "player_id": "5846",
       "rank": 34,
       "original_ppr": 8.72,
-      "display_ppr": 9.45
+      "display_ppr": 9.45,
+      "team": "PIT",
+      "opponent": "HOU",
+      "model_score": 38,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1185,7 +1519,11 @@
       "player_id": "9500",
       "rank": 35,
       "original_ppr": 7.62,
-      "display_ppr": 9.42
+      "display_ppr": 9.42,
+      "team": "KC",
+      "opponent": "LAR",
+      "model_score": 37.9,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1193,7 +1531,11 @@
       "player_id": "8134",
       "rank": 36,
       "original_ppr": 11.09,
-      "display_ppr": 9.34
+      "display_ppr": 9.34,
+      "team": "BUF",
+      "opponent": "NE",
+      "model_score": 47.9,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1201,7 +1543,11 @@
       "player_id": "13285",
       "rank": 37,
       "original_ppr": 9.76,
-      "display_ppr": 9.15
+      "display_ppr": 9.15,
+      "team": "NYG",
+      "opponent": "SF",
+      "model_score": 43.7,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1209,7 +1555,11 @@
       "player_id": "13294",
       "rank": 38,
       "original_ppr": 9.34,
-      "display_ppr": 9.01
+      "display_ppr": 9.01,
+      "team": "PHI",
+      "opponent": "ARI",
+      "model_score": 39.9,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1217,7 +1567,11 @@
       "player_id": "12718",
       "rank": 39,
       "original_ppr": 7.37,
-      "display_ppr": 8.72
+      "display_ppr": 8.72,
+      "team": "LA",
+      "opponent": "KC",
+      "model_score": 41.6,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1225,7 +1579,11 @@
       "player_id": "10218",
       "rank": 40,
       "original_ppr": 6.93,
-      "display_ppr": 8.65
+      "display_ppr": 8.65,
+      "team": "HOU",
+      "opponent": "PIT",
+      "model_score": 35,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1233,7 +1591,11 @@
       "player_id": "13296",
       "rank": 41,
       "original_ppr": 10.76,
-      "display_ppr": 8.44
+      "display_ppr": 8.44,
+      "team": "MIA",
+      "opponent": "DEN",
+      "model_score": 41.6,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1241,7 +1603,11 @@
       "player_id": "9502",
       "rank": 42,
       "original_ppr": 7.84,
-      "display_ppr": 8.32
+      "display_ppr": 8.32,
+      "team": "HOU",
+      "opponent": "PIT",
+      "model_score": 38.5,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1249,7 +1615,11 @@
       "player_id": "12540",
       "rank": 43,
       "original_ppr": 9.77,
-      "display_ppr": 8.25
+      "display_ppr": 8.25,
+      "team": "TEN",
+      "opponent": "WAS",
+      "model_score": 40.2,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1257,7 +1627,11 @@
       "player_id": "11834",
       "rank": 44,
       "original_ppr": 8,
-      "display_ppr": 8.23
+      "display_ppr": 8.23,
+      "team": "NO",
+      "opponent": "GB",
+      "model_score": 40.2,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1265,7 +1639,11 @@
       "player_id": "9501",
       "rank": 45,
       "original_ppr": 7.75,
-      "display_ppr": 8.23
+      "display_ppr": 8.22,
+      "team": "NE",
+      "opponent": "BUF",
+      "model_score": 34.2,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1273,7 +1651,11 @@
       "player_id": "8135",
       "rank": 46,
       "original_ppr": 4.65,
-      "display_ppr": 8.23
+      "display_ppr": 8.21,
+      "team": "WAS",
+      "opponent": "TEN",
+      "model_score": 35.7,
+      "warning": "Questionable — availability unverified"
     },
     {
       "position": "WR",
@@ -1281,7 +1663,11 @@
       "player_id": "4177",
       "rank": 47,
       "original_ppr": 9.15,
-      "display_ppr": 8.23
+      "display_ppr": 8.2,
+      "team": "NE",
+      "opponent": "BUF",
+      "model_score": 36.9,
+      "warning": "Questionable — availability unverified"
     },
     {
       "position": "WR",
@@ -1289,7 +1675,11 @@
       "player_id": "11783",
       "rank": 48,
       "original_ppr": 5.99,
-      "display_ppr": 8.19
+      "display_ppr": 8.19,
+      "team": "DAL",
+      "opponent": "SEA",
+      "model_score": 34.2,
+      "warning": ""
     },
     {
       "position": "WR",
@@ -1401,7 +1791,7 @@
       "player_id": "5045",
       "rank": 62,
       "original_ppr": 7.5,
-      "display_ppr": 7.34
+      "display_ppr": 7.33
     },
     {
       "position": "WR",
@@ -1409,7 +1799,7 @@
       "player_id": "13274",
       "rank": 63,
       "original_ppr": 7.45,
-      "display_ppr": 7.33
+      "display_ppr": 7.32
     },
     {
       "position": "WR",
@@ -1441,7 +1831,7 @@
       "player_id": "13150",
       "rank": 67,
       "original_ppr": 7.33,
-      "display_ppr": 7.02
+      "display_ppr": 7.01
     },
     {
       "position": "WR",
@@ -1793,7 +2183,7 @@
       "player_id": "8147",
       "rank": 111,
       "original_ppr": 3.6,
-      "display_ppr": 3.6
+      "display_ppr": 3.59
     },
     {
       "position": "WR",
@@ -1801,7 +2191,7 @@
       "player_id": "11168",
       "rank": 112,
       "original_ppr": 3.59,
-      "display_ppr": 3.59
+      "display_ppr": 3.58
     },
     {
       "position": "WR",
@@ -1817,7 +2207,7 @@
       "player_id": "11306",
       "rank": 114,
       "original_ppr": 3.49,
-      "display_ppr": 3.49
+      "display_ppr": 3.48
     },
     {
       "position": "WR",
@@ -1825,7 +2215,7 @@
       "player_id": "8117",
       "rank": 115,
       "original_ppr": 3.48,
-      "display_ppr": 3.48
+      "display_ppr": 3.47
     },
     {
       "position": "WR",
@@ -1833,7 +2223,7 @@
       "player_id": "12520",
       "rank": 116,
       "original_ppr": 3.48,
-      "display_ppr": 3.48
+      "display_ppr": 3.46
     },
     {
       "position": "WR",
@@ -1897,7 +2287,7 @@
       "player_id": "13554",
       "rank": 124,
       "original_ppr": 2.63,
-      "display_ppr": 2.63
+      "display_ppr": 2.62
     },
     {
       "position": "WR",
@@ -1945,7 +2335,7 @@
       "player_id": "8200",
       "rank": 130,
       "original_ppr": 2.26,
-      "display_ppr": 2.26
+      "display_ppr": 2.25
     },
     {
       "position": "WR",
@@ -1985,7 +2375,7 @@
       "player_id": "13179",
       "rank": 135,
       "original_ppr": 1.82,
-      "display_ppr": 1.82
+      "display_ppr": 1.81
     },
     {
       "position": "WR",
@@ -1993,7 +2383,7 @@
       "player_id": "6798",
       "rank": 136,
       "original_ppr": 1.82,
-      "display_ppr": 1.82
+      "display_ppr": 1.8
     },
     {
       "position": "WR",
@@ -2001,7 +2391,7 @@
       "player_id": "13325",
       "rank": 137,
       "original_ppr": 1.82,
-      "display_ppr": 1.82
+      "display_ppr": 1.79
     },
     {
       "position": "WR",
@@ -2009,7 +2399,7 @@
       "player_id": "11911",
       "rank": 138,
       "original_ppr": 1.8,
-      "display_ppr": 1.8
+      "display_ppr": 1.78
     },
     {
       "position": "WR",
@@ -2105,7 +2495,7 @@
       "player_id": "8168",
       "rank": 150,
       "original_ppr": 1.05,
-      "display_ppr": 1.05
+      "display_ppr": 1.04
     },
     {
       "position": "WR",
@@ -2113,7 +2503,7 @@
       "player_id": "6386",
       "rank": 151,
       "original_ppr": 1.04,
-      "display_ppr": 1.04
+      "display_ppr": 1.03
     },
     {
       "position": "WR",
@@ -2121,7 +2511,7 @@
       "player_id": "12829",
       "rank": 152,
       "original_ppr": 1.04,
-      "display_ppr": 1.04
+      "display_ppr": 1.02
     },
     {
       "position": "WR",
@@ -2129,7 +2519,7 @@
       "player_id": "6154",
       "rank": 153,
       "original_ppr": 1.04,
-      "display_ppr": 1.04
+      "display_ppr": 1.01
     },
     {
       "position": "WR",
@@ -2137,7 +2527,7 @@
       "player_id": "12503",
       "rank": 154,
       "original_ppr": 1.02,
-      "display_ppr": 1.02
+      "display_ppr": 1
     },
     {
       "position": "WR",
@@ -2145,7 +2535,7 @@
       "player_id": "8414",
       "rank": 155,
       "original_ppr": 1.01,
-      "display_ppr": 1.01
+      "display_ppr": 0.99
     },
     {
       "position": "WR",
@@ -2153,7 +2543,7 @@
       "player_id": "8861",
       "rank": 156,
       "original_ppr": 1.01,
-      "display_ppr": 1.01
+      "display_ppr": 0.98
     },
     {
       "position": "WR",
@@ -2161,7 +2551,7 @@
       "player_id": "11616",
       "rank": 157,
       "original_ppr": 1.01,
-      "display_ppr": 1.01
+      "display_ppr": 0.97
     },
     {
       "position": "WR",
@@ -2169,7 +2559,7 @@
       "player_id": "11994",
       "rank": 158,
       "original_ppr": 1.01,
-      "display_ppr": 1.01
+      "display_ppr": 0.96
     },
     {
       "position": "WR",
@@ -2177,7 +2567,7 @@
       "player_id": "2750",
       "rank": 159,
       "original_ppr": 0.99,
-      "display_ppr": 0.99
+      "display_ppr": 0.95
     },
     {
       "position": "WR",
@@ -2185,7 +2575,7 @@
       "player_id": "7746",
       "rank": 160,
       "original_ppr": 0.97,
-      "display_ppr": 0.97
+      "display_ppr": 0.94
     },
     {
       "position": "WR",
@@ -2193,7 +2583,7 @@
       "player_id": "13011",
       "rank": 161,
       "original_ppr": 0.97,
-      "display_ppr": 0.97
+      "display_ppr": 0.93
     },
     {
       "position": "WR",
@@ -2201,7 +2591,7 @@
       "player_id": "12888",
       "rank": 162,
       "original_ppr": 0.97,
-      "display_ppr": 0.97
+      "display_ppr": 0.92
     },
     {
       "position": "WR",
@@ -2209,7 +2599,7 @@
       "player_id": "11506",
       "rank": 163,
       "original_ppr": 0.97,
-      "display_ppr": 0.97
+      "display_ppr": 0.91
     },
     {
       "position": "WR",
@@ -2217,7 +2607,7 @@
       "player_id": "8755",
       "rank": 164,
       "original_ppr": 0.97,
-      "display_ppr": 0.97
+      "display_ppr": 0.9
     },
     {
       "position": "WR",
@@ -2225,7 +2615,7 @@
       "player_id": "12971",
       "rank": 165,
       "original_ppr": 0.97,
-      "display_ppr": 0.97
+      "display_ppr": 0.89
     },
     {
       "position": "WR",
@@ -2233,7 +2623,7 @@
       "player_id": "13981",
       "rank": 166,
       "original_ppr": 0.97,
-      "display_ppr": 0.97
+      "display_ppr": 0.88
     },
     {
       "position": "WR",
@@ -2241,7 +2631,7 @@
       "player_id": "13199",
       "rank": 167,
       "original_ppr": 0.97,
-      "display_ppr": 0.97
+      "display_ppr": 0.87
     },
     {
       "position": "WR",
@@ -2249,7 +2639,7 @@
       "player_id": "5154",
       "rank": 168,
       "original_ppr": 0.97,
-      "display_ppr": 0.97
+      "display_ppr": 0.86
     },
     {
       "position": "QB",
@@ -2257,7 +2647,11 @@
       "player_id": "6770",
       "rank": 1,
       "original_ppr": 19.26,
-      "display_ppr": 21.43
+      "display_ppr": 21.43,
+      "team": "CIN",
+      "opponent": "CLE",
+      "model_score": 66.7,
+      "warning": "Questionable — availability unverified"
     },
     {
       "position": "QB",
@@ -2265,7 +2659,11 @@
       "player_id": "4984",
       "rank": 2,
       "original_ppr": 17.77,
-      "display_ppr": 20.25
+      "display_ppr": 20.25,
+      "team": "BUF",
+      "opponent": "NE",
+      "model_score": 61.2,
+      "warning": ""
     },
     {
       "position": "QB",
@@ -2273,15 +2671,24 @@
       "player_id": "7523",
       "rank": 3,
       "original_ppr": 19.23,
-      "display_ppr": 19.87
+      "display_ppr": 19.87,
+      "team": "JAX",
+      "opponent": "CHI",
+      "model_score": 67.6,
+      "warning": ""
     },
     {
       "position": "QB",
       "name": "Brock Purdy",
-      "player_id": null,
+      "player_id": "8183",
       "rank": 4,
       "original_ppr": null,
-      "display_ppr": null
+      "display_ppr": 19.86,
+      "team": "SF",
+      "opponent": "NYG",
+      "model_score": 62.4,
+      "warning": "Questionable — availability unverified; Starting status unverified",
+      "editorial_estimate": true
     },
     {
       "position": "QB",
@@ -2289,7 +2696,11 @@
       "player_id": "11560",
       "rank": 5,
       "original_ppr": 19.77,
-      "display_ppr": 19.85
+      "display_ppr": 19.85,
+      "team": "CHI",
+      "opponent": "JAX",
+      "model_score": 67.4,
+      "warning": "Questionable — availability unverified"
     },
     {
       "position": "QB",
@@ -2297,7 +2708,11 @@
       "player_id": "11566",
       "rank": 6,
       "original_ppr": 19.85,
-      "display_ppr": 19.77
+      "display_ppr": 19.77,
+      "team": "WAS",
+      "opponent": "TEN",
+      "model_score": 72.2,
+      "warning": ""
     },
     {
       "position": "QB",
@@ -2305,7 +2720,11 @@
       "player_id": "3163",
       "rank": 7,
       "original_ppr": 19.87,
-      "display_ppr": 19.26
+      "display_ppr": 19.26,
+      "team": "DET",
+      "opponent": "ATL",
+      "model_score": 64.7,
+      "warning": ""
     },
     {
       "position": "QB",
@@ -2313,7 +2732,11 @@
       "player_id": "3294",
       "rank": 8,
       "original_ppr": 21.43,
-      "display_ppr": 19.23
+      "display_ppr": 19.23,
+      "team": "DAL",
+      "opponent": "SEA",
+      "model_score": 72.5,
+      "warning": ""
     },
     {
       "position": "QB",
@@ -2321,7 +2744,11 @@
       "player_id": "9758",
       "rank": 9,
       "original_ppr": 18.11,
-      "display_ppr": 19.12
+      "display_ppr": 19.12,
+      "team": "HOU",
+      "opponent": "PIT",
+      "model_score": 65.3,
+      "warning": ""
     },
     {
       "position": "QB",
@@ -2329,7 +2756,11 @@
       "player_id": "6804",
       "rank": 10,
       "original_ppr": 15.19,
-      "display_ppr": 18.11
+      "display_ppr": 18.11,
+      "team": "GB",
+      "opponent": "NO",
+      "model_score": 54.3,
+      "warning": ""
     },
     {
       "position": "QB",
@@ -2337,7 +2768,11 @@
       "player_id": "11557",
       "rank": 11,
       "original_ppr": 15.17,
-      "display_ppr": 17.77
+      "display_ppr": 17.77,
+      "team": "PHI",
+      "opponent": "ARI",
+      "model_score": 62.6,
+      "warning": ""
     },
     {
       "position": "QB",
@@ -2345,7 +2780,11 @@
       "player_id": "4046",
       "rank": 12,
       "original_ppr": 16.12,
-      "display_ppr": 17.67
+      "display_ppr": 17.67,
+      "team": "KC",
+      "opponent": "LAR",
+      "model_score": 59.1,
+      "warning": ""
     },
     {
       "position": "QB",
@@ -2353,7 +2792,11 @@
       "player_id": "1166",
       "rank": 13,
       "original_ppr": 15.87,
-      "display_ppr": 17.36
+      "display_ppr": 17.36,
+      "team": "MIN",
+      "opponent": "CAR",
+      "model_score": 56.9,
+      "warning": ""
     },
     {
       "position": "QB",
@@ -2361,7 +2804,11 @@
       "player_id": "12522",
       "rank": 14,
       "original_ppr": 19.12,
-      "display_ppr": 17.19
+      "display_ppr": 17.19,
+      "team": "TEN",
+      "opponent": "WAS",
+      "model_score": 67,
+      "warning": ""
     },
     {
       "position": "QB",
@@ -2369,7 +2816,11 @@
       "player_id": "4943",
       "rank": 15,
       "original_ppr": 20.25,
-      "display_ppr": 16.74
+      "display_ppr": 16.74,
+      "team": "SEA",
+      "opponent": "DAL",
+      "model_score": 61.5,
+      "warning": ""
     },
     {
       "position": "QB",
@@ -2377,7 +2828,11 @@
       "player_id": "421",
       "rank": 16,
       "original_ppr": 13.42,
-      "display_ppr": 16.12
+      "display_ppr": 16.12,
+      "team": "LA",
+      "opponent": "KC",
+      "model_score": 49.7,
+      "warning": ""
     },
     {
       "position": "QB",
@@ -2385,7 +2840,11 @@
       "player_id": "11563",
       "rank": 17,
       "original_ppr": 15.29,
-      "display_ppr": 15.9
+      "display_ppr": 15.9,
+      "team": "DEN",
+      "opponent": "MIA",
+      "model_score": 60.8,
+      "warning": ""
     },
     {
       "position": "QB",
@@ -2393,7 +2852,11 @@
       "player_id": "11565",
       "rank": 18,
       "original_ppr": 17.36,
-      "display_ppr": 15.87
+      "display_ppr": 15.87,
+      "team": "NYG",
+      "opponent": "SF",
+      "model_score": 63.3,
+      "warning": ""
     },
     {
       "position": "QB",
@@ -2401,7 +2864,11 @@
       "player_id": "11559",
       "rank": 19,
       "original_ppr": 17.67,
-      "display_ppr": 15.29
+      "display_ppr": 15.29,
+      "team": "ATL",
+      "opponent": "DET",
+      "model_score": 64.2,
+      "warning": ""
     },
     {
       "position": "QB",
@@ -2409,15 +2876,24 @@
       "player_id": "9228",
       "rank": 20,
       "original_ppr": 16.74,
-      "display_ppr": 15.19
+      "display_ppr": 15.19,
+      "team": "CAR",
+      "opponent": "MIN",
+      "model_score": 52.4,
+      "warning": ""
     },
     {
       "position": "QB",
       "name": "Shedeur Sanders",
-      "player_id": null,
+      "player_id": "12524",
       "rank": 21,
       "original_ppr": null,
-      "display_ppr": null
+      "display_ppr": 15.18,
+      "team": "CLE",
+      "opponent": "CIN",
+      "model_score": 37.9,
+      "warning": "",
+      "editorial_estimate": true
     },
     {
       "position": "QB",
@@ -2425,7 +2901,11 @@
       "player_id": "7527",
       "rank": 22,
       "original_ppr": 9.36,
-      "display_ppr": 15.17
+      "display_ppr": 15.17,
+      "team": "SF",
+      "opponent": "NYG",
+      "model_score": 45.5,
+      "warning": "Starting status unverified"
     },
     {
       "position": "QB",
@@ -2433,15 +2913,24 @@
       "player_id": "4892",
       "rank": 23,
       "original_ppr": 12.23,
-      "display_ppr": 13.42
+      "display_ppr": 13.42,
+      "team": "TB",
+      "opponent": "LAC",
+      "model_score": 62.6,
+      "warning": ""
     },
     {
       "position": "QB",
       "name": "Justin Herbert",
-      "player_id": null,
+      "player_id": "6797",
       "rank": 24,
       "original_ppr": null,
-      "display_ppr": null
+      "display_ppr": 12.94,
+      "team": "LAC",
+      "opponent": "TB",
+      "model_score": 56.4,
+      "warning": "Questionable — availability unverified",
+      "editorial_estimate": true
     },
     {
       "position": "QB",
@@ -2497,7 +2986,11 @@
       "player_id": "8130",
       "rank": 1,
       "original_ppr": 17.63,
-      "display_ppr": 17.63
+      "display_ppr": 17.63,
+      "team": "ARI",
+      "opponent": "PHI",
+      "model_score": 67.9,
+      "warning": ""
     },
     {
       "position": "TE",
@@ -2505,7 +2998,11 @@
       "player_id": "4217",
       "rank": 2,
       "original_ppr": 14.1,
-      "display_ppr": 14.1
+      "display_ppr": 14.1,
+      "team": "SF",
+      "opponent": "NYG",
+      "model_score": 61.2,
+      "warning": ""
     },
     {
       "position": "TE",
@@ -2513,7 +3010,11 @@
       "player_id": "8131",
       "rank": 3,
       "original_ppr": 7.23,
-      "display_ppr": 13.94
+      "display_ppr": 13.94,
+      "team": "NYG",
+      "opponent": "SF",
+      "model_score": 44.5,
+      "warning": ""
     },
     {
       "position": "TE",
@@ -2521,7 +3022,11 @@
       "player_id": "12506",
       "rank": 4,
       "original_ppr": 11.8,
-      "display_ppr": 13.29
+      "display_ppr": 13.29,
+      "team": "CLE",
+      "opponent": "CIN",
+      "model_score": 53.6,
+      "warning": ""
     },
     {
       "position": "TE",
@@ -2529,7 +3034,11 @@
       "player_id": "5844",
       "rank": 5,
       "original_ppr": 13.29,
-      "display_ppr": 12.36
+      "display_ppr": 12.36,
+      "team": "MIN",
+      "opponent": "CAR",
+      "model_score": 59,
+      "warning": ""
     },
     {
       "position": "TE",
@@ -2537,7 +3046,11 @@
       "player_id": "1466",
       "rank": 6,
       "original_ppr": 13.94,
-      "display_ppr": 12.31
+      "display_ppr": 12.31,
+      "team": "KC",
+      "opponent": "LAR",
+      "model_score": 55.7,
+      "warning": ""
     },
     {
       "position": "TE",
@@ -2545,7 +3058,11 @@
       "player_id": "10859",
       "rank": 7,
       "original_ppr": 11.22,
-      "display_ppr": 11.8
+      "display_ppr": 11.8,
+      "team": "DET",
+      "opponent": "ATL",
+      "model_score": 53.1,
+      "warning": ""
     },
     {
       "position": "TE",
@@ -2553,7 +3070,11 @@
       "player_id": "8210",
       "rank": 8,
       "original_ppr": 12.36,
-      "display_ppr": 11.22
+      "display_ppr": 11.22,
+      "team": "WAS",
+      "opponent": "TEN",
+      "model_score": 52.6,
+      "warning": ""
     },
     {
       "position": "TE",
@@ -2561,7 +3082,11 @@
       "player_id": "7553",
       "rank": 9,
       "original_ppr": 10.86,
-      "display_ppr": 10.86
+      "display_ppr": 10.86,
+      "team": "ATL",
+      "opponent": "DET",
+      "model_score": 45.6,
+      "warning": ""
     },
     {
       "position": "TE",
@@ -2569,7 +3094,11 @@
       "player_id": "9484",
       "rank": 10,
       "original_ppr": 9.38,
-      "display_ppr": 10.12
+      "display_ppr": 10.12,
+      "team": "GB",
+      "opponent": "NO",
+      "model_score": 42.6,
+      "warning": ""
     },
     {
       "position": "TE",
@@ -2577,7 +3106,11 @@
       "player_id": "10236",
       "rank": 11,
       "original_ppr": 7.48,
-      "display_ppr": 9.95
+      "display_ppr": 9.95,
+      "team": "BUF",
+      "opponent": "NE",
+      "model_score": 38.1,
+      "warning": ""
     },
     {
       "position": "TE",
@@ -2585,7 +3118,11 @@
       "player_id": "4993",
       "rank": 12,
       "original_ppr": 6.89,
-      "display_ppr": 9.69
+      "display_ppr": 9.69,
+      "team": "CIN",
+      "opponent": "CLE",
+      "model_score": 39.4,
+      "warning": ""
     },
     {
       "position": "TE",
@@ -2593,7 +3130,11 @@
       "player_id": "13322",
       "rank": 13,
       "original_ppr": 7.15,
-      "display_ppr": 9.38
+      "display_ppr": 9.38,
+      "team": "CHI",
+      "opponent": "JAX",
+      "model_score": 39,
+      "warning": ""
     },
     {
       "position": "TE",
@@ -2601,7 +3142,11 @@
       "player_id": "3214",
       "rank": 14,
       "original_ppr": 10.12,
-      "display_ppr": 8.95
+      "display_ppr": 8.95,
+      "team": "NE",
+      "opponent": "BUF",
+      "model_score": 42.7,
+      "warning": ""
     },
     {
       "position": "TE",
@@ -2609,15 +3154,24 @@
       "player_id": "11603",
       "rank": 15,
       "original_ppr": 12.31,
-      "display_ppr": 8.76
+      "display_ppr": 8.76,
+      "team": "SEA",
+      "opponent": "DAL",
+      "model_score": 49.4,
+      "warning": ""
     },
     {
       "position": "TE",
       "name": "Tyler Higbee",
-      "player_id": null,
+      "player_id": "3271",
       "rank": 16,
       "original_ppr": null,
-      "display_ppr": null
+      "display_ppr": 8.52,
+      "team": "LA",
+      "opponent": "KC",
+      "model_score": 44.9,
+      "warning": "Questionable — availability unverified",
+      "editorial_estimate": true
     },
     {
       "position": "TE",
@@ -2625,7 +3179,11 @@
       "player_id": "6865",
       "rank": 17,
       "original_ppr": 5.52,
-      "display_ppr": 8.29
+      "display_ppr": 8.29,
+      "team": "LA",
+      "opponent": "KC",
+      "model_score": 40.7,
+      "warning": ""
     },
     {
       "position": "TE",
@@ -2633,7 +3191,11 @@
       "player_id": "8172",
       "rank": 18,
       "original_ppr": 9.95,
-      "display_ppr": 7.88
+      "display_ppr": 7.88,
+      "team": "MIA",
+      "opponent": "DEN",
+      "model_score": 47.3,
+      "warning": ""
     },
     {
       "position": "TE",
@@ -2641,7 +3203,11 @@
       "player_id": "5001",
       "rank": 19,
       "original_ppr": 7.73,
-      "display_ppr": 7.73
+      "display_ppr": 7.73,
+      "team": "HOU",
+      "opponent": "PIT",
+      "model_score": 41.2,
+      "warning": ""
     },
     {
       "position": "TE",
@@ -2649,7 +3215,11 @@
       "player_id": "7600",
       "rank": 20,
       "original_ppr": 6.96,
-      "display_ppr": 7.7
+      "display_ppr": 7.7,
+      "team": "PIT",
+      "opponent": "HOU",
+      "model_score": 38.5,
+      "warning": ""
     },
     {
       "position": "TE",
@@ -2657,7 +3227,11 @@
       "player_id": "2505",
       "rank": 21,
       "original_ppr": 8.95,
-      "display_ppr": 7.61
+      "display_ppr": 7.61,
+      "team": "CAR",
+      "opponent": "MIN",
+      "model_score": 37.2,
+      "warning": ""
     },
     {
       "position": "TE",
@@ -2665,7 +3239,11 @@
       "player_id": "12502",
       "rank": 22,
       "original_ppr": 8.76,
-      "display_ppr": 7.48
+      "display_ppr": 7.48,
+      "team": "TEN",
+      "opponent": "WAS",
+      "model_score": 44.4,
+      "warning": ""
     },
     {
       "position": "TE",
@@ -2673,15 +3251,24 @@
       "player_id": "8111",
       "rank": 23,
       "original_ppr": 5.72,
-      "display_ppr": 7.23
+      "display_ppr": 7.23,
+      "team": "TB",
+      "opponent": "LAC",
+      "model_score": 50.6,
+      "warning": ""
     },
     {
       "position": "TE",
       "name": "Dallas Goedert",
-      "player_id": null,
+      "player_id": "5022",
       "rank": 24,
       "original_ppr": null,
-      "display_ppr": null
+      "display_ppr": 7.19,
+      "team": "PHI",
+      "opponent": "ARI",
+      "model_score": 35.6,
+      "warning": "Questionable — availability unverified",
+      "editorial_estimate": true
     },
     {
       "position": "TE",
@@ -2801,7 +3388,7 @@
       "player_id": "5985",
       "rank": 39,
       "original_ppr": 4.38,
-      "display_ppr": 4.38
+      "display_ppr": 4.37
     },
     {
       "position": "TE",
