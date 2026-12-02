@@ -1076,6 +1076,15 @@ async function loadWeeklyPprProjections() {
 
 
 function getPlayerPprProjection(player) {
+  const original = getOriginalPlayerPprProjection(player);
+  if (!player || !week13DisplayActive()) return original;
+  const position = String(player.position || "").toUpperCase();
+  const ids = [player.nflId, player.id].filter(Boolean).map(String);
+  const e = WEEK13_DISPLAY_PPR.find(x => x.position === position && (normalizeName(x.name) === normalizeName(player.name) || (x.player_id !== null && ids.includes(String(x.player_id)))));
+  if (!e) return original;
+  return {...(original || {}), snapshot_week:13, player_id:e.player_id || original?.player_id || player.nflId || player.id, player_name:e.name, position, team:original?.team || e.team || player.team, opponent:original?.opponent || e.opponent || "", projected_ppr:e.display_ppr, projected_position_rank:e.rank, editorial_estimate:!!e.editorial_estimate, editorial_warning:e.warning};
+}
+function getOriginalPlayerPprProjection(player) {
   if (!player) {
     return null;
   }
