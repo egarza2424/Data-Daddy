@@ -1591,6 +1591,23 @@ function renderWeek10PublishedSleepers(grid, weekBadge) {
   }
 }
 
+const WEEK13_PUBLISHED_SLEEPERS = [{"position":"RB","name":"Chris Rodriguez Jr.","rank":1,"dd":17,"espn":41,"gap":24,"matchup":80,"opponent":"CHI","warning":"Upside depends on Tuten (questionable)."},{"position":"RB","name":"Will Shipley","rank":2,"dd":27,"espn":46,"gap":19,"matchup":60,"opponent":"ARI","warning":"Role depends on Barkley (questionable)."},{"position":"RB","name":"Aaron Jones Sr.","rank":3,"dd":21,"espn":27,"gap":6,"matchup":74,"opponent":"CAR","warning":""},{"position":"RB","name":"Jacory Croskey-Merritt","rank":4,"dd":18,"espn":24,"gap":6,"matchup":59,"opponent":"TEN","warning":""},{"position":"RB","name":"Kyle Monangai","rank":5,"dd":30,"espn":36,"gap":6,"matchup":36,"opponent":"JAX","warning":""},{"position":"WR","name":"KC Concepcion Jr.","rank":1,"dd":23,"espn":33,"gap":10,"matchup":41,"opponent":"CIN","warning":""},{"position":"WR","name":"Jordyn Tyson","rank":2,"dd":30,"espn":39,"gap":9,"matchup":43,"opponent":"GB","warning":""},{"position":"WR","name":"Jaylen Waddle","rank":3,"dd":32,"espn":38,"gap":6,"matchup":41,"opponent":"MIA","warning":""},{"position":"WR","name":"Makai Lemon","rank":4,"dd":38,"espn":44,"gap":6,"matchup":42,"opponent":"ARI","warning":"Role may benefit if DeVonta Smith is limited."},{"position":"WR","name":"Carnell Tate","rank":5,"dd":13,"espn":18,"gap":5,"matchup":28,"opponent":"WAS","warning":""},{"position":"QB","name":"Matthew Stafford","rank":1,"dd":16,"espn":23,"gap":7,"matchup":26,"opponent":"KC","warning":""},{"position":"QB","name":"Caleb Williams","rank":2,"dd":5,"espn":11,"gap":6,"matchup":60,"opponent":"JAX","warning":"Questionable; monitor availability."},{"position":"QB","name":"Trevor Lawrence","rank":3,"dd":3,"espn":6,"gap":3,"matchup":38,"opponent":"CHI","warning":""},{"position":"QB","name":"Patrick Mahomes","rank":4,"dd":12,"espn":15,"gap":3,"matchup":27,"opponent":"LAR","warning":""},{"position":"QB","name":"Michael Penix Jr.","rank":5,"dd":19,"espn":22,"gap":3,"matchup":48,"opponent":"DET","warning":""},{"position":"TE","name":"Mike Gesicki","rank":1,"dd":12,"espn":21,"gap":9,"matchup":51,"opponent":"CLE","warning":""},{"position":"TE","name":"Tyler Higbee","rank":2,"dd":16,"espn":24,"gap":8,"matchup":44,"opponent":"KC","warning":"Questionable; monitor availability."},{"position":"TE","name":"Sam Roush","rank":3,"dd":13,"espn":20,"gap":7,"matchup":42,"opponent":"JAX","warning":""},{"position":"TE","name":"Colby Parkinson","rank":4,"dd":17,"espn":22,"gap":5,"matchup":44,"opponent":"KC","warning":"Role depends on Higbee (questionable)."},{"position":"TE","name":"Harold Fannin Jr.","rank":5,"dd":4,"espn":7,"gap":3,"matchup":37,"opponent":"CIN","warning":"Questionable in supplied ESPN rankings; monitor availability."}];
+function renderWeek13PublishedSleepers(grid, weekBadge) {
+  if (weekBadge) weekBadge.textContent = "WEEK 13";
+  grid.replaceChildren();
+  for (const p of WEEK13_PUBLISHED_SLEEPERS.filter(p=>currentSleeperPosition==="ALL"||currentSleeperPosition===p.position)) {
+    const card=document.createElement("article"); card.className="sleeper-card";
+    const top=document.createElement("div"); top.className="sleeper-card-top"; top.textContent="#"+p.rank+" • "+p.position+" • WEEK 13 SLEEPER";
+    const heading=document.createElement("h3"); heading.textContent=p.name;
+    const subtitle=document.createElement("p"); subtitle.textContent="Opponent: "+p.opponent;
+    const metrics=document.createElement("div"); metrics.className="sleeper-metrics";
+    for(const [label,value] of [["DD AI RANK",p.position+p.dd],["ESPN RANK",p.position+p.espn],["RANK EDGE","+"+p.gap],["MATCHUP SCORE",p.matchup+"/80"]]){
+      const metric=document.createElement("div"), lbl=document.createElement("span"), val=document.createElement("strong"); lbl.textContent=label;val.textContent=value;metric.append(lbl,val);metrics.appendChild(metric);
+    }
+    const note=document.createElement("p"); note.textContent=p.warning||"Monitor current-week availability and role before kickoff.";
+    card.append(top,heading,subtitle,metrics,note);grid.appendChild(card);
+  }
+}
 function renderWeeklySleepers() {
   const grid =
     document.getElementById(
@@ -1606,6 +1623,10 @@ function renderWeeklySleepers() {
       "sleepersWeekBadge"
     );
 
+  if (!snapshotWeek && Number(document.documentElement.dataset.targetWeek) === 13 && currentSleeperPosition !== "DST") {
+    renderWeek13PublishedSleepers(grid, weekBadge);
+    return;
+  }
   if (!snapshotWeek && Number(document.documentElement.dataset.targetWeek) === 10 &&
       currentSleeperPosition !== "DST") {
     renderWeek10PublishedSleepers(grid, weekBadge);
