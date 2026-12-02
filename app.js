@@ -1938,362 +1938,375 @@ async function loadWaiverWire() {
     return;
   }
 
-  // Week 12 approved editorial waiver order; independent of all projection models.
-  const editorial12 = {
+  // Week 13 approved editorial waiver order; independent of projection models.
+  const editorial13 = {
+  "week": 13,
   "lists": {
     "overall": [
-      "Antonio Williams",
-      "Jacory Croskey-Merritt",
-      "Konata Mumpfield",
       "Chris Rodriguez Jr.",
-      "Kenneth Gainwell",
-      "Caleb Douglas",
-      "Tre Tucker",
-      "Fernando Mendoza",
-      "Tyler Higbee",
-      "Kaelon Black",
+      "Josh Cameron",
+      "Malachi Fields",
+      "Konata Mumpfield",
+      "Jacory Croskey-Merritt",
       "Justice Hill",
-      "Dylan Sampson",
-      "Adonai Mitchell",
+      "Cam Ward",
+      "Kaelon Black",
+      "Caleb Douglas",
+      "Samaje Perine",
+      "Joe Milton",
+      "Tyler Allgeier",
+      "Tre Harris",
+      "Makai Lemon",
+      "Greg Dulcich",
+      "Devaughn Vele",
+      "Jerry Jeudy",
       "Will Shipley",
       "Chimere Dike",
-      "Xavier Hutchinson",
-      "Chig Okonkwo",
-      "Germie Bernard",
-      "Cam Ward",
-      "Ted Hurst III",
-      "Justin Herbert",
-      "Bam Knight"
+      "Anthony Richardson"
     ],
     "RB": [
-      "Jacory Croskey-Merritt",
       "Chris Rodriguez Jr.",
-      "Kenneth Gainwell",
-      "Kaelon Black",
+      "Jacory Croskey-Merritt",
       "Justice Hill",
-      "Dylan Sampson",
-      "Will Shipley",
-      "Bam Knight",
-      "Kaleb Johnson",
-      "Samaje Perine"
+      "Kaelon Black",
+      "Samaje Perine",
+      "Tyler Allgeier",
+      "Will Shipley"
     ],
     "WR": [
-      "Antonio Williams",
+      "Josh Cameron",
+      "Malachi Fields",
       "Konata Mumpfield",
       "Caleb Douglas",
-      "Tre Tucker",
-      "Adonai Mitchell",
-      "Chimere Dike",
-      "Xavier Hutchinson",
-      "Germie Bernard",
-      "Ted Hurst III",
-      "Rashod Bateman"
+      "Tre Harris",
+      "Makai Lemon",
+      "Devaughn Vele",
+      "Jerry Jeudy",
+      "Chimere Dike"
     ],
     "QB": [
-      "Fernando Mendoza",
       "Cam Ward",
-      "Justin Herbert",
-      "Deshaun Watson",
-      "Anthony Richardson Sr."
+      "Joe Milton",
+      "Anthony Richardson"
     ],
     "TE": [
-      "Tyler Higbee",
-      "Chig Okonkwo",
-      "Mike Gesicki",
-      "Pat Freiermuth",
-      "Darren Waller"
+      "Greg Dulcich"
     ]
   },
   "players": [
     {
-      "name": "Antonio Williams",
-      "team": "WAS",
-      "opponent": "ARI",
-      "ownership": 22.1,
-      "matchup": 33,
+      "name": "Chris Rodriguez Jr.",
+      "position": "RB",
+      "team": "JAX",
+      "opponent": "CHI",
+      "ownership": 52.94,
+      "matchup": 80,
       "injury": null,
-      "note": null
+      "note": null,
+      "ownership_source": {
+        "percent": 52.94,
+        "source": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/players?scoringPeriodId=0&view=kona_player_info",
+        "checked_at": "2026-12-01T10:31:37+00:00"
+      }
     },
     {
-      "name": "Jacory Croskey-Merritt",
-      "team": "WAS",
-      "opponent": "ARI",
-      "ownership": 45.55,
-      "matchup": 67,
+      "name": "Josh Cameron",
+      "position": "WR",
+      "team": "JAX",
+      "opponent": "CHI",
+      "ownership": 18.07,
+      "matchup": 51,
       "injury": null,
-      "note": null
+      "note": null,
+      "ownership_source": {
+        "percent": 18.07,
+        "source": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/players?scoringPeriodId=0&view=kona_player_info",
+        "checked_at": "2026-12-01T10:31:37+00:00"
+      }
+    },
+    {
+      "name": "Malachi Fields",
+      "position": "WR",
+      "team": "NYG",
+      "opponent": "SF",
+      "ownership": 7.75,
+      "matchup": 79,
+      "injury": null,
+      "note": null,
+      "ownership_source": {
+        "percent": 7.75,
+        "source": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/players?scoringPeriodId=0&view=kona_player_info",
+        "checked_at": "2026-12-01T10:31:37+00:00"
+      }
     },
     {
       "name": "Konata Mumpfield",
+      "position": "WR",
       "team": "LAR",
-      "opponent": "GB",
-      "ownership": 10.06,
-      "matchup": 42,
+      "opponent": "KC",
+      "ownership": 16.47,
+      "matchup": 40,
       "injury": null,
-      "note": null
+      "note": null,
+      "ownership_source": {
+        "percent": 16.47,
+        "source": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/players?scoringPeriodId=0&view=kona_player_info",
+        "checked_at": "2026-12-01T10:31:37+00:00"
+      }
     },
     {
-      "name": "Chris Rodriguez Jr.",
-      "team": "JAX",
+      "name": "Jacory Croskey-Merritt",
+      "position": "RB",
+      "team": "WAS",
       "opponent": "TEN",
-      "ownership": 16.78,
-      "matchup": 57,
+      "ownership": 64.75,
+      "matchup": 64,
       "injury": null,
-      "note": null
-    },
-    {
-      "name": "Kenneth Gainwell",
-      "team": "TB",
-      "opponent": "CAR",
-      "ownership": 59.7,
-      "matchup": 73,
-      "injury": null,
-      "note": null
-    },
-    {
-      "name": "Caleb Douglas",
-      "team": "MIA",
-      "opponent": "NYJ",
-      "ownership": 36.17,
-      "matchup": 28,
-      "injury": null,
-      "note": null
-    },
-    {
-      "name": "Tre Tucker",
-      "team": "LV",
-      "opponent": "CLE",
-      "ownership": 51.27,
-      "matchup": 32,
-      "injury": null,
-      "note": null
-    },
-    {
-      "name": "Fernando Mendoza",
-      "team": "LV",
-      "opponent": "CLE",
-      "ownership": 22.28,
-      "matchup": 37,
-      "injury": null,
-      "note": null
-    },
-    {
-      "name": "Tyler Higbee",
-      "team": "LAR",
-      "opponent": "GB",
-      "ownership": 7.09,
-      "matchup": 46,
-      "injury": null,
-      "note": null
-    },
-    {
-      "name": "Kaelon Black",
-      "team": "SF",
-      "opponent": "SEA",
-      "ownership": 37.74,
-      "matchup": 39,
-      "injury": null,
-      "note": null
+      "note": null,
+      "ownership_source": {
+        "percent": 64.75,
+        "source": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/players?scoringPeriodId=0&view=kona_player_info",
+        "checked_at": "2026-12-01T10:31:37+00:00"
+      }
     },
     {
       "name": "Justice Hill",
+      "position": "RB",
       "team": "BAL",
-      "opponent": "HOU",
-      "ownership": 25.61,
-      "matchup": 42,
+      "opponent": "BYE",
+      "ownership": 34.56,
+      "matchup": null,
       "injury": null,
-      "note": null
-    },
-    {
-      "name": "Dylan Sampson",
-      "team": "CLE",
-      "opponent": "LV",
-      "ownership": 19.22,
-      "matchup": 72,
-      "injury": null,
-      "note": null
-    },
-    {
-      "name": "Adonai Mitchell",
-      "team": "NYJ",
-      "opponent": "MIA",
-      "ownership": 47.87,
-      "matchup": 32,
-      "injury": null,
-      "note": null
-    },
-    {
-      "name": "Will Shipley",
-      "team": "PHI",
-      "opponent": "DAL",
-      "ownership": 2.4,
-      "matchup": 80,
-      "injury": "QUESTIONABLE — availability not confirmed",
-      "note": null
-    },
-    {
-      "name": "Chimere Dike",
-      "team": "TEN",
-      "opponent": "JAX",
-      "ownership": 2.89,
-      "matchup": 20,
-      "injury": null,
-      "note": null
-    },
-    {
-      "name": "Xavier Hutchinson",
-      "team": "HOU",
-      "opponent": "BAL",
-      "ownership": 45.71,
-      "matchup": 25,
-      "injury": null,
-      "note": null
-    },
-    {
-      "name": "Chig Okonkwo",
-      "team": "WAS",
-      "opponent": "ARI",
-      "ownership": 60.74,
-      "matchup": 76,
-      "injury": null,
-      "note": null
-    },
-    {
-      "name": "Germie Bernard",
-      "team": "PIT",
-      "opponent": "DEN",
-      "ownership": 40.86,
-      "matchup": 32,
-      "injury": null,
-      "note": null
+      "note": "Bye week — playoff stash",
+      "ownership_source": {
+        "percent": 34.56,
+        "source": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/players?scoringPeriodId=0&view=kona_player_info",
+        "checked_at": "2026-12-01T10:31:37+00:00"
+      }
     },
     {
       "name": "Cam Ward",
+      "position": "QB",
       "team": "TEN",
-      "opponent": "JAX",
-      "ownership": 36.55,
-      "matchup": 35,
-      "injury": null,
-      "note": null
-    },
-    {
-      "name": "Ted Hurst III",
-      "team": "TB",
-      "opponent": "CAR",
-      "ownership": 1.84,
-      "matchup": 39,
-      "injury": null,
-      "note": null
-    },
-    {
-      "name": "Justin Herbert",
-      "team": "LAC",
-      "opponent": "NE",
-      "ownership": 36.44,
-      "matchup": 56,
-      "injury": "QUESTIONABLE — availability not confirmed",
-      "note": null
-    },
-    {
-      "name": "Bam Knight",
-      "team": "ARI",
       "opponent": "WAS",
-      "ownership": 7.01,
+      "ownership": 26.2,
       "matchup": 57,
       "injury": null,
-      "note": null
+      "note": null,
+      "ownership_source": {
+        "percent": 26.2,
+        "source": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/players?scoringPeriodId=0&view=kona_player_info",
+        "checked_at": "2026-12-01T10:31:37+00:00"
+      }
     },
     {
-      "name": "Deshaun Watson",
-      "team": "CLE",
-      "opponent": "LV",
-      "ownership": 11.24,
-      "matchup": 45,
-      "injury": null,
-      "note": null
-    },
-    {
-      "name": "Anthony Richardson Sr.",
-      "team": "IND",
+      "name": "Kaelon Black",
+      "position": "RB",
+      "team": "SF",
       "opponent": "NYG",
-      "ownership": 0.2,
-      "matchup": 41,
+      "ownership": 35.05,
+      "matchup": 54,
       "injury": null,
-      "note": "ESPN ownership reported by PFF Nov 22; direct API match unavailable"
+      "note": null,
+      "ownership_source": {
+        "percent": 35.05,
+        "source": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/players?scoringPeriodId=0&view=kona_player_info",
+        "checked_at": "2026-12-01T10:31:37+00:00"
+      }
     },
     {
-      "name": "Kaleb Johnson",
-      "team": "GB",
-      "opponent": "LA",
-      "ownership": 6.91,
-      "matchup": 20,
+      "name": "Caleb Douglas",
+      "position": "WR",
+      "team": "MIA",
+      "opponent": "DEN",
+      "ownership": 38.01,
+      "matchup": 49,
       "injury": null,
-      "note": null
+      "note": null,
+      "ownership_source": {
+        "percent": 38.01,
+        "source": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/players?scoringPeriodId=0&view=kona_player_info",
+        "checked_at": "2026-12-01T10:31:37+00:00"
+      }
     },
     {
       "name": "Samaje Perine",
+      "position": "RB",
       "team": "CIN",
-      "opponent": "NO",
-      "ownership": 16.91,
-      "matchup": 56,
+      "opponent": "CLE",
+      "ownership": 22.61,
+      "matchup": 46,
       "injury": null,
-      "note": null
+      "note": null,
+      "ownership_source": {
+        "percent": 22.61,
+        "source": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/players?scoringPeriodId=0&view=kona_player_info",
+        "checked_at": "2026-12-01T10:31:37+00:00"
+      }
     },
     {
-      "name": "Mike Gesicki",
-      "team": "CIN",
-      "opponent": "NO",
-      "ownership": 30.64,
-      "matchup": 48,
-      "injury": null,
-      "note": null
+      "name": "Joe Milton",
+      "position": "QB",
+      "team": "PHI",
+      "opponent": "ARI",
+      "ownership": 5,
+      "matchup": null,
+      "note": "ESPN ownership via NFL.com and Sharp Football, Dec 1; matchup score unavailable"
     },
     {
-      "name": "Pat Freiermuth",
-      "team": "PIT",
-      "opponent": "DEN",
-      "ownership": 44.04,
-      "matchup": 80,
+      "name": "Tyler Allgeier",
+      "position": "RB",
+      "team": "ARI",
+      "opponent": "PHI",
+      "ownership": 49.75,
+      "matchup": 49,
       "injury": null,
-      "note": null
+      "note": null,
+      "ownership_source": {
+        "percent": 49.75,
+        "source": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/players?scoringPeriodId=0&view=kona_player_info",
+        "checked_at": "2026-12-01T10:31:37+00:00"
+      }
     },
     {
-      "name": "Darren Waller",
-      "team": "CAR",
+      "name": "Tre Harris",
+      "position": "WR",
+      "team": "LAC",
       "opponent": "TB",
-      "ownership": 27.74,
-      "matchup": 44,
+      "ownership": 3.42,
+      "matchup": 64,
       "injury": null,
-      "note": null
+      "note": null,
+      "ownership_source": {
+        "percent": 3.42,
+        "source": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/players?scoringPeriodId=0&view=kona_player_info",
+        "checked_at": "2026-12-01T10:31:37+00:00"
+      }
     },
     {
-      "name": "Rashod Bateman",
-      "team": "BAL",
-      "opponent": "HOU",
-      "ownership": 6.69,
-      "matchup": 28,
+      "name": "Makai Lemon",
+      "position": "WR",
+      "team": "PHI",
+      "opponent": "ARI",
+      "ownership": 41.86,
+      "matchup": 51,
       "injury": null,
-      "note": null
+      "note": null,
+      "ownership_source": {
+        "percent": 41.86,
+        "source": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/players?scoringPeriodId=0&view=kona_player_info",
+        "checked_at": "2026-12-01T10:31:37+00:00"
+      }
+    },
+    {
+      "name": "Greg Dulcich",
+      "position": "TE",
+      "team": "MIA",
+      "opponent": "DEN",
+      "ownership": 2.2,
+      "matchup": 66,
+      "injury": null,
+      "note": null,
+      "ownership_source": {
+        "percent": 2.2,
+        "source": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/players?scoringPeriodId=0&view=kona_player_info",
+        "checked_at": "2026-12-01T10:31:37+00:00"
+      }
+    },
+    {
+      "name": "Devaughn Vele",
+      "position": "WR",
+      "team": "NO",
+      "opponent": "GB",
+      "ownership": 35.02,
+      "matchup": 52,
+      "injury": null,
+      "note": null,
+      "ownership_source": {
+        "percent": 35.02,
+        "source": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/players?scoringPeriodId=0&view=kona_player_info",
+        "checked_at": "2026-12-01T10:31:37+00:00"
+      }
+    },
+    {
+      "name": "Jerry Jeudy",
+      "position": "WR",
+      "team": "CLE",
+      "opponent": "CIN",
+      "ownership": 7.52,
+      "matchup": 51,
+      "injury": null,
+      "note": null,
+      "ownership_source": {
+        "percent": 7.52,
+        "source": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/players?scoringPeriodId=0&view=kona_player_info",
+        "checked_at": "2026-12-01T10:31:37+00:00"
+      }
+    },
+    {
+      "name": "Will Shipley",
+      "position": "RB",
+      "team": "PHI",
+      "opponent": "ARI",
+      "ownership": 2.93,
+      "matchup": 65,
+      "injury": null,
+      "note": "Role depends on Barkley availability",
+      "ownership_source": {
+        "percent": 2.93,
+        "source": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/players?scoringPeriodId=0&view=kona_player_info",
+        "checked_at": "2026-12-01T10:31:37+00:00"
+      }
+    },
+    {
+      "name": "Chimere Dike",
+      "position": "WR",
+      "team": "TEN",
+      "opponent": "WAS",
+      "ownership": 4.91,
+      "matchup": 41,
+      "injury": null,
+      "note": null,
+      "ownership_source": {
+        "percent": 4.91,
+        "source": "https://lm-api-reads.fantasy.espn.com/apis/v3/games/ffl/seasons/2026/players?scoringPeriodId=0&view=kona_player_info",
+        "checked_at": "2026-12-01T10:31:37+00:00"
+      }
+    },
+    {
+      "name": "Anthony Richardson",
+      "position": "QB",
+      "team": "IND",
+      "opponent": "BYE",
+      "ownership": 4,
+      "matchup": null,
+      "note": "ESPN ownership via Edgehalla, Dec 1 (rounded); playoff stash"
     }
+  ],
+  "ownership_date": "2026-12-01",
+  "matchup_method": "Linear 0–100 to 20–80; missing remains null",
+  "supplemental_sources": [
+    "https://www.nfl.com/news/2026-nfl-fantasy-football-waiver-wire-week-13-wr-konata-mumpfield-qb-cam-ward-among-top-targets",
+    "https://www.edgehalla.com/fantasy-football/waiver-wire-pickups"
   ]
 };
-  if (weekBadge) weekBadge.textContent = "WEEK 12";
+  if (weekBadge) weekBadge.textContent = "WEEK 13";
   container.replaceChildren();
   const heading12 = document.createElement("h3");
-  heading12.textContent = "DATA DADDY — WEEK 12 WAIVER WIRE";
+  heading12.textContent = "DATA DADDY — WEEK 13 WAIVER WIRE";
   container.appendChild(heading12);
   const intro12 = document.createElement("p");
-  intro12.textContent = "Approved editorial priorities. ESPN rostered cutoff: under 65%. Ownership and matchup snapshot: Nov 24, 2026 (Pacific). Matchups normalized 20–80 from defensive PPR allowed. Injury status may change; waiver picks are not start recommendations.";
+  intro12.textContent = "Approved editorial priorities. ESPN rostered cutoff: under 65%. Ownership and matchup snapshot: Dec 1, 2026; two QB figures from ESPN-based published sources. Matchups normalized 20–80 from defensive PPR allowed. Injury status may change; waiver picks are not start recommendations.";
   container.appendChild(intro12);
-  const positions12 = Object.fromEntries(["QB","RB","WR","TE"].flatMap(pos => editorial12.lists[pos].map(name => [name,pos])));
-  const playerMap12 = new Map(editorial12.players.map(p => [p.name,p]));
-  for (const [label,key] of [["TOP 22 OVERALL","overall"],["TOP 10 RUNNING BACKS","RB"],["TOP 10 WIDE RECEIVERS","WR"],["TOP 5 QUARTERBACKS","QB"],["TOP 5 TIGHT ENDS","TE"]]) {
+  const positions12 = Object.fromEntries(["QB","RB","WR","TE"].flatMap(pos => editorial13.lists[pos].map(name => [name,pos])));
+  const playerMap12 = new Map(editorial13.players.map(p => [p.name,p]));
+  for (const [label,key] of [["TOP 20 OVERALL","overall"],["TOP 7 RUNNING BACKS","RB"],["TOP 9 WIDE RECEIVERS","WR"],["TOP 3 QUARTERBACKS","QB"],["TOP TIGHT END","TE"]]) {
     const section = document.createElement("section");
     section.className = "waiver-editorial-section";
     const heading = document.createElement("h4");
     heading.textContent = label;
     section.appendChild(heading);
-    editorial12.lists[key].forEach((name,i) => {
+    editorial13.lists[key].forEach((name,i) => {
       const p = playerMap12.get(name);
       const row = document.createElement("div");
       row.className = "waiver-player";
@@ -2301,7 +2314,7 @@ async function loadWaiverWire() {
       header.textContent = "#" + (i+1) + " " + name + " (" + positions12[name] + " • " + p.team + ")";
       row.appendChild(header);
       const detail = document.createElement("p");
-      detail.textContent = "ESPN rostered: " + p.ownership.toFixed(2) + "% • Opponent: " + p.opponent + " • Matchup: " + p.matchup + "/80";
+      detail.textContent = "ESPN rostered: " + p.ownership.toFixed(2) + "% • Opponent: " + p.opponent + " • Matchup: " + (p.matchup == null ? "N/A" : p.matchup + "/80");
       if (p.injury) detail.textContent += " • " + p.injury;
       if (p.note) detail.textContent += " • " + p.note;
       row.appendChild(detail);
