@@ -222,6 +222,61 @@
       "matchup": 37,
       "opponent": "CIN",
       "warning": "Questionable in supplied ESPN rankings; monitor availability."
+    },
+    {
+      "position": "DST",
+      "name": "Washington Commanders",
+      "rank": 1,
+      "dd": 9,
+      "espn": 17,
+      "gap": 8,
+      "matchup": null,
+      "opponent": "@ TEN",
+      "warning": ""
+    },
+    {
+      "position": "DST",
+      "name": "Cleveland Browns",
+      "rank": 2,
+      "dd": 13,
+      "espn": 20,
+      "gap": 7,
+      "matchup": null,
+      "opponent": "vs. CIN",
+      "warning": ""
+    },
+    {
+      "position": "DST",
+      "name": "Houston Texans",
+      "rank": 3,
+      "dd": 5,
+      "espn": 11,
+      "gap": 6,
+      "matchup": null,
+      "opponent": "@ PIT",
+      "warning": ""
+    },
+    {
+      "position": "DST",
+      "name": "Minnesota Vikings",
+      "rank": 4,
+      "dd": 1,
+      "espn": 7,
+      "gap": 6,
+      "matchup": null,
+      "opponent": "vs. CAR",
+      "warning": ""
+    },
+    {
+      "position": "DST",
+      "name": "Seattle Seahawks",
+      "rank": 5,
+      "dd": 14,
+      "espn": 16,
+      "gap": 2,
+      "matchup": null,
+      "opponent": "vs. DAL",
+      "warning": ""
     }
   ]
 }
