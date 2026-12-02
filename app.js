@@ -10574,6 +10574,10 @@ function getPlayerPositionRank(player, profile) {
   if (!player || !player.position) {
     return null;
   }
+  if (week13DisplayActive()) {
+    const projection = getPlayerPprProjection(player);
+    if (Number.isFinite(projection?.projected_position_rank)) return projection.projected_position_rank;
+  }
 
   const rankings =
     getPositionRankings(player.position, profile);
@@ -11282,9 +11286,9 @@ function comparePlayers() {
 
   const profile = riskSelect.value;
 
-  const scoreA = calculateScore(playerA, profile);
-  const scoreB = calculateScore(playerB, profile);
-  const scoreC = calculateScore(playerC, profile);
+  const scoreA = getDisplayedAiScore(playerA, profile);
+  const scoreB = getDisplayedAiScore(playerB, profile);
+  const scoreC = getDisplayedAiScore(playerC, profile);
 
   const positionRankA = getPlayerPositionRank(playerA, profile);
   const positionRankB = getPlayerPositionRank(playerB, profile);
