@@ -1604,8 +1604,16 @@ function renderWeek13PublishedSleepers(grid, weekBadge) {
     for(const [label,value] of [["DD AI RANK",p.position+p.dd],["ESPN RANK",p.position+p.espn],["RANK EDGE","+"+p.gap],["MATCHUP SCORE",p.matchup+"/80"]]){
       const metric=document.createElement("div"), lbl=document.createElement("span"), val=document.createElement("strong"); lbl.textContent=label;val.textContent=value;metric.append(lbl,val);metrics.appendChild(metric);
     }
-    const note=document.createElement("p"); note.textContent=p.warning||"Monitor current-week availability and role before kickoff.";
-    card.append(top,heading,subtitle,metrics,note);grid.appendChild(card);
+    card.append(top,heading,subtitle,metrics);
+    if(p.warning){
+      const warning=document.createElement("div");
+      warning.className="sleeper-injury-warning";
+      warning.style.cssText="margin-top:12px;padding:10px 12px;border:1px solid #b7791f;border-radius:8px;background:rgba(183,121,31,.12);color:#eab65b;font-size:.85rem;line-height:1.45";
+      const label=document.createElement("strong");label.textContent="⚠ INJURY / ROLE WATCH";
+      const note=document.createElement("p");note.style.margin="5px 0 0";note.textContent=p.warning;
+      warning.append(label,note);card.appendChild(warning);
+    }
+    grid.appendChild(card);
   }
 }
 function renderWeeklySleepers() {
