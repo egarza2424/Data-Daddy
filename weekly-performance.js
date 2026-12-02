@@ -104,6 +104,14 @@
         "Predicted #"+r.predicted+" → actual #"+r.actual,
         number(r.actual_ppr).toFixed(1)+" actual PPR"+(r.projectedPpr===null?"": " vs "+r.projectedPpr.toFixed(1)+" projected ("+(r.pprError>=0?"+":"")+r.pprError.toFixed(1)+")")+" · "+r.delta+"-rank difference"+(category==="misses" && (reports.injuries||[]).some(i=>Number(i.week)===week && i.player_name===r.player_name && i.position===r.position && i.in_game_injury_verified==="True") ? " · Injured During Game" : ""))).join("")||"<p>No qualifying examples.</p>";
     } else {
+      if(week===12){
+        const picks=(reports.week12Waiver||[]).filter(r=>position==="ALL"||r.position===position);
+        const matched=picks.filter(r=>r.actual_ppr!==null&&Number.isFinite(r.actual_ppr));
+        const hits=matched.filter(r=>r.hit).sort((a,b)=>b.actual_ppr-a.actual_ppr);
+        note.textContent=picks.length?"Week 12 · Preliminary waiver review: "+hits.length+"/"+matched.length+" matched recommendations met the PPR threshold"+(matched.length?" ("+(100*hits.length/matched.length).toFixed(1)+"%)":"")+". "+(picks.length-matched.length)+" unmatched excluded. Screenshot-recovered recommendations; kickoff timing, participation and scoring not independently verified.":"Week 12 waiver review unavailable.";
+        list.innerHTML=hits.map(r=>card(r.name+" · "+r.position+" · HIT (preliminary)", "Positional waiver pick #"+r.rank, r.actual_ppr.toFixed(2)+" actual PPR · threshold "+r.threshold)).join("")||"<p>No qualifying preliminary waiver hits in this position.</p>";
+        return;
+      }
       const records=(reports.waiver||[]).filter(r=>Number(r.target_week)===week&&
         r.eligible_for_predictive_accuracy==="True"&&r.result_status==="recorded_game"&&
         r.actual_ppr!==""&&Number.isFinite(number(r.actual_ppr))&&
@@ -194,12 +202,13 @@
       catch(e){state.reports.sleepers=[];}
       try {state.reports.waiver=await load("data/waiver_validation/waiver_prediction_audit.csv");}
       catch(e){state.reports.waiver=[];}
+      if(latest===12){try{const response=await fetch("projection-model/validation/week12_waiver_screenshot_review.json?t="+Date.now(),{cache:"no-store"});if(!response.ok)throw Error("Missing waiver review");state.reports.week12Waiver=(await response.json()).rows;}catch(e){state.reports.week12Waiver=[];}}
       try {state.reports.injuries=await load("data/verified_in_game_injuries_2026.csv");}
       catch(e){state.reports.injuries=[];}
       render();
       if(state.provisional){const note=root.querySelector("#trackerNote");note.textContent="PRELIMINARY · Monday players excluded · "+note.textContent;}
     }catch(e){status.textContent="Weekly audit data is not available yet.";const chart=document.getElementById("trackerAccuracyChart");if(chart)chart.textContent="No completed weekly accuracy audit available yet.";root.querySelector("#trackerCards").innerHTML="";}
   }
-  (async function showWeek12(){try{const response=await fetch("projection-model/validation/week12_preliminary_accuracy_review.json",{cache:"no-store"});if(!response.ok)return;const a=await response.json();const banner=document.createElement("div");banner.className="tracker-audit-pending";banner.setAttribute("role","status");banner.textContent="Week 12 · Preliminary audit: "+a.matched+"/"+a.projection_rows+" matched · MAE "+a.overall.mae.toFixed(2)+" · RMSE "+a.overall.rmse.toFixed(2)+" · 56 zero scores with participation unverified · 6 reported OUT, unverified · 104 other unmatched. No sleeper recommendations published. Waiver results unavailable. Not final predictive accuracy.";root.prepend(banner);}catch(e){console.warn(e);}})();
+  (async function showWeek12(){try{const response=await fetch("projection-model/validation/week12_preliminary_accuracy_review.json",{cache:"no-store"});if(!response.ok)return;const a=await response.json();const banner=document.createElement("div");banner.className="tracker-audit-pending";banner.setAttribute("role","status");banner.textContent="Week 12 · Preliminary audit: "+a.matched+"/"+a.projection_rows+" matched · MAE "+a.overall.mae.toFixed(2)+" · RMSE "+a.overall.rmse.toFixed(2)+" · 56 zero scores with participation unverified · 6 reported OUT, unverified · 104 other unmatched. No sleeper recommendations published. Preliminary waiver review: 7/28 matched hits (25%); 2 unmatched. Not final predictive accuracy.";root.prepend(banner);}catch(e){console.warn(e);}})();
   initialize();
 })();
