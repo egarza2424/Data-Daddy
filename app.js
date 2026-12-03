@@ -1641,7 +1641,10 @@ function renderWeeklySleepers() {
       "sleepersWeekBadge"
     );
 
-  if (!snapshotWeek && Number(document.documentElement.dataset.targetWeek) === 13) {
+  // Editorial sleepers have their own published week, independent of stale matchup feeds.
+  const sleeperCalendarWeek = Math.max(1, Math.min(18, Math.floor((Date.now() - Date.UTC(2026,8,8,4))/(7*86400000))+1));
+  const requestedSleeperWeek = snapshotWeek ? Number(snapshotWeek) : Math.max(Number(document.documentElement.dataset.targetWeek)||0, sleeperCalendarWeek);
+  if (requestedSleeperWeek === 13) {
     renderWeek13PublishedSleepers(grid, weekBadge);
     return;
   }
@@ -1661,6 +1664,11 @@ function renderWeeklySleepers() {
     {team:"JAX",name:"Jacksonville Jaguars",opponent:"BAL",points:6.04,rank:5,reason:"Matchup opportunity against Baltimore; verify starting QB and game-day status before relying on this pick."},
     {team:"TB",name:"Tampa Bay Buccaneers",opponent:"CHI",points:5.83,rank:6,reason:"Seven interceptions and 10 sacks over its last three games, although that turnover pace may not persist."}
   ];
+  if (currentSleeperPosition === "DST" && requestedSleeperWeek !== 9) {
+    if (weekBadge) weekBadge.textContent = "WEEK " + requestedSleeperWeek;
+    grid.replaceChildren();
+    const empty = document.createElement("div"); empty.className = "sleepers-loading"; empty.textContent = "No published D/ST sleepers for this week."; grid.appendChild(empty); return;
+  }
   if (currentSleeperPosition === "DST") {
     if (weekBadge) weekBadge.textContent = "WEEK 9";
     grid.replaceChildren();
