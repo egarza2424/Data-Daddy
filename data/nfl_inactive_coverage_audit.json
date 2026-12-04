@@ -1,21 +1,13 @@
 {
-  "generated_at_utc": "2026-12-04T00:40:05.142328+00:00",
+  "generated_at_utc": "2026-12-04T13:29:05.059385+00:00",
   "window_days": 8,
   "summary": {
     "verified": 0,
     "unverified": 0,
-    "missing_near_kickoff": 1,
+    "missing_near_kickoff": 0,
     "pending": 14
   },
   "games": [
-    {
-      "game_id": "2026_13_KC_LA",
-      "week": 13,
-      "kickoff_utc": "2026-12-04T01:15:00+00:00",
-      "status": "missing_near_kickoff",
-      "official_inactives_verified": false,
-      "source_url": null
-    },
     {
       "game_id": "2026_13_DET_ATL",
       "week": 13,
