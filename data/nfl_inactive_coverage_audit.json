@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-05T11:50:00.628334+00:00",
+  "generated_at_utc": "2026-12-05T19:42:02.103416+00:00",
   "window_days": 8,
   "summary": {
     "verified": 0,
     "unverified": 0,
     "missing_near_kickoff": 0,
-    "pending": 14
+    "pending": 23
   },
   "games": [
     {
@@ -116,6 +116,78 @@
       "game_id": "2026_14_MIN_NE",
       "week": 14,
       "kickoff_utc": "2026-12-11T01:15:00+00:00",
+      "status": "pending",
+      "official_inactives_verified": false,
+      "source_url": null
+    },
+    {
+      "game_id": "2026_14_TB_BAL",
+      "week": 14,
+      "kickoff_utc": "2026-12-13T18:00:00+00:00",
+      "status": "pending",
+      "official_inactives_verified": false,
+      "source_url": null
+    },
+    {
+      "game_id": "2026_14_NO_CAR",
+      "week": 14,
+      "kickoff_utc": "2026-12-13T18:00:00+00:00",
+      "status": "pending",
+      "official_inactives_verified": false,
+      "source_url": null
+    },
+    {
+      "game_id": "2026_14_KC_CIN",
+      "week": 14,
+      "kickoff_utc": "2026-12-13T18:00:00+00:00",
+      "status": "pending",
+      "official_inactives_verified": false,
+      "source_url": null
+    },
+    {
+      "game_id": "2026_14_ATL_CLE",
+      "week": 14,
+      "kickoff_utc": "2026-12-13T18:00:00+00:00",
+      "status": "pending",
+      "official_inactives_verified": false,
+      "source_url": null
+    },
+    {
+      "game_id": "2026_14_TEN_DET",
+      "week": 14,
+      "kickoff_utc": "2026-12-13T18:00:00+00:00",
+      "status": "pending",
+      "official_inactives_verified": false,
+      "source_url": null
+    },
+    {
+      "game_id": "2026_14_CHI_MIA",
+      "week": 14,
+      "kickoff_utc": "2026-12-13T18:00:00+00:00",
+      "status": "pending",
+      "official_inactives_verified": false,
+      "source_url": null
+    },
+    {
+      "game_id": "2026_14_DEN_NYJ",
+      "week": 14,
+      "kickoff_utc": "2026-12-13T18:00:00+00:00",
+      "status": "pending",
+      "official_inactives_verified": false,
+      "source_url": null
+    },
+    {
+      "game_id": "2026_14_IND_PHI",
+      "week": 14,
+      "kickoff_utc": "2026-12-13T18:00:00+00:00",
+      "status": "pending",
+      "official_inactives_verified": false,
+      "source_url": null
+    },
+    {
+      "game_id": "2026_14_HOU_WAS",
+      "week": 14,
+      "kickoff_utc": "2026-12-13T18:00:00+00:00",
       "status": "pending",
       "official_inactives_verified": false,
       "source_url": null
