@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-05T19:42:02.103416+00:00",
+  "generated_at_utc": "2026-12-06T01:16:36.312080+00:00",
   "window_days": 8,
   "summary": {
     "verified": 0,
     "unverified": 0,
     "missing_near_kickoff": 0,
-    "pending": 23
+    "pending": 26
   },
   "games": [
     {
@@ -188,6 +188,30 @@
       "game_id": "2026_14_HOU_WAS",
       "week": 14,
       "kickoff_utc": "2026-12-13T18:00:00+00:00",
+      "status": "pending",
+      "official_inactives_verified": false,
+      "source_url": null
+    },
+    {
+      "game_id": "2026_14_LAC_LV",
+      "week": 14,
+      "kickoff_utc": "2026-12-13T21:05:00+00:00",
+      "status": "pending",
+      "official_inactives_verified": false,
+      "source_url": null
+    },
+    {
+      "game_id": "2026_14_NYG_SEA",
+      "week": 14,
+      "kickoff_utc": "2026-12-13T21:25:00+00:00",
+      "status": "pending",
+      "official_inactives_verified": false,
+      "source_url": null
+    },
+    {
+      "game_id": "2026_14_LA_SF",
+      "week": 14,
+      "kickoff_utc": "2026-12-13T21:25:00+00:00",
       "status": "pending",
       "official_inactives_verified": false,
       "source_url": null
