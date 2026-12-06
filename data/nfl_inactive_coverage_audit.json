@@ -1,18 +1,18 @@
 {
-  "generated_at_utc": "2026-12-06T08:58:43.813896+00:00",
+  "generated_at_utc": "2026-12-06T17:47:26.083537+00:00",
   "window_days": 8,
   "summary": {
     "verified": 0,
     "unverified": 0,
-    "missing_near_kickoff": 0,
-    "pending": 27
+    "missing_near_kickoff": 7,
+    "pending": 20
   },
   "games": [
     {
       "game_id": "2026_13_DET_ATL",
       "week": 13,
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
-      "status": "pending",
+      "status": "missing_near_kickoff",
       "official_inactives_verified": false,
       "source_url": null
     },
@@ -20,7 +20,7 @@
       "game_id": "2026_13_JAX_CHI",
       "week": 13,
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
-      "status": "pending",
+      "status": "missing_near_kickoff",
       "official_inactives_verified": false,
       "source_url": null
     },
@@ -28,7 +28,7 @@
       "game_id": "2026_13_CIN_CLE",
       "week": 13,
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
-      "status": "pending",
+      "status": "missing_near_kickoff",
       "official_inactives_verified": false,
       "source_url": null
     },
@@ -36,7 +36,7 @@
       "game_id": "2026_13_GB_NO",
       "week": 13,
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
-      "status": "pending",
+      "status": "missing_near_kickoff",
       "official_inactives_verified": false,
       "source_url": null
     },
@@ -44,7 +44,7 @@
       "game_id": "2026_13_SF_NYG",
       "week": 13,
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
-      "status": "pending",
+      "status": "missing_near_kickoff",
       "official_inactives_verified": false,
       "source_url": null
     },
@@ -52,7 +52,7 @@
       "game_id": "2026_13_LAC_TB",
       "week": 13,
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
-      "status": "pending",
+      "status": "missing_near_kickoff",
       "official_inactives_verified": false,
       "source_url": null
     },
@@ -60,7 +60,7 @@
       "game_id": "2026_13_WAS_TEN",
       "week": 13,
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
-      "status": "pending",
+      "status": "missing_near_kickoff",
       "official_inactives_verified": false,
       "source_url": null
     },
