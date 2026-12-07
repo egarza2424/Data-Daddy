@@ -1,101 +1,13 @@
 {
-  "generated_at_utc": "2026-12-06T23:39:31.340109+00:00",
+  "generated_at_utc": "2026-12-07T04:39:41.759796+00:00",
   "window_days": 8,
   "summary": {
     "verified": 0,
     "unverified": 0,
-    "missing_near_kickoff": 12,
-    "pending": 15
+    "missing_near_kickoff": 1,
+    "pending": 16
   },
   "games": [
-    {
-      "game_id": "2026_13_DET_ATL",
-      "week": 13,
-      "kickoff_utc": "2026-12-06T18:00:00+00:00",
-      "status": "missing_near_kickoff",
-      "official_inactives_verified": false,
-      "source_url": null
-    },
-    {
-      "game_id": "2026_13_JAX_CHI",
-      "week": 13,
-      "kickoff_utc": "2026-12-06T18:00:00+00:00",
-      "status": "missing_near_kickoff",
-      "official_inactives_verified": false,
-      "source_url": null
-    },
-    {
-      "game_id": "2026_13_CIN_CLE",
-      "week": 13,
-      "kickoff_utc": "2026-12-06T18:00:00+00:00",
-      "status": "missing_near_kickoff",
-      "official_inactives_verified": false,
-      "source_url": null
-    },
-    {
-      "game_id": "2026_13_GB_NO",
-      "week": 13,
-      "kickoff_utc": "2026-12-06T18:00:00+00:00",
-      "status": "missing_near_kickoff",
-      "official_inactives_verified": false,
-      "source_url": null
-    },
-    {
-      "game_id": "2026_13_SF_NYG",
-      "week": 13,
-      "kickoff_utc": "2026-12-06T18:00:00+00:00",
-      "status": "missing_near_kickoff",
-      "official_inactives_verified": false,
-      "source_url": null
-    },
-    {
-      "game_id": "2026_13_LAC_TB",
-      "week": 13,
-      "kickoff_utc": "2026-12-06T18:00:00+00:00",
-      "status": "missing_near_kickoff",
-      "official_inactives_verified": false,
-      "source_url": null
-    },
-    {
-      "game_id": "2026_13_WAS_TEN",
-      "week": 13,
-      "kickoff_utc": "2026-12-06T18:00:00+00:00",
-      "status": "missing_near_kickoff",
-      "official_inactives_verified": false,
-      "source_url": null
-    },
-    {
-      "game_id": "2026_13_PHI_ARI",
-      "week": 13,
-      "kickoff_utc": "2026-12-06T21:05:00+00:00",
-      "status": "missing_near_kickoff",
-      "official_inactives_verified": false,
-      "source_url": null
-    },
-    {
-      "game_id": "2026_13_MIA_DEN",
-      "week": 13,
-      "kickoff_utc": "2026-12-06T21:05:00+00:00",
-      "status": "missing_near_kickoff",
-      "official_inactives_verified": false,
-      "source_url": null
-    },
-    {
-      "game_id": "2026_13_CAR_MIN",
-      "week": 13,
-      "kickoff_utc": "2026-12-06T21:25:00+00:00",
-      "status": "missing_near_kickoff",
-      "official_inactives_verified": false,
-      "source_url": null
-    },
-    {
-      "game_id": "2026_13_BUF_NE",
-      "week": 13,
-      "kickoff_utc": "2026-12-06T21:25:00+00:00",
-      "status": "missing_near_kickoff",
-      "official_inactives_verified": false,
-      "source_url": null
-    },
     {
       "game_id": "2026_13_HOU_PIT",
       "week": 13,
@@ -220,6 +132,14 @@
       "game_id": "2026_14_BUF_GB",
       "week": 14,
       "kickoff_utc": "2026-12-14T01:20:00+00:00",
+      "status": "pending",
+      "official_inactives_verified": false,
+      "source_url": null
+    },
+    {
+      "game_id": "2026_14_PIT_JAX",
+      "week": 14,
+      "kickoff_utc": "2026-12-15T01:15:00+00:00",
       "status": "pending",
       "official_inactives_verified": false,
       "source_url": null
