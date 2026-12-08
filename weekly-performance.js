@@ -57,7 +57,7 @@
         '<div class="tracker-chart-track"><div class="tracker-chart-fill" style="width:'+(r.pct??0).toFixed(1)+'%"></div></div>'+
         '<strong class="tracker-chart-value">'+(r.pct===null?'N/A':r.pct.toFixed(0)+'%')+'</strong>'+
         '<small class="tracker-chart-count">'+r.hits+'/'+r.count+'</small></div>').join("")+
-      '<p class="tracker-chart-caption">Top-24 QB/TE and top-36 RB/WR overlap uses the matched-player cohort only. Rankings are recalculated within that cohort; missing players are excluded. Higher is better.</p>';
+      '<p class="tracker-chart-caption">Official AI ranking accuracy: top-24 QB/TE and top-36 RB/WR overlap uses the matched-player cohort only. Rankings are recalculated within that cohort; missing players are excluded. Higher is better.</p>';
   }
   function render() {
     const {category,position,week,reports}=state;
@@ -176,34 +176,6 @@
       try {state.reports.comparison=await load("model-validation/ai-vs-ppr-ranking-audit.csv");}catch(e){state.reports.comparison=[];}
       renderAccuracyChart(ranking, latest);
 
-      const chart=document.getElementById("trackerAccuracyChart");
-      let comparison=state.reports.comparison.filter(r=>Number(r.week)===latest);
-      if(state.preliminaryMatched||(!comparison.length&&state.provisional)){
-        const cutoffs={QB:24,RB:36,WR:36,TE:24};
-        comparison=[];
-        for(const pos of Object.keys(cutoffs)){
-          const group=ranking.filter(r=>r.position===pos&&r.actual_ppr!=="");
-          const cutoff=cutoffs[pos];
-          const actualTop=new Set([...group].sort((a,b)=>number(b.actual_ppr)-number(a.actual_ppr)).slice(0,cutoff).map(r=>r.player_id));
-          for(const [model,col] of [["AI Rankings","position_rank"],["PPR Projection Rankings","projected_position_rank"]]){
-            const rows=group.map(r=>({...r,projected_position_rank:(state.reports.projections.find(p=>p.player_id===r.player_id&&p.position===r.position)||{}).projected_position_rank})).filter(r=>r[col]!==undefined&&r[col]!=="");
-            const chosen=rows.sort((a,b)=>number(a[col])-number(b[col])).slice(0,cutoff);
-            const hits=chosen.filter(r=>actualTop.has(r.player_id)).length;
-            comparison.push({position:pos,model,cutoff,top_group_hits:hits,evaluated_picks:chosen.length,top_group_accuracy_pct:chosen.length?100*hits/chosen.length:0});
-          }
-        }
-      }
-      if(chart&&comparison.length){
-        const order=["QB","RB","WR","TE"];
-        const blocks=order.map(pos=>{
-          const group=comparison.filter(r=>r.position===pos);
-          if(!group.length)return "";
-          return '<div class="tracker-chart-row"><strong>'+pos+' · Top '+group[0].cutoff+'</strong></div>'+group.map(r=>{
-            const pct=Math.max(0,Math.min(100,number(r.top_group_accuracy_pct)||0));
-            return '<div class="tracker-chart-row"><span class="tracker-chart-label">'+(r.model==="AI Rankings"?"AI Rank":"PPR Rank")+'</span><div class="tracker-chart-track"><div class="tracker-chart-fill" style="width:'+pct+'%"></div></div><strong class="tracker-chart-value">'+pct.toFixed(1)+'%</strong><small class="tracker-chart-count">'+r.top_group_hits+'/'+r.evaluated_picks+'</small></div>';}).join("");
-        }).join("");
-        chart.innerHTML+='<h5>AI Rankings vs. PPR Rankings — Week '+latest+'</h5>'+blocks+'<p class="tracker-chart-caption">Top-24 QB/TE and top-36 RB/WR. Matched-cohort ranking agreement only; these are not projection accuracy percentages.</p>';
-      }
       try {state.reports.sleepers=await load("data/sleeper_validation/sleeper_prediction_audit.csv");}
       catch(e){state.reports.sleepers=[];}
       try {state.reports.waiver=await load("data/waiver_validation/waiver_prediction_audit.csv");}
