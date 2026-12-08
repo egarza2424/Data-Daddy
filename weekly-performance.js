@@ -69,6 +69,18 @@
     positionSelect.value=position;
     const note=root.querySelector("#trackerNote"), list=root.querySelector("#trackerCards");
     let items=[];
+    if(week>=13 && (category==="sleepers" || !["rankings","misses"].includes(category))){
+      const sleeper=category==="sleepers", rows=sleeper?reports.editorialSleepers:reports.editorialWaivers;
+      if(rows){
+        const minimum={QB:16,RB:10,WR:10,TE:8,DST:6};
+        const picks=rows.filter(r=>position==="ALL"||r.position===position);
+        const scored=picks.filter(r=>r.actual!==null);
+        const hits=scored.filter(r=>r.actual>=minimum[r.position]&&(!sleeper||r.finish<r.espn)).sort((a,b)=>b.actual-a.actual);
+        note.textContent="Week "+week+" · "+hits.length+" hits from "+scored.length+" matched recommendations. "+(sleeper?"Beat ESPN pregame rank and meet scoring minimum. ":"Meet scoring minimum. ")+"QB 16 · RB/WR 10 · TE 8 · D/ST 6. "+(picks.length-scored.length)+" unmatched or unavailable results excluded.";
+        list.innerHTML=hits.map(r=>card(r.name+" · "+r.position,sleeper?"DATA DADDY #"+r.dd+" · ESPN #"+r.espn+" → actual #"+r.finish:"Overall waiver pick #"+r.rank+" · actual #"+r.finish,r.actual.toFixed(2)+" fantasy points")).join("")||"<p>No qualifying hits among available results.</p>";
+        return;
+      }
+    }
     if (category==="rankings" || category==="misses" || category==="sleepers") {
       const all=reports.ranking || [];
       const filtered=all.filter(r=>position==="ALL"||r.position===position);
@@ -175,6 +187,16 @@
       try {state.reports.waiver=await load("data/waiver_validation/waiver_prediction_audit.csv");}
       catch(e){state.reports.waiver=[];}
       if(latest===12){try{const response=await fetch("projection-model/validation/week12_waiver_screenshot_review.json?t="+Date.now(),{cache:"no-store"});if(!response.ok)throw Error("Missing waiver review");state.reports.week12Waiver=(await response.json()).rows;}catch(e){state.reports.week12Waiver=[];}}
+      if(latest>=13){
+        const json=async path=>{const r=await fetch(path+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw Error(path);return r.json();};
+        try{
+          const actual=(await json("data/actual-ppr-2026.json")).players.filter(r=>Number(r.week)===latest);
+          const norm=n=>String(n).toLowerCase().replace(/[^a-z0-9]/g,"").replace(/(jr|sr)$/,"");
+          const match=r=>{const x=actual.find(a=>norm(a.player_display_name)===norm(r.name)&&a.position===r.position);const value=x?.fantasy_points_ppr;return {...r,actual:value==null||!Number.isFinite(Number(value))?null:Number(value),finish:value==null?null:1+actual.filter(a=>a.position===r.position&&Number(a.fantasy_points_ppr)>Number(value)).length};};
+          try{state.reports.editorialSleepers=(await json("data/2026-week"+latest+"-editorial-sleepers.json")).rankings.map(match);}catch(e){}
+          try{const w=await json("data/waiver_snapshots/waiver_2026_week_"+String(latest).padStart(2,"0")+"_editorial_review.json");state.reports.editorialWaivers=w.players.map(r=>match({...r,rank:w.lists.overall.indexOf(r.name)+1}));}catch(e){}
+        }catch(e){}
+      }
       try {state.reports.injuries=await load("data/verified_in_game_injuries_2026.csv");}
       catch(e){state.reports.injuries=[];}
       render();
