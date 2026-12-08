@@ -133,12 +133,6 @@
   async function initialize(){
     const status=root.querySelector("#trackerNote");
     try{
-      try {
-        const a=await (await fetch("projection-model/validation/week13_preliminary_editorial_accuracy.json?t="+Date.now(),{cache:"no-store"})).json();
-        const section=document.createElement("section");section.className="tracker-audit-pending";
-        section.innerHTML='<h4>Week 13 · Analyst PPR accuracy (preliminary)</h4>'+card("Overall MAE",a.overall.original_mae.toFixed(3)+" → "+a.overall.adjusted_mae.toFixed(3),a.overall.n+" paired players · "+a.changed.helped+" improved / "+a.changed.hurt+" worsened")+Object.entries(a.positions).map(([p,v])=>card(p,v.original_mae.toFixed(3)+" → "+v.adjusted_mae.toFixed(3),v.n+" paired players")).join("")+'<p>'+esc(a.note)+'</p>';
-        root.append(section);
-      }catch(e){console.warn(e);}
       // Latest completed model-validation report; missing future weeks are not displayed.
       let latest=null, ranking=null;
       for(let week=22;week>=1;week--){
