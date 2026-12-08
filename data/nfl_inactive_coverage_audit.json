@@ -1,18 +1,18 @@
 {
-  "generated_at_utc": "2026-12-07T16:22:31.312976+00:00",
+  "generated_at_utc": "2026-12-08T05:18:17.528532+00:00",
   "window_days": 8,
   "summary": {
     "verified": 0,
     "unverified": 0,
-    "missing_near_kickoff": 0,
-    "pending": 16
+    "missing_near_kickoff": 1,
+    "pending": 15
   },
   "games": [
     {
       "game_id": "2026_13_DAL_SEA",
       "week": 13,
       "kickoff_utc": "2026-12-08T01:15:00+00:00",
-      "status": "pending",
+      "status": "missing_near_kickoff",
       "official_inactives_verified": false,
       "source_url": null
     },
