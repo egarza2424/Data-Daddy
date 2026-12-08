@@ -133,6 +133,18 @@
   async function initialize(){
     const status=root.querySelector("#trackerNote");
     try{
+      const week13Response=await fetch("projection-model/validation/week13_preliminary_editorial_accuracy.json?t="+Date.now(),{cache:"no-store"});
+      if(week13Response.ok){
+        const a=await week13Response.json();
+        state.week=13;
+        status.textContent="Week 13 · Preliminary editorial PPR accuracy · "+a.overall.n+" paired players. "+a.note;
+        const chart=document.getElementById("trackerAccuracyChart");
+        if(chart)chart.innerHTML='<h5>Week 13 · Original vs. adjusted PPR MAE</h5>'+Object.entries(a.positions).map(([p,v])=>card(p,v.original_mae.toFixed(3)+" → "+v.adjusted_mae.toFixed(3),v.n+" paired players")).join("");
+        root.querySelector("#trackerCards").innerHTML=card("Week 13 · Overall PPR accuracy",a.overall.original_mae.toFixed(3)+" → "+a.overall.adjusted_mae.toFixed(3),a.changed.helped+" improved / "+a.changed.hurt+" worsened")+card("Ranking, sleeper and waiver audits","Pending complete actual results","No Week 12 results are presented as Week 13.");
+        root.querySelectorAll("[data-tracker-category]").forEach(b=>{b.disabled=true;b.setAttribute("aria-pressed","false");});
+        root.querySelector("#trackerPosition").disabled=true;
+        return;
+      }
       // Latest completed model-validation report; missing future weeks are not displayed.
       let latest=null, ranking=null;
       for(let week=22;week>=1;week--){
@@ -209,7 +221,5 @@
       if(state.provisional){const note=root.querySelector("#trackerNote");note.textContent="PRELIMINARY · Monday players excluded · "+note.textContent;}
     }catch(e){status.textContent="Weekly audit data is not available yet.";const chart=document.getElementById("trackerAccuracyChart");if(chart)chart.textContent="No completed weekly accuracy audit available yet.";root.querySelector("#trackerCards").innerHTML="";}
   }
-  (async function showWeek12(){try{const response=await fetch("projection-model/validation/week12_preliminary_accuracy_review.json",{cache:"no-store"});if(!response.ok)return;const a=await response.json();const banner=document.createElement("div");banner.className="tracker-audit-pending";banner.setAttribute("role","status");banner.textContent="Week 12 · Preliminary audit: "+a.matched+"/"+a.projection_rows+" matched · MAE "+a.overall.mae.toFixed(2)+" · RMSE "+a.overall.rmse.toFixed(2)+" · 56 zero scores with participation unverified · 6 reported OUT, unverified · 104 other unmatched. No sleeper recommendations published. Preliminary waiver review: 7/28 matched hits (25%); 2 unmatched. Not final predictive accuracy.";root.prepend(banner);}catch(e){console.warn(e);}})();
-  (async function showWeek13Editorial(){try{const response=await fetch("projection-model/validation/week13_preliminary_editorial_accuracy.json",{cache:"no-store"});if(!response.ok)return;const a=await response.json();const banner=document.createElement("div");banner.className="tracker-audit-pending";banner.setAttribute("role","status");banner.textContent="Week 13 · PRELIMINARY editorial PPR audit · "+a.overall.n+" paired players · Original MAE "+a.overall.original_mae.toFixed(3)+" → adjusted "+a.overall.adjusted_mae.toFixed(3)+" · "+a.changed.helped+" improved / "+a.changed.hurt+" worsened · "+a.note;root.prepend(banner);}catch(e){console.warn(e);}})();
   initialize();
 })();
