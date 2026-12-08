@@ -99,7 +99,7 @@
         list.innerHTML=verified.sort((a,b)=>number(b.actual_ppr)-number(a.actual_ppr)).slice(0,12).map(r=>card(r.player_name+" · "+r.position,"Sleeper pick #"+r.rank+" · Sleeper Score "+r.sleeper_score,number(r.actual_ppr).toFixed(1)+" actual PPR · "+number(r.ppr_lift_pct).toFixed(1)+"% over projection"+(r.breakout_hit==="True"?" · Breakout":""))).join("")||(scored.length?'<p>No sleeper picks met both hit thresholds among the '+scored.length+' scored picks.'+(pending?' '+pending+' pick(s) remain unmatched or unverified.':'')+'</p>':'<p>No scored sleeper picks are available for this week; results remain unverified.</p>');
         return;
       }
-      note.textContent="Week "+week+(state.preliminaryMatched?(week===12?" · PRELIMINARY: 288 matched; 110 unmatched; participation unverified.":" · PRELIMINARY: 249 matched; 95 unmatched."):"")+(week===8?" · PROVISIONAL: 268 matched players; 86 unmatched pending participation/injury verification.":"")+" · matched-player cohort only. Predicted and actual ranks are recalculated among matched players by position. This is ranking agreement, not PPR projection accuracy.";
+      note.textContent="Week "+week+(state.preliminaryMatched?(week===12?" · PRELIMINARY: 288 matched; 110 unmatched; participation unverified.":(week===13?" · PRELIMINARY: "+all.length+" matched nonzero scorers; missing and zero-point participation unverified.":" · PRELIMINARY: 249 matched; 95 unmatched.")):"")+(week===8?" · PROVISIONAL: 268 matched players; 86 unmatched pending participation/injury verification.":"")+" · matched-player cohort only. Predicted and actual ranks are recalculated among matched players by position. This is ranking agreement, not PPR projection accuracy.";
       list.innerHTML=items.map(r=>card(r.player_name+" · "+r.position,
         "Predicted #"+r.predicted+" → actual #"+r.actual,
         number(r.actual_ppr).toFixed(1)+" actual PPR"+(r.projectedPpr===null?"": " vs "+r.projectedPpr.toFixed(1)+" projected ("+(r.pprError>=0?"+":"")+r.pprError.toFixed(1)+")")+" · "+r.delta+"-rank difference"+(category==="misses" && (reports.injuries||[]).some(i=>Number(i.week)===week && i.player_name===r.player_name && i.position===r.position && i.in_game_injury_verified==="True") ? " · Injured During Game" : ""))).join("")||"<p>No qualifying examples.</p>";
@@ -133,23 +133,17 @@
   async function initialize(){
     const status=root.querySelector("#trackerNote");
     try{
-      const week13Response=await fetch("projection-model/validation/week13_preliminary_editorial_accuracy.json?t="+Date.now(),{cache:"no-store"});
-      if(week13Response.ok){
-        const a=await week13Response.json();
-        state.week=13;
-        status.textContent="Week 13 · Preliminary editorial PPR accuracy · "+a.overall.n+" paired players. "+a.note;
-        const chart=document.getElementById("trackerAccuracyChart");
-        if(chart)chart.innerHTML='<h5>Week 13 · Original vs. adjusted PPR MAE</h5>'+Object.entries(a.positions).map(([p,v])=>card(p,v.original_mae.toFixed(3)+" → "+v.adjusted_mae.toFixed(3),v.n+" paired players")).join("");
-        root.querySelector("#trackerCards").innerHTML=card("Week 13 · Overall PPR accuracy",a.overall.original_mae.toFixed(3)+" → "+a.overall.adjusted_mae.toFixed(3),a.changed.helped+" improved / "+a.changed.hurt+" worsened")+card("Ranking, sleeper and waiver audits","Pending complete actual results","No Week 12 results are presented as Week 13.");
-        root.querySelectorAll("[data-tracker-category]").forEach(b=>{b.disabled=true;b.setAttribute("aria-pressed","false");});
-        root.querySelector("#trackerPosition").disabled=true;
-        return;
-      }
+      try {
+        const a=await (await fetch("projection-model/validation/week13_preliminary_editorial_accuracy.json?t="+Date.now(),{cache:"no-store"})).json();
+        const section=document.createElement("section");section.className="tracker-audit-pending";
+        section.innerHTML='<h4>Week 13 · Analyst PPR accuracy (preliminary)</h4>'+card("Overall MAE",a.overall.original_mae.toFixed(3)+" → "+a.overall.adjusted_mae.toFixed(3),a.overall.n+" paired players · "+a.changed.helped+" improved / "+a.changed.hurt+" worsened")+Object.entries(a.positions).map(([p,v])=>card(p,v.original_mae.toFixed(3)+" → "+v.adjusted_mae.toFixed(3),v.n+" paired players")).join("")+'<p>'+esc(a.note)+'</p>';
+        root.append(section);
+      }catch(e){console.warn(e);}
       // Latest completed model-validation report; missing future weeks are not displayed.
       let latest=null, ranking=null;
       for(let week=22;week>=1;week--){
         try { let result; try { result=await load("model-validation/2026-week"+week+"-validation.csv"); } catch(e) { result=await load("model-validation/2026-week"+week+"-provisional-validation.csv"); state.provisional=true; } if(result.length){latest=week;ranking=result;break;} }
-        catch(e){if(week===11||week===12){try{const rows=await load("projection-model/validation/week"+week+"_preliminary_player_level.csv");if(rows.length){latest=week;ranking=rows;state.preliminaryMatched=true;break;}}catch(_){} }continue;}
+        catch(e){if(week===11||week===12||week===13){try{const rows=await load("projection-model/validation/week"+week+"_preliminary_player_level.csv");if(rows.length){latest=week;ranking=rows;state.preliminaryMatched=true;state.provisional=false;break;}}catch(_){} }continue;}
       }
       if(state.provisional){
         state.week=latest;
