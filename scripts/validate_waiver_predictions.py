@@ -334,7 +334,10 @@ def main():
         parser.error(f'Missing snapshot folder: {args.snapshots}')
     stats = json.loads(args.stats.read_text(encoding='utf-8'))
     games, conflicts = collect_player_games(stats)
-    paths = sorted(args.snapshots.glob('waiver_*_week_*.json'))
+    paths = sorted(
+        path for path in args.snapshots.glob('waiver_*_week_*.json')
+        if not path.name.endswith('_editorial_review.json')
+    )
     if not paths:
         parser.error(f'No weekly snapshots in {args.snapshots}')
     kickoffs, ambiguous_kickoffs = load_kickoffs(args.schedule_url)
