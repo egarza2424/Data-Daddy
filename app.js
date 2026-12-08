@@ -2348,12 +2348,6 @@ async function loadWaiverWire() {
 };
   if (weekBadge) weekBadge.textContent = "WEEK 13";
   container.replaceChildren();
-  const heading12 = document.createElement("h3");
-  heading12.textContent = "DATA DADDY — WEEK 13 WAIVER WIRE";
-  container.appendChild(heading12);
-  const intro12 = document.createElement("p");
-  intro12.textContent = "Approved editorial priorities. ESPN rostered cutoff: under 65%. Ownership and matchup snapshot: Dec 1, 2026; two QB figures from ESPN-based published sources. Matchups normalized 20–80 from defensive PPR allowed. Injury status may change; waiver picks are not start recommendations.";
-  container.appendChild(intro12);
   const positions12 = Object.fromEntries(["QB","RB","WR","TE"].flatMap(pos => editorial13.lists[pos].map(name => [name,pos])));
   const playerMap12 = new Map(editorial13.players.map(p => [p.name,p]));
   for (const [label,key] of [["TOP 20 OVERALL","overall"],["TOP 7 RUNNING BACKS","RB"],["TOP 9 WIDE RECEIVERS","WR"],["TOP 3 QUARTERBACKS","QB"],["TOP TIGHT END","TE"]]) {
