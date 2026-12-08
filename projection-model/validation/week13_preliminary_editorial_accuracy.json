@@ -1,0 +1,56 @@
+{
+  "week": 13,
+  "status": "PRELIMINARY",
+  "note": "Repository actuals cover 26 teams; Dallas and Seattle absent. Name/position matching; zero-point participation not independently verified. Not final predictive accuracy.",
+  "actual_records": 322,
+  "editorial_records": 354,
+  "unmatched": 95,
+  "overall": {
+    "n": 250,
+    "original_mae": 4.69928,
+    "adjusted_mae": 4.532399999999998,
+    "helped": 110,
+    "hurt": 73
+  },
+  "changed": {
+    "n": 183,
+    "original_mae": 5.172131147540981,
+    "adjusted_mae": 4.944153005464479,
+    "helped": 110,
+    "hurt": 73
+  },
+  "positions": {
+    "QB": {
+      "n": 24,
+      "original_mae": 7.998750000000001,
+      "adjusted_mae": 7.5641666666666625,
+      "helped": 14,
+      "hurt": 8
+    },
+    "RB": {
+      "n": 73,
+      "original_mae": 3.776712328767124,
+      "adjusted_mae": 3.572739726027397,
+      "helped": 37,
+      "hurt": 18
+    },
+    "WR": {
+      "n": 114,
+      "original_mae": 4.739736842105264,
+      "adjusted_mae": 4.6657894736842085,
+      "helped": 45,
+      "hurt": 35
+    },
+    "TE": {
+      "n": 39,
+      "original_mae": 4.277435897435898,
+      "adjusted_mae": 4.073076923076922,
+      "helped": 14,
+      "hurt": 12
+    }
+  },
+  "sources": {
+    "actual": "6e29b7b95d63a769e0ea86f7374231e38046b063",
+    "adjustments": "6e94ba32407f6038128275b62058bf70548d56f7"
+  }
+}
