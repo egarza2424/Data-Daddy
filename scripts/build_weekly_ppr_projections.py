@@ -488,7 +488,6 @@ def prepare_snapshot(
     # roster status is present in the snapshot.
     # Older snapshots remain supported.
     unavailable_statuses = {
-        "OUT",
         "IR",
         "INJURED_RESERVE",
         "INACTIVE",
