@@ -1634,6 +1634,41 @@ function renderWeek13PublishedSleepers(grid, weekBadge) {
     grid.appendChild(card);
   }
 }
+const WEEK14_PUBLISHED_SLEEPERS = [{"position":"RB","name":"Emmett Johnson","rank":1,"dd":33,"espn":44,"gap":11,"matchup":40,"opponent":"CIN","ppr":10.22,"warning":""},{"position":"RB","name":"Jaylen Warren","rank":2,"dd":13,"espn":23,"gap":10,"matchup":20,"opponent":"JAX","ppr":14.57,"warning":""},{"position":"WR","name":"Keenan Allen","rank":1,"dd":34,"espn":48,"gap":14,"matchup":44,"opponent":"LAR","ppr":8.61,"warning":"Questionable; upside depends on Deebo Samuel's availability."},{"position":"WR","name":"Drake London","rank":2,"dd":7,"espn":16,"gap":9,"matchup":54,"opponent":"CLE","ppr":14.07,"warning":"Questionable; monitor availability."},{"position":"QB","name":"Cam Ward","rank":1,"dd":4,"espn":11,"gap":7,"matchup":58,"opponent":"DET","ppr":20.85,"warning":"Analyst exception to +8 threshold."},{"position":"TE","name":"Hunter Henry","rank":1,"dd":11,"espn":20,"gap":9,"matchup":80,"opponent":"MIN","ppr":10.26,"warning":""},{"position":"TE","name":"Dalton Schultz","rank":2,"dd":15,"espn":23,"gap":8,"matchup":68,"opponent":"WAS","ppr":9.3,"warning":""},{"position":"DST","name":"Philadelphia Eagles","rank":1,"dd":7,"espn":18,"gap":11,"matchup":null,"opponent":"IND","ppr":null,"warning":""},{"position":"DST","name":"Los Angeles Rams","rank":2,"dd":15,"espn":null,"gap":null,"matchup":null,"opponent":"@ SF","ppr":null,"warning":"Analyst selection; outside ESPN Top 20."}];
+function renderWeek14PublishedSleepers(grid, weekBadge) {
+  if (weekBadge) weekBadge.textContent = "WEEK 14";
+  grid.replaceChildren();
+  const sections={RB:["Running Backs","#60a5fa"],WR:["Wide Receivers","#34d399"],QB:["Quarterbacks","#c084fc"],TE:["Tight Ends","#fbbf24"],DST:["Defenses / Special Teams","#f87171"]};
+  for (const p of WEEK14_PUBLISHED_SLEEPERS.filter(p=>currentSleeperPosition==="ALL"||currentSleeperPosition===p.position)) {
+    const [sectionName,accent]=sections[p.position];
+    if(currentSleeperPosition==="ALL" && p.rank===1){
+      const section=document.createElement("div");
+      section.style.cssText="grid-column:1 / -1;display:flex;align-items:center;gap:12px;padding:16px 14px 12px;margin-top:12px;border-bottom:2px solid "+accent+";border-left:4px solid "+accent+";background:rgba(255,255,255,.035);border-radius:8px 8px 0 0";
+      const title=document.createElement("h2");title.textContent=sectionName;title.style.cssText="margin:0;font-size:1.3rem;color:"+accent;
+      const count=document.createElement("span");count.textContent=WEEK14_PUBLISHED_SLEEPERS.filter(x=>x.position===p.position).length+" "+p.position+" SLEEPERS";count.style.cssText="margin-left:auto;font-size:.72rem;font-weight:700;letter-spacing:.06em;color:"+accent;
+      section.append(title,count);grid.appendChild(section);
+    }
+    const card=document.createElement("article"); card.className="sleeper-card";
+    if(currentSleeperPosition==="ALL")card.style.borderTop="3px solid "+accent;
+    const top=document.createElement("div"); top.className="sleeper-card-top"; top.textContent="#"+p.rank+" • "+p.position+" • WEEK 14 SLEEPER";
+    const heading=document.createElement("h3"); heading.textContent=p.name;
+    const subtitle=document.createElement("p"); subtitle.textContent="Opponent: "+p.opponent;
+    const metrics=document.createElement("div"); metrics.className="sleeper-metrics";
+    for(const [label,value] of [["DD AI RANK",p.position+p.dd],["ESPN RANK",p.espn==null?"NR":p.position+p.espn],["RANK EDGE",p.gap==null?"At least +"+(21-p.dd):"+"+p.gap],["MATCHUP SCORE",p.matchup==null?"Unavailable":p.matchup+"/80"],["PROJECTED POINTS",p.ppr==null?"Unavailable":p.ppr.toFixed(2)]]){
+      const metric=document.createElement("div"), lbl=document.createElement("span"), val=document.createElement("strong"); lbl.textContent=label;val.textContent=value;metric.append(lbl,val);metrics.appendChild(metric);
+    }
+    card.append(top,heading,subtitle,metrics);
+    if(p.warning){
+      const warning=document.createElement("div");
+      warning.className="sleeper-injury-warning";
+      warning.style.cssText="margin-top:12px;padding:10px 12px;border:1px solid #b7791f;border-radius:8px;background:rgba(183,121,31,.12);color:#eab65b;font-size:.85rem;line-height:1.45";
+      const label=document.createElement("strong");label.textContent="⚠ INJURY / ROLE WATCH";
+      const note=document.createElement("p");note.style.margin="5px 0 0";note.textContent=p.warning;
+      warning.append(label,note);card.appendChild(warning);
+    }
+    grid.appendChild(card);
+  }
+}
 function renderWeeklySleepers() {
   const grid =
     document.getElementById(
@@ -1652,6 +1687,7 @@ function renderWeeklySleepers() {
   // Editorial sleepers have their own published week, independent of stale matchup feeds.
   const sleeperCalendarWeek = Math.max(1, Math.min(18, Math.floor((Date.now() - Date.UTC(2026,8,8,4))/(7*86400000))+1));
   const requestedSleeperWeek = snapshotWeek ? Number(snapshotWeek) : Math.max(Number(document.documentElement.dataset.targetWeek)||0, sleeperCalendarWeek);
+  if (requestedSleeperWeek === 14) { renderWeek14PublishedSleepers(grid, weekBadge); return; }
   if (requestedSleeperWeek === 13) {
     renderWeek13PublishedSleepers(grid, weekBadge);
     return;
