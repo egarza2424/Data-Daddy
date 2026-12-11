@@ -1,11 +1,8 @@
 player_id,player_name,position,team,status,source,week
 12699,LaJohntay Wester,WR,NYG,OUT,"Sleeper (preliminary, not NFL-verified)",14
-13301,Antonio Williams,WR,WAS,OUT,"Sleeper (preliminary, not NFL-verified)",14
-12517,Colston Loveland,TE,CHI,OUT,"Sleeper (preliminary, not NFL-verified)",14
 13047,Jacardia Wright,RB,SEA,OUT,"Sleeper (preliminary, not NFL-verified)",14
 8110,Jake Ferguson,TE,DAL,OUT,"Sleeper (preliminary, not NFL-verified)",14
 13428,Joey Aguilar,QB,ARI,OUT,"Sleeper (preliminary, not NFL-verified)",14
-12545,Tyler Shough,QB,NO,OUT,"Sleeper (preliminary, not NFL-verified)",14
 13272,Carson Beck,QB,ARI,OUT,"Sleeper (preliminary, not NFL-verified)",14
 12700,Gavin Bartholomew,TE,MIN,OUT,"Sleeper (preliminary, not NFL-verified)",14
 10225,Jonathan Mingo,WR,DAL,OUT,"Sleeper (preliminary, not NFL-verified)",14
@@ -14,7 +11,6 @@ player_id,player_name,position,team,status,source,week
 8583,Stone Smartt,TE,NO,OUT,"Sleeper (preliminary, not NFL-verified)",14
 13890,Michael Briscoe,WR,MIN,OUT,"Sleeper (preliminary, not NFL-verified)",14
 8849,Tanner Conner,TE,NE,OUT,"Sleeper (preliminary, not NFL-verified)",14
-13533,Barion Brown,WR,NO,OUT,"Sleeper (preliminary, not NFL-verified)",14
 12547,Kyle Williams,WR,NE,OUT,"Sleeper (preliminary, not NFL-verified)",14
 3161,Carson Wentz,QB,MIN,OUT,"Sleeper (preliminary, not NFL-verified)",14
 8122,Zonovan Knight,RB,ARI,OUT,"Sleeper (preliminary, not NFL-verified)",14
