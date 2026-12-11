@@ -1,0 +1,7 @@
+{
+  "snapshot_utc": "2026-12-11T10:00:01.899385+00:00",
+  "week": 14,
+  "source": "projection-model/2026-week14-ppr-projections.csv",
+  "rows": 410,
+  "audit_status": "requires per-game kickoff verification"
+}
