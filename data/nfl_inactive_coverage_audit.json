@@ -1,21 +1,13 @@
 {
-  "generated_at_utc": "2026-12-11T07:04:05.496239+00:00",
+  "generated_at_utc": "2026-12-12T00:26:20.171663+00:00",
   "window_days": 8,
   "summary": {
     "verified": 0,
     "unverified": 0,
-    "missing_near_kickoff": 1,
-    "pending": 15
+    "missing_near_kickoff": 0,
+    "pending": 16
   },
   "games": [
-    {
-      "game_id": "2026_14_MIN_NE",
-      "week": 14,
-      "kickoff_utc": "2026-12-11T01:15:00+00:00",
-      "status": "missing_near_kickoff",
-      "official_inactives_verified": false,
-      "source_url": null
-    },
     {
       "game_id": "2026_14_TB_BAL",
       "week": 14,
@@ -132,6 +124,14 @@
       "game_id": "2026_15_SF_LAC",
       "week": 15,
       "kickoff_utc": "2026-12-18T01:15:00+00:00",
+      "status": "pending",
+      "official_inactives_verified": false,
+      "source_url": null
+    },
+    {
+      "game_id": "2026_15_SEA_PHI",
+      "week": 15,
+      "kickoff_utc": "2026-12-19T22:00:00+00:00",
       "status": "pending",
       "official_inactives_verified": false,
       "source_url": null
