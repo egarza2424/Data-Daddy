@@ -89,58 +89,57 @@ snapshot_week,player_id,player_name,position,team,opponent,roster_status,injury_
 14,6130,Devin Singletary,RB,NYG,SEA,Active,,31.7,31.7,69,5.36,5.36,60,24,16,28,21,44,27,35.0,J2_RB_role_stability,2025
 14,13305,Mike Washington Jr.,RB,LV,LAC,Active,,38.3,38.3,50,5.06,5.06,61,33,10,37,2,82,68,67.0,J2_RB_role_stability,2025
 14,11577,Will Shipley,RB,PHI,IND,Active,,40.7,40.7,46,5.02,5.02,62,26,9,34,18,57,35,65.0,J2_RB_role_stability,2025
-14,13424,Seth McGowan,RB,IND,PHI,Active,Questionable,36.3,36.3,57,4.68,4.68,63,27,27,29,16,54,51,53.0,J2_RB_role_stability,2025
-14,11199,Emari Demercado,RB,HOU,WAS,Active,,35.1,35.1,62,4.46,4.46,64,19,7,19,4,32,37,71.0,J2_RB_role_stability,2025
-14,12531,Trevor Etienne,RB,CAR,NO,Active,,26.1,26.1,101,4.25,4.25,65,10,4,9,14,28,28,76.0,J2_RB_role_stability,2025
-14,2359,Ameer Abdullah,RB,JAX,PIT,Active,,34.9,34.9,63,4.21,4.21,66,28,17,33,21,34,31,64.0,J2_RB_role_stability,2025
-14,6828,A.J. Dillon,RB,PHI,IND,Active,,31.3,31.3,70,4.0,4.0,67,15,8,8,2,50,35,65.0,J2_RB_role_stability,2025
-14,7607,Michael Carter,RB,TEN,DET,Active,,35.9,35.9,58,3.94,3.94,68,16,7,16,18,90,73,61.0,F_position_specific,2025
-14,12472,Raheim Sanders,RB,CLE,ATL,Active,,33.5,33.5,66,3.81,3.81,69,9,4,10,4,35,67,51.0,J2_RB_role_stability,2025
-14,00-0036893,Najee Harris,RB,NYG,SEA,UNKNOWN,,30.8,30.8,73,3.56,3.56,70,22,6,24,18,62,27,35.0,J2_RB_role_stability,2025
-14,11575,Ray Davis,RB,BUF,GB,Active,,28.9,28.9,80,3.47,3.47,71,9,3,8,5,30,64,80.0,J2_RB_role_stability,2025
-14,11439,Jaleel McLaughlin,RB,LAC,LV,Active,,35.8,35.8,59,3.33,3.33,72,20,20,20,2,50,49,55.0,J2_RB_role_stability,2025
-14,7608,Khalil Herbert,RB,ATL,CLE,Active,,28.9,28.9,79,3.17,3.17,73,8,6,7,0,35,30,40.0,J2_RB_role_stability,2025
-14,8195,Ronnie Rivers,RB,LA,SF,Active,,26.4,26.4,98,2.97,2.97,74,17,8,11,4,29,31,56.0,J2_RB_role_stability,2025
-14,8208,Tyler Badie,RB,DEN,NYJ,Active,,26.7,26.7,94,2.86,2.86,75,12,4,9,0,37,45,65.0,J2_RB_role_stability,2025
-14,11237,Jacob Saylors,RB,DET,TEN,Active,,27.7,27.7,85,2.59,2.59,76,0,0,0,0,54,56,100.0,J2_RB_role_stability,2025
-14,13403,Jam Miller,RB,ATL,CLE,Active,,27.5,27.5,87,2.47,2.47,77,9,5,7,4,62,30,40.0,F_position_specific,2025
-14,12544,LeQuint Allen Jr.,RB,JAX,PIT,Active,,22.9,22.9,114,2.46,2.46,78,5,4,5,0,27,31,64.0,J2_RB_role_stability,2025
-14,4718,Dare Ogunbowale,RB,HOU,WAS,Active,,27.0,27.0,92,2.45,2.45,79,3,4,3,0,31,37,71.0,J2_RB_role_stability,2025
-14,11186,Carlos Washington Jr.,RB,MIA,CHI,Active,,28.7,28.7,81,2.24,2.24,80,3,5,5,0,50,60,25.0,F_position_specific,2025
-14,13288,Nicholas Singleton,RB,TEN,DET,Active,,28.5,28.5,83,2.21,2.21,81,6,1,6,7,56,73,61.0,J2_RB_role_stability,2025
-14,12471,DJ Giddens,RB,IND,PHI,Active,,26.4,26.4,97,2.15,2.15,82,10,7,12,0,34,51,53.0,J2_RB_role_stability,2025
-14,13419,Jaydn Ott,RB,KC,CIN,Active,,25.4,25.4,106,2.13,2.13,83,9,3,9,0,30,40,76.0,J2_RB_role_stability,2025
-14,12467,Jordan James,RB,SF,LAR,Active,,21.6,21.6,118,2.12,2.12,84,2,1,3,0,27,25,78.0,J2_RB_role_stability,2025
-14,13339,Davon Booth,RB,IND,PHI,Active,,25.2,25.2,107,2.1,2.1,85,3,5,4,0,50,51,53.0,F_position_specific,2025
-14,12516,Kalel Mullings,RB,TEN,DET,Active,,27.7,27.7,86,2.07,2.07,86,3,1,6,0,50,73,61.0,F_position_specific,2025
-14,13418,Robert Henry Jr.,RB,WAS,HOU,Active,,22.9,22.9,115,2.01,2.01,87,7,1,6,0,50,30,59.0,F_position_specific,2025
-14,9506,Sean Tucker,RB,TB,BAL,Active,,25.6,25.6,104,1.97,1.97,88,1,2,1,0,35,45,56.0,J2_RB_role_stability,2025
-14,11573,Frank Gore Jr.,RB,BUF,GB,Active,,28.5,28.5,82,1.93,1.93,89,3,1,5,0,50,64,80.0,F_position_specific,2025
-14,12897,Nate Carter,RB,KC,CIN,Active,,24.4,24.4,110,1.81,1.81,90,3,1,4,0,31,40,76.0,J2_RB_role_stability,2025
-14,11571,Isaiah Davis,RB,NYJ,DEN,Active,,21.7,21.7,117,1.79,1.79,91,0,0,0,0,54,38,53.0,J2_RB_role_stability,2025
-14,8139,Zamir White,RB,NO,CAR,Active,,27.5,27.5,88,1.74,1.74,92,3,2,3,0,50,80,54.0,F_position_specific,2025
-14,11280,Brady Russell,RB,SEA,NYG,Active,,27.3,27.3,89,1.7,1.7,93,0,0,0,0,53,55,72.0,J2_RB_role_stability,2025
-14,11644,Cody Schrader,RB,DEN,NYJ,Active,,26.6,26.6,95,1.66,1.66,94,9,3,10,0,31,45,65.0,J2_RB_role_stability,2025
-14,11574,Dylan Laube,RB,LV,LAC,Active,,24.5,24.5,108,1.64,1.64,95,0,0,0,0,53,68,67.0,J2_RB_role_stability,2025
-14,11582,Carson Steele,RB,PHI,IND,Active,,26.5,26.5,96,1.61,1.61,96,3,2,2,0,37,35,65.0,F_position_specific,2025
-14,12939,Anthony Tyus III,RB,CAR,NO,Active,,22.3,22.3,116,1.58,1.58,97,0,0,0,0,52,28,76.0,J2_RB_role_stability,2025
-14,00-0040586,Jaydon Blue,RB,PHI,IND,UNKNOWN,,26.2,26.2,100,1.51,1.51,98,1,2,1,0,37,35,65.0,J2_RB_role_stability,2025
-14,11643,Jaylen Wright,RB,MIA,CHI,Active,,37.5,37.5,54,1.51,1.51,99,17,5,24,2,66,60,25.0,J2_RB_role_stability,2025
-14,00-0033376,Patrick Ricard,RB,NYG,SEA,UNKNOWN,,24.3,24.3,111,1.36,1.36,100,5,4,5,5,74,27,35.0,J2_RB_role_stability,2025
-14,12543,Tahj Brooks,RB,CIN,KC,Active,,23.5,23.5,113,1.33,1.33,101,6,2,10,0,28,29,66.0,J2_RB_role_stability,2025
-14,11570,Rasheen Ali,RB,BAL,TB,Active,,24.5,24.5,109,1.25,1.25,102,2,1,4,0,29,56,66.0,J2_RB_role_stability,2025
-14,12928,Amar Johnson,RB,LAC,LV,Active,,26.7,26.7,93,1.22,1.22,104,0,0,0,0,50,49,55.0,F_position_specific,2025
-14,12356,Jabari Small,RB,DET,TEN,Active,,28.1,28.1,84,1.22,1.22,103,0,0,0,0,50,56,100.0,F_position_specific,2025
-14,13423,Eli Heidenreich,RB,PIT,JAX,Active,,19.5,19.5,122,1.21,1.21,107,0,0,0,0,52,20,39.0,F_position_specific,2025
-14,12787,Josh Williams,RB,TB,BAL,Active,,29.3,29.3,77,1.21,1.21,106,0,0,0,0,55,45,56.0,F_position_specific,2025
-14,00-0038614,Scott Matlock,RB,LAC,LV,UNKNOWN,,27.2,27.2,91,1.21,1.21,105,0,0,0,0,57,49,55.0,F_position_specific,2025
-14,14026,DJ Herman,RB,MIA,CHI,Active,,26.3,26.3,99,1.06,1.06,108,3,6,3,0,32,60,25.0,J2_RB_role_stability,2025
-14,8254,Julius Chestnut,RB,TEN,DET,Active,,25.9,25.9,102,0.78,0.78,109,0,0,0,0,54,73,61.0,J2_RB_role_stability,2025
-14,9510,Lew Nichols,RB,PIT,JAX,Active,,19.1,19.1,123,0.68,0.68,110,2,0,2,7,29,20,39.0,J2_RB_role_stability,2025
-14,13603,Gregory Desrosiers Jr.,RB,NYG,SEA,Active,,19.6,19.6,121,0.62,0.62,111,3,2,4,0,28,27,35.0,J2_RB_role_stability,2025
-14,13405,Kaytron Allen,RB,MIA,CHI,Active,,27.2,27.2,90,0.61,0.61,112,6,3,9,0,28,60,25.0,J2_RB_role_stability,2025
-14,7720,Kene Nwangwu,RB,NYJ,DEN,Active,,21.0,21.0,119,0.43,0.43,113,0,0,0,0,53,38,53.0,J2_RB_role_stability,2025
-14,6012,Travis Homer,RB,PIT,JAX,Active,,18.7,18.7,125,0.24,0.24,114,1,0,1,5,38,20,39.0,J2_RB_role_stability,2025
+14,11199,Emari Demercado,RB,HOU,WAS,Active,,35.1,35.1,62,4.46,4.46,63,19,7,19,4,32,37,71.0,J2_RB_role_stability,2025
+14,12531,Trevor Etienne,RB,CAR,NO,Active,,26.1,26.1,101,4.25,4.25,64,10,4,9,14,28,28,76.0,J2_RB_role_stability,2025
+14,2359,Ameer Abdullah,RB,JAX,PIT,Active,,34.9,34.9,63,4.21,4.21,65,28,17,33,21,34,31,64.0,J2_RB_role_stability,2025
+14,6828,A.J. Dillon,RB,PHI,IND,Active,,31.3,31.3,70,4.0,4.0,66,15,8,8,2,50,35,65.0,J2_RB_role_stability,2025
+14,7607,Michael Carter,RB,TEN,DET,Active,,35.9,35.9,58,3.94,3.94,67,16,7,16,18,90,73,61.0,F_position_specific,2025
+14,12472,Raheim Sanders,RB,CLE,ATL,Active,,33.5,33.5,66,3.81,3.81,68,9,4,10,4,35,67,51.0,J2_RB_role_stability,2025
+14,00-0036893,Najee Harris,RB,NYG,SEA,UNKNOWN,,30.8,30.8,73,3.56,3.56,69,22,6,24,18,62,27,35.0,J2_RB_role_stability,2025
+14,11575,Ray Davis,RB,BUF,GB,Active,,28.9,28.9,80,3.47,3.47,70,9,3,8,5,30,64,80.0,J2_RB_role_stability,2025
+14,11439,Jaleel McLaughlin,RB,LAC,LV,Active,,35.8,35.8,59,3.33,3.33,71,20,20,20,2,50,49,55.0,J2_RB_role_stability,2025
+14,7608,Khalil Herbert,RB,ATL,CLE,Active,,28.9,28.9,79,3.17,3.17,72,8,6,7,0,35,30,40.0,J2_RB_role_stability,2025
+14,8195,Ronnie Rivers,RB,LA,SF,Active,,26.4,26.4,98,2.97,2.97,73,17,8,11,4,29,31,56.0,J2_RB_role_stability,2025
+14,8208,Tyler Badie,RB,DEN,NYJ,Active,,26.7,26.7,94,2.86,2.86,74,12,4,9,0,37,45,65.0,J2_RB_role_stability,2025
+14,11237,Jacob Saylors,RB,DET,TEN,Active,,27.7,27.7,85,2.59,2.59,75,0,0,0,0,54,56,100.0,J2_RB_role_stability,2025
+14,13403,Jam Miller,RB,ATL,CLE,Active,,27.5,27.5,87,2.47,2.47,76,9,5,7,4,62,30,40.0,F_position_specific,2025
+14,12544,LeQuint Allen Jr.,RB,JAX,PIT,Active,,22.9,22.9,114,2.46,2.46,77,5,4,5,0,27,31,64.0,J2_RB_role_stability,2025
+14,4718,Dare Ogunbowale,RB,HOU,WAS,Active,,27.0,27.0,92,2.45,2.45,78,3,4,3,0,31,37,71.0,J2_RB_role_stability,2025
+14,11186,Carlos Washington Jr.,RB,MIA,CHI,Active,,28.7,28.7,81,2.24,2.24,79,3,5,5,0,50,60,25.0,F_position_specific,2025
+14,13288,Nicholas Singleton,RB,TEN,DET,Active,,28.5,28.5,83,2.21,2.21,80,6,1,6,7,56,73,61.0,J2_RB_role_stability,2025
+14,12471,DJ Giddens,RB,IND,PHI,Active,,26.4,26.4,97,2.15,2.15,81,10,7,12,0,34,51,53.0,J2_RB_role_stability,2025
+14,13419,Jaydn Ott,RB,KC,CIN,Active,,25.4,25.4,106,2.13,2.13,82,9,3,9,0,30,40,76.0,J2_RB_role_stability,2025
+14,12467,Jordan James,RB,SF,LAR,Active,,21.6,21.6,118,2.12,2.12,83,2,1,3,0,27,25,78.0,J2_RB_role_stability,2025
+14,13339,Davon Booth,RB,IND,PHI,Active,,25.2,25.2,107,2.1,2.1,84,3,5,4,0,50,51,53.0,F_position_specific,2025
+14,12516,Kalel Mullings,RB,TEN,DET,Active,,27.7,27.7,86,2.07,2.07,85,3,1,6,0,50,73,61.0,F_position_specific,2025
+14,13418,Robert Henry Jr.,RB,WAS,HOU,Active,,22.9,22.9,115,2.01,2.01,86,7,1,6,0,50,30,59.0,F_position_specific,2025
+14,9506,Sean Tucker,RB,TB,BAL,Active,,25.6,25.6,104,1.97,1.97,87,1,2,1,0,35,45,56.0,J2_RB_role_stability,2025
+14,11573,Frank Gore Jr.,RB,BUF,GB,Active,,28.5,28.5,82,1.93,1.93,88,3,1,5,0,50,64,80.0,F_position_specific,2025
+14,12897,Nate Carter,RB,KC,CIN,Active,,24.4,24.4,110,1.81,1.81,89,3,1,4,0,31,40,76.0,J2_RB_role_stability,2025
+14,11571,Isaiah Davis,RB,NYJ,DEN,Active,,21.7,21.7,117,1.79,1.79,90,0,0,0,0,54,38,53.0,J2_RB_role_stability,2025
+14,8139,Zamir White,RB,NO,CAR,Active,,27.5,27.5,88,1.74,1.74,91,3,2,3,0,50,80,54.0,F_position_specific,2025
+14,11280,Brady Russell,RB,SEA,NYG,Active,,27.3,27.3,89,1.7,1.7,92,0,0,0,0,53,55,72.0,J2_RB_role_stability,2025
+14,11644,Cody Schrader,RB,DEN,NYJ,Active,,26.6,26.6,95,1.66,1.66,93,9,3,10,0,31,45,65.0,J2_RB_role_stability,2025
+14,11574,Dylan Laube,RB,LV,LAC,Active,,24.5,24.5,108,1.64,1.64,94,0,0,0,0,53,68,67.0,J2_RB_role_stability,2025
+14,11582,Carson Steele,RB,PHI,IND,Active,,26.5,26.5,96,1.61,1.61,95,3,2,2,0,37,35,65.0,F_position_specific,2025
+14,12939,Anthony Tyus III,RB,CAR,NO,Active,,22.3,22.3,116,1.58,1.58,96,0,0,0,0,52,28,76.0,J2_RB_role_stability,2025
+14,00-0040586,Jaydon Blue,RB,PHI,IND,UNKNOWN,,26.2,26.2,100,1.51,1.51,97,1,2,1,0,37,35,65.0,J2_RB_role_stability,2025
+14,11643,Jaylen Wright,RB,MIA,CHI,Active,,37.5,37.5,54,1.51,1.51,98,17,5,24,2,66,60,25.0,J2_RB_role_stability,2025
+14,00-0033376,Patrick Ricard,RB,NYG,SEA,UNKNOWN,,24.3,24.3,111,1.36,1.36,99,5,4,5,5,74,27,35.0,J2_RB_role_stability,2025
+14,12543,Tahj Brooks,RB,CIN,KC,Active,,23.5,23.5,113,1.33,1.33,100,6,2,10,0,28,29,66.0,J2_RB_role_stability,2025
+14,11570,Rasheen Ali,RB,BAL,TB,Active,,24.5,24.5,109,1.25,1.25,101,2,1,4,0,29,56,66.0,J2_RB_role_stability,2025
+14,12928,Amar Johnson,RB,LAC,LV,Active,,26.7,26.7,93,1.22,1.22,103,0,0,0,0,50,49,55.0,F_position_specific,2025
+14,12356,Jabari Small,RB,DET,TEN,Active,,28.1,28.1,84,1.22,1.22,102,0,0,0,0,50,56,100.0,F_position_specific,2025
+14,13423,Eli Heidenreich,RB,PIT,JAX,Active,,19.5,19.5,122,1.21,1.21,106,0,0,0,0,52,20,39.0,F_position_specific,2025
+14,12787,Josh Williams,RB,TB,BAL,Active,,29.3,29.3,77,1.21,1.21,105,0,0,0,0,55,45,56.0,F_position_specific,2025
+14,00-0038614,Scott Matlock,RB,LAC,LV,UNKNOWN,,27.2,27.2,91,1.21,1.21,104,0,0,0,0,57,49,55.0,F_position_specific,2025
+14,14026,DJ Herman,RB,MIA,CHI,Active,,26.3,26.3,99,1.06,1.06,107,3,6,3,0,32,60,25.0,J2_RB_role_stability,2025
+14,8254,Julius Chestnut,RB,TEN,DET,Active,,25.9,25.9,102,0.78,0.78,108,0,0,0,0,54,73,61.0,J2_RB_role_stability,2025
+14,9510,Lew Nichols,RB,PIT,JAX,Active,,19.1,19.1,123,0.68,0.68,109,2,0,2,7,29,20,39.0,J2_RB_role_stability,2025
+14,13603,Gregory Desrosiers Jr.,RB,NYG,SEA,Active,,19.6,19.6,121,0.62,0.62,110,3,2,4,0,28,27,35.0,J2_RB_role_stability,2025
+14,13405,Kaytron Allen,RB,MIA,CHI,Active,,27.2,27.2,90,0.61,0.61,111,6,3,9,0,28,60,25.0,J2_RB_role_stability,2025
+14,7720,Kene Nwangwu,RB,NYJ,DEN,Active,,21.0,21.0,119,0.43,0.43,112,0,0,0,0,53,38,53.0,J2_RB_role_stability,2025
+14,6012,Travis Homer,RB,PIT,JAX,Active,,18.7,18.7,125,0.24,0.24,113,1,0,1,5,38,20,39.0,J2_RB_role_stability,2025
 14,12506,Harold Fannin Jr.,TE,CLE,ATL,Active,,59.5,59.5,1,16.3,16.3,1,93,74,40,2,83,56,51.0,F_position_specific,2025
 14,11604,Brock Bowers,TE,LV,LAC,Active,Questionable,57.6,57.6,2,13.31,13.31,2,75,91,23,20,49,61,67.0,F_position_specific,2025
 14,10859,Sam LaPorta,TE,DET,TEN,Active,,54.9,54.9,4,13.19,13.19,3,64,54,29,7,77,53,100.0,F_position_specific,2025
@@ -189,184 +188,183 @@ snapshot_week,player_id,player_name,position,team,opponent,roster_status,injury_
 14,12502,Gunnar Helm,TE,TEN,DET,Active,,30.6,30.6,49,3.34,3.34,46,29,14,2,0,51,36,61.0,F_position_specific,2025
 14,1339,Zach Ertz,TE,PHI,IND,Active,,27.1,27.1,53,1.91,1.91,47,21,4,0,7,31,33,65.0,F_position_specific,2025
 14,7525,DeVonta Smith,WR,PHI,IND,Active,,61.2,61.2,1,19.07,19.07,1,76,81,45,7,66,72,65.0,F_position_specific,2025
-14,9488,Jaxon Smith-Njigba,WR,SEA,NYG,Active,,52.8,52.8,9,16.19,16.19,2,47,75,38,0,60,57,72.0,F_position_specific,2025
-14,8112,Drake London,WR,ATL,CLE,Active,,54.7,54.7,5,16.06,16.06,3,73,67,35,12,87,54,40.0,F_position_specific,2025
-14,9487,Parker Washington,WR,JAX,PIT,Active,Questionable,55.4,55.4,3,15.35,15.35,4,73,72,31,18,70,43,64.0,F_position_specific,2025
-14,13279,Carnell Tate,WR,TEN,DET,Active,,53.2,53.2,7,14.41,14.41,5,51,79,27,5,75,61,61.0,F_position_specific,2025
-14,9997,Zay Flowers,WR,BAL,TB,Active,,53.2,53.2,8,14.2,14.2,6,62,62,30,9,80,59,66.0,F_position_specific,2025
-14,8144,Chris Olave,WR,NO,CAR,Active,,52.7,52.7,10,14.07,14.07,7,73,49,33,7,67,78,54.0,F_position_specific,2025
-14,5947,Jakobi Meyers,WR,JAX,PIT,Active,Questionable,51.5,51.5,11,13.99,13.99,8,73,50,32,27,73,43,64.0,F_position_specific,2025
-14,7564,Ja'Marr Chase,WR,CIN,KC,Active,,48.9,48.9,13,13.93,13.93,9,82,47,33,16,46,20,66.0,F_position_specific,2025
-14,13276,Omar Cooper Jr.,WR,NYJ,DEN,Active,,48.6,48.6,14,13.5,13.5,10,51,70,26,7,72,49,53.0,F_position_specific,2025
-14,5872,Deebo Samuel Sr.,WR,SF,LAR,Active,Questionable,49.2,49.2,12,13.42,13.42,11,56,60,29,7,60,44,78.0,F_position_specific,2025
-14,7547,Amon-Ra St. Brown,WR,DET,TEN,Active,,55.2,55.2,4,13.31,13.31,12,56,58,28,4,81,69,100.0,F_position_specific,2025
-14,12526,Tetairoa McMillan,WR,CAR,NO,Active,,53.6,53.6,6,13.29,13.29,13,56,63,26,23,85,61,76.0,F_position_specific,2025
-14,11635,Ladd McConkey,WR,LAC,LV,Active,,48.3,48.3,16,13.08,13.08,14,51,52,30,7,75,59,55.0,F_position_specific,2025
-14,11620,Rome Odunze,WR,CHI,MIA,Active,,56.2,56.2,2,12.81,12.81,15,44,78,21,14,73,73,85.0,F_position_specific,2025
-14,8134,Khalil Shakir,WR,BUF,GB,Active,,47.8,47.8,17,12.31,12.31,16,53,50,27,7,72,41,80.0,F_position_specific,2025
-14,8146,Garrett Wilson,WR,NYJ,DEN,Active,,45.5,45.5,23,12.11,12.11,17,53,45,28,16,68,49,53.0,F_position_specific,2025
-14,12501,Matthew Golden,WR,GB,BUF,Active,,45.6,45.6,22,12.02,12.02,18,51,51,26,14,65,29,70.0,F_position_specific,2025
-14,11632,Malik Nabers,WR,NYG,SEA,Active,,42.5,42.5,33,11.24,11.24,19,53,42,25,7,68,39,35.0,F_position_specific,2025
-14,2216,Mike Evans,WR,SF,LAR,Active,Questionable,46.0,46.0,19,11.13,11.13,20,47,46,24,18,67,44,78.0,F_position_specific,2025
-14,13298,KC Concepcion Jr.,WR,CLE,ATL,Active,,45.5,45.5,24,10.96,10.96,21,47,48,22,9,76,57,51.0,F_position_specific,2025
-14,13296,Caleb Douglas,WR,MIA,CHI,Active,,42.2,42.2,34,10.73,10.73,22,56,29,26,16,79,54,25.0,F_position_specific,2025
-14,11834,Devaughn Vele,WR,NO,CAR,Active,,48.5,48.5,15,10.64,10.64,23,44,46,21,29,87,78,54.0,F_position_specific,2025
-14,12492,Pat Bryant,WR,DEN,NYJ,Active,,44.9,44.9,27,10.64,10.64,24,42,55,20,18,56,42,65.0,F_position_specific,2025
-14,4983,DJ Moore,WR,BUF,GB,Active,,45.2,45.2,25,10.46,10.46,25,47,41,23,16,60,41,80.0,F_position_specific,2025
-14,11646,Jalen Coker,WR,CAR,NO,Active,,45.7,45.7,20,10.26,10.26,26,42,46,21,21,61,61,76.0,F_position_specific,2025
-14,12514,Emeka Egbuka,WR,TB,BAL,Active,,44.2,44.2,28,10.19,10.19,27,47,42,21,14,67,55,56.0,F_position_specific,2025
-14,13285,Malachi Fields,WR,NYG,SEA,Active,,38.6,38.6,46,10.17,10.17,28,44,39,23,4,55,39,35.0,F_position_specific,2025
-14,7526,Jaylen Waddle,WR,DEN,NYJ,Active,,44.0,44.0,29,10.07,10.07,29,47,36,21,4,93,42,65.0,F_position_specific,2025
-14,8167,Christian Watson,WR,GB,BUF,Active,,41.7,41.7,35,10.02,10.02,30,36,52,18,4,73,29,70.0,F_position_specific,2025
-14,7569,Nico Collins,WR,HOU,WAS,Active,,45.1,45.1,26,10.01,10.01,31,44,42,20,5,77,58,71.0,F_position_specific,2025
-14,2449,Stefon Diggs,WR,WAS,HOU,Active,,41.3,41.3,36,9.34,9.34,32,40,34,20,12,80,41,59.0,F_position_specific,2025
-14,8148,Jameson Williams,WR,DET,TEN,Active,,47.2,47.2,18,9.25,9.25,33,38,44,18,12,53,69,100.0,F_position_specific,2025
-14,6801,Tee Higgins,WR,CIN,KC,Active,,41.3,41.3,37,9.13,9.13,34,33,53,14,20,72,20,66.0,F_position_specific,2025
-14,5846,DK Metcalf,WR,PIT,JAX,Active,,39.7,39.7,41,8.89,8.89,35,33,28,22,5,61,74,39.0,F_position_specific,2025
-14,12718,Konata Mumpfield,WR,LA,SF,Active,,45.7,45.7,21,8.85,8.85,36,29,34,19,4,84,60,56.0,F_position_specific,2025
-14,13317,Ted Hurst III,WR,TB,BAL,Active,,40.0,40.0,40,8.75,8.75,37,36,43,16,7,58,55,56.0,F_position_specific,2025
-14,12483,Jack Bech,WR,LV,LAC,Active,,38.0,38.0,49,8.68,8.68,38,38,32,20,7,43,39,67.0,F_position_specific,2025
-14,11625,Adonai Mitchell,WR,NYJ,DEN,Active,,38.4,38.4,47,8.61,8.61,39,33,35,18,11,67,49,53.0,F_position_specific,2025
-14,9500,Josh Downs,WR,KC,CIN,Active,,42.7,42.7,32,8.5,8.5,40,42,34,17,7,59,60,76.0,F_position_specific,2025
-14,13394,Josh Cameron,WR,JAX,PIT,Active,,40.5,40.5,38,8.34,8.34,42,42,26,18,16,77,43,64.0,F_position_specific,2025
-14,10229,Rashee Rice,WR,KC,CIN,Active,,43.4,43.4,31,8.34,8.34,41,40,29,17,12,81,60,76.0,F_position_specific,2025
-14,6783,Jerry Jeudy,WR,CLE,ATL,Active,,40.4,40.4,39,8.28,8.28,43,31,44,14,14,61,57,51.0,F_position_specific,2025
-14,12519,Luther Burden III,WR,CHI,MIA,Active,,43.5,43.5,30,8.25,8.25,44,40,23,19,2,74,73,85.0,F_position_specific,2025
-14,12732,Dominic Lovett,WR,DET,TEN,Active,,48.1,48.1,179,8.23,8.23,179,50,20,20,50,50,69,100.0,F_position_specific,2025
-14,11474,Dylan Drummond,WR,ATL,CLE,Active,,41.6,41.6,182,8.23,8.23,178,50,20,20,50,50,54,40.0,F_position_specific,2025
-14,6957,James Proche II,WR,TEN,DET,Active,,43.6,43.6,178,8.23,8.23,180,50,20,20,50,50,61,61.0,F_position_specific,2025
-14,8076,Michael Bandy,WR,DEN,NYJ,Active,,42.5,42.5,181,8.23,8.23,182,50,20,20,50,50,42,65.0,F_position_specific,2025
-14,8013,Tim Jones,WR,JAX,PIT,Active,,43.4,43.4,180,8.23,8.23,181,50,20,20,50,50,43,64.0,F_position_specific,2025
-14,1479,Keenan Allen,WR,SF,LAR,Active,,39.5,39.5,42,8.22,8.22,45,31,39,16,5,51,44,78.0,F_position_specific,2025
-14,9502,Tank Dell,WR,HOU,WAS,Active,Questionable,37.5,37.5,52,7.76,7.76,46,36,27,16,2,73,58,71.0,F_position_specific,2025
-14,13150,Darius Cooper,WR,PHI,IND,Active,,37.9,37.9,50,7.62,7.62,47,27,28,17,0,60,72,65.0,F_position_specific,2025
-14,13294,Makai Lemon,WR,PHI,IND,Active,,38.3,38.3,48,7.57,7.57,48,29,27,17,4,57,72,65.0,F_position_specific,2025
-14,4037,Chris Godwin Jr.,WR,TB,BAL,Active,Questionable,36.4,36.4,60,7.53,7.53,49,36,25,16,9,66,55,56.0,F_position_specific,2025
-14,5045,Courtland Sutton,WR,DEN,NYJ,Active,,36.6,36.6,56,7.5,7.5,50,42,20,18,12,44,42,65.0,F_position_specific,2025
-14,12530,Travis Hunter,WR,JAX,PIT,Active,,38.7,38.7,44,7.34,7.34,51,20,20,20,50,50,43,64.0,F_position_specific,2025
-14,8119,Jahan Dotson,WR,ATL,CLE,Active,,35.8,35.8,63,7.16,7.16,52,29,29,14,5,64,54,40.0,F_position_specific,2025
-14,13311,Chris Bell,WR,MIA,CHI,Active,,33.2,33.2,75,7.1,7.1,53,31,20,16,0,73,54,25.0,F_position_specific,2025
-14,3286,Demarcus Robinson,WR,SF,LAR,Active,,37.5,37.5,51,7.03,7.03,54,22,29,14,12,71,44,78.0,F_position_specific,2025
-14,11628,Marvin Harrison Jr.,WR,HOU,WAS,Active,,39.2,39.2,43,6.98,6.98,55,29,35,11,5,66,58,71.0,F_position_specific,2025
-14,13274,Germie Bernard,WR,PIT,JAX,Active,,36.6,36.6,57,6.97,6.97,56,33,22,16,9,46,74,39.0,F_position_specific,2025
-14,12509,Tre' Harris,WR,LAC,LV,Active,Questionable,33.2,33.2,78,6.89,6.89,57,29,23,16,2,43,59,55.0,F_position_specific,2025
-14,10213,Tre Tucker,WR,LV,LAC,Active,,34.2,34.2,69,6.65,6.65,58,31,15,17,2,49,39,67.0,F_position_specific,2025
-14,12499,Elic Ayomanor,WR,TEN,DET,Active,,37.3,37.3,53,6.41,6.41,59,20,32,10,7,77,61,61.0,F_position_specific,2025
-14,11762,Anthony Gould,WR,IND,PHI,Active,,36.2,36.2,61,6.32,6.32,60,20,22,13,0,77,78,53.0,F_position_specific,2025
-14,3634,Kalif Raymond,WR,CHI,MIA,Active,,38.6,38.6,45,6.29,6.29,61,29,12,15,2,77,73,85.0,F_position_specific,2025
-14,6853,Van Jefferson,WR,WAS,HOU,Active,,32.8,32.8,80,6.21,6.21,62,27,24,13,4,39,41,59.0,F_position_specific,2025
-14,10218,Xavier Hutchinson,WR,HOU,WAS,Active,,35.6,35.6,64,6.18,6.18,63,29,21,13,4,50,58,71.0,F_position_specific,2025
-14,4039,Cooper Kupp,WR,SEA,NYG,Active,,34.3,34.3,66,6.07,6.07,64,16,32,11,4,42,57,72.0,F_position_specific,2025
-14,7571,Rashod Bateman,WR,BAL,TB,Active,Doubtful,32.7,32.7,81,5.89,5.89,65,27,26,11,2,36,59,66.0,F_position_specific,2025
-14,11624,Xavier Worthy,WR,KC,CIN,Active,,36.7,36.7,55,5.81,5.81,66,24,24,10,2,66,60,76.0,F_position_specific,2025
-14,8180,Jalen Nailor,WR,LV,LAC,Active,,33.2,33.2,76,5.78,5.78,67,29,8,14,11,77,39,67.0,F_position_specific,2025
-14,4981,Calvin Ridley,WR,TEN,DET,Active,,33.9,33.9,70,5.73,5.73,68,22,26,11,5,35,61,61.0,F_position_specific,2025
-14,7090,Darnell Mooney,WR,NYG,SEA,Active,,29.8,29.8,100,5.69,5.69,69,27,18,12,2,50,39,35.0,F_position_specific,2025
-14,13281,Jordyn Tyson,WR,NO,CAR,Active,,35.3,35.3,65,5.68,5.68,70,27,17,12,7,55,78,54.0,F_position_specific,2025
-14,9754,Quentin Johnston,WR,LAC,LV,Active,,33.2,33.2,77,5.62,5.62,71,22,11,13,2,81,59,55.0,F_position_specific,2025
-14,13200,Max Hurleman,WR,PIT,JAX,Active,,33.9,33.9,71,5.58,5.58,72,22,31,9,5,28,74,39.0,F_position_specific,2025
-14,13346,Denzel Boston,WR,CLE,ATL,Active,,34.3,34.3,67,5.57,5.57,73,22,25,11,25,29,57,51.0,F_position_specific,2025
-14,12482,Savion Williams,WR,GB,BUF,Active,,30.4,30.4,95,5.54,5.54,74,20,13,13,5,67,29,70.0,F_position_specific,2025
-14,10226,Andrei Iosivas,WR,CIN,KC,Active,,30.6,30.6,94,5.41,5.41,75,22,19,11,9,51,20,66.0,F_position_specific,2025
-14,8135,Treylon Burks,WR,WAS,HOU,Active,,32.7,32.7,82,5.27,5.27,76,18,21,9,2,72,41,59.0,F_position_specific,2025
-14,12520,Xavier Restrepo,WR,TEN,DET,Active,,31.7,31.7,175,5.26,5.26,77,22,18,12,4,27,61,61.0,F_position_specific,2025
-14,13411,Zavion Thomas,WR,CHI,MIA,Active,,36.1,36.1,62,5.17,5.17,78,16,27,9,0,33,73,85.0,F_position_specific,2025
-14,12634,Jordan Watkins,WR,SF,LAR,Active,,33.5,33.5,72,5.07,5.07,79,18,20,9,5,62,44,78.0,F_position_specific,2025
-14,6819,Michael Pittman Jr.,WR,PIT,JAX,Active,,31.9,31.9,86,4.96,4.96,80,18,12,11,0,66,74,39.0,F_position_specific,2025
-14,7596,Elijah Moore,WR,PHI,IND,Active,,32.0,32.0,85,4.83,4.83,81,20,16,10,0,44,72,65.0,F_position_specific,2025
-14,11608,Isaiah Williams,WR,NYJ,DEN,Active,,28.3,28.3,117,4.79,4.79,82,24,10,12,4,32,49,53.0,F_position_specific,2025
-14,3155,Laquon Treadwell,WR,IND,PHI,Active,,33.3,33.3,74,4.78,4.78,83,16,16,10,4,50,78,53.0,F_position_specific,2025
-14,12497,Tory Horton,WR,SEA,NYG,Active,,31.2,31.2,90,4.76,4.76,84,22,12,11,7,40,57,72.0,F_position_specific,2025
-14,11630,Roman Wilson,WR,PIT,JAX,Active,,32.2,32.2,84,4.66,4.66,85,18,19,8,4,52,74,39.0,F_position_specific,2025
-14,8676,Rashid Shaheed,WR,SEA,NYG,Active,,30.0,30.0,98,4.62,4.62,86,13,7,13,11,45,57,72.0,F_position_specific,2025
-14,11168,Xavier Smith,WR,LA,SF,Active,,37.0,37.0,54,4.59,4.59,87,16,18,8,5,57,60,56.0,F_position_specific,2025
-14,9494,Marvin Mims Jr.,WR,DEN,NYJ,Active,,29.4,29.4,103,4.54,4.54,88,20,13,10,4,38,42,65.0,F_position_specific,2025
-14,13413,Cyrus Allen,WR,KC,CIN,Active,,33.3,33.3,73,4.53,4.53,90,20,15,8,4,61,60,76.0,F_position_specific,2025
-14,13338,Kevin Coleman Jr.,WR,MIA,CHI,Active,,27.1,27.1,129,4.53,4.53,89,22,6,12,7,39,54,25.0,F_position_specific,2025
-14,13293,Ja'Kobi Lane,WR,BAL,TB,Active,,32.3,32.3,83,4.48,4.48,91,27,14,9,9,28,59,66.0,F_position_specific,2025
-14,13477,Colbie Young,WR,CIN,KC,Active,,29.2,29.2,105,4.43,4.43,92,13,21,6,11,69,20,66.0,F_position_specific,2025
-14,6427,Ashton Dulin,WR,IND,PHI,Active,,31.5,31.5,88,4.37,4.37,93,16,11,10,4,46,78,53.0,F_position_specific,2025
-14,13320,Zachariah Branch,WR,ATL,CLE,Active,,28.4,28.4,116,4.33,4.33,94,22,8,11,12,29,54,40.0,F_position_specific,2025
-14,11631,Brian Thomas Jr.,WR,JAX,PIT,Active,,31.3,31.3,89,4.32,4.32,95,18,13,8,4,60,43,64.0,F_position_specific,2025
-14,2197,Brandin Cooks,WR,SF,LAR,Active,,31.7,31.7,87,4.29,4.29,97,16,11,8,5,75,44,78.0,F_position_specific,2025
-14,00-0035662,Marquise Brown,WR,PHI,IND,UNKNOWN,,33.0,33.0,79,4.29,4.29,96,18,13,8,0,58,72,65.0,F_position_specific,2025
-14,8204,Bo Melton,WR,GB,BUF,Active,,27.8,27.8,125,4.26,4.26,99,16,15,9,7,31,29,70.0,F_position_specific,2025
-14,7562,Tutu Atwell,WR,LA,SF,Active,,36.5,36.5,59,4.26,4.26,98,18,12,8,0,61,60,56.0,F_position_specific,2025
-14,3200,Sterling Shepard,WR,NYJ,DEN,Active,,30.8,30.8,92,4.08,4.08,100,9,21,6,19,50,49,53.0,F_position_specific,2025
-14,13270,CJ Daniels,WR,LA,SF,Active,,36.5,36.5,58,3.95,3.95,101,13,6,9,18,67,60,56.0,F_position_specific,2025
-14,7521,Chris Blair,WR,ATL,CLE,Active,,28.7,28.7,112,3.95,3.95,102,20,9,8,9,49,54,40.0,F_position_specific,2025
-14,11637,Keon Coleman,WR,BUF,GB,Active,,30.0,30.0,97,3.93,3.93,103,18,7,9,4,47,41,80.0,F_position_specific,2025
-14,12670,KeAndre Lambert-Smith,WR,LAC,LV,Active,,28.3,28.3,118,3.75,3.75,104,16,11,8,2,31,59,55.0,F_position_specific,2025
-14,7595,Tylan Wallace,WR,CLE,ATL,Active,,27.9,27.9,124,3.64,3.64,105,18,12,7,0,28,57,51.0,F_position_specific,2025
-14,11306,Xavier Gipson,WR,NYG,SEA,Active,,25.3,25.3,176,3.56,3.56,106,9,18,5,0,43,39,35.0,F_position_specific,2025
-14,8147,John Metchie III,WR,CAR,NO,Active,,30.8,30.8,91,3.53,3.53,107,13,9,6,4,67,61,76.0,F_position_specific,2025
-14,12485,Tez Johnson,WR,TB,BAL,Active,,27.9,27.9,123,3.5,3.5,108,18,7,7,0,47,55,56.0,F_position_specific,2025
-14,13268,Elijah Sarratt,WR,BAL,TB,Active,,29.9,29.9,99,3.46,3.46,109,13,8,7,0,50,59,66.0,F_position_specific,2025
-14,6927,Quez Watkins,WR,IND,PHI,Active,,28.9,28.9,110,3.45,3.45,110,13,6,8,0,43,78,53.0,F_position_specific,2025
-14,12535,Isaac TeSlaa,WR,DET,TEN,Active,,34.3,34.3,68,3.42,3.42,111,11,13,6,11,39,69,100.0,F_position_specific,2025
-14,13770,J. Michael Sturdivant,WR,GB,BUF,Active,,25.2,25.2,144,3.33,3.33,112,11,14,6,0,26,29,70.0,F_position_specific,2025
-14,11629,Devontez Walker,WR,BAL,TB,Active,,29.3,29.3,104,3.3,3.3,114,9,13,5,4,52,59,66.0,F_position_specific,2025
-14,00-0035406,Lil'Jordan Humphrey,WR,DEN,NYJ,UNKNOWN,,28.5,28.5,114,3.3,3.3,113,9,6,6,0,76,42,65.0,F_position_specific,2025
-14,3269,Chris Moore,WR,BAL,TB,Active,,30.2,30.2,96,3.29,3.29,115,11,11,6,11,41,59,66.0,F_position_specific,2025
-14,13333,Deion Burks,WR,IND,PHI,Active,,28.2,28.2,119,3.26,3.26,116,13,3,8,0,46,78,53.0,F_position_specific,2025
-14,13264,Dohnte Meyers,WR,CIN,KC,Active,,25.6,25.6,140,3.19,3.19,117,11,7,5,2,74,20,66.0,F_position_specific,2025
-14,11627,Troy Franklin,WR,DEN,NYJ,Active,,26.6,26.6,131,3.11,3.11,118,13,4,7,2,45,42,65.0,F_position_specific,2025
-14,7865,Brandon Smith,WR,PIT,JAX,Active,,28.9,28.9,108,3.1,3.1,119,11,9,6,0,37,74,39.0,F_position_specific,2025
-14,12860,Theo Wease Jr.,WR,LAC,LV,Active,Questionable,26.4,26.4,134,3.09,3.09,120,11,8,6,7,42,59,55.0,F_position_specific,2025
-14,8756,Brandon Johnson,WR,PIT,JAX,Active,,28.4,28.4,115,2.78,2.78,121,7,7,5,0,50,74,39.0,F_position_specific,2025
-14,8117,Jalen Tolbert,WR,MIA,CHI,Active,,24.3,24.3,155,2.74,2.74,122,9,6,5,5,48,54,25.0,F_position_specific,2025
-14,13402,Skyler Bell,WR,BUF,GB,Active,,26.6,26.6,130,2.59,2.59,123,9,0,6,5,54,41,80.0,F_position_specific,2025
-14,7587,Dyami Brown,WR,WAS,HOU,Active,,24.4,24.4,153,2.57,2.57,124,9,7,5,0,28,41,59.0,F_position_specific,2025
-14,00-0038839,Mitchell Tinsley,WR,CIN,KC,UNKNOWN,,26.0,26.0,137,2.55,2.55,125,9,4,4,9,62,20,66.0,F_position_specific,2025
-14,11618,Jalen McMillan,WR,TB,BAL,Active,,26.0,26.0,136,2.47,2.47,126,10,0,5,0,59,55,56.0,F_position_specific,2025
-14,11617,Malachi Corley,WR,CLE,ATL,Active,,25.6,25.6,141,2.43,2.43,127,9,8,4,0,28,57,51.0,F_position_specific,2025
-14,13760,Jaden Bradley,WR,WAS,HOU,Active,,26.4,26.4,133,2.42,2.42,128,7,8,3,0,50,41,59.0,F_position_specific,2025
-14,6271,Olamide Zaccheaus,WR,ATL,CLE,Active,,24.5,24.5,151,2.41,2.41,130,11,4,5,5,28,54,40.0,F_position_specific,2025
-14,4351,Tim Patrick,WR,NYJ,DEN,Active,,23.6,23.6,162,2.41,2.41,129,9,5,5,0,27,49,53.0,F_position_specific,2025
-14,7496,Nick Westbrook-Ikhine,WR,IND,PHI,Active,,29.0,29.0,107,2.37,2.37,131,7,0,4,0,76,78,53.0,F_position_specific,2025
-14,13554,CJ Williams,WR,JAX,PIT,Active,,27.1,27.1,128,2.3,2.3,132,7,4,3,4,64,43,64.0,F_position_specific,2025
-14,8253,Deven Thompkins,WR,LV,LAC,Active,,26.5,26.5,132,2.28,2.28,137,7,6,3,0,50,39,67.0,F_position_specific,2025
-14,12848,Josh Kelly,WR,HOU,WAS,Active,,28.2,28.2,120,2.28,2.28,134,7,6,3,0,50,58,71.0,F_position_specific,2025
-14,5374,Justin Watson,WR,KC,CIN,Active,,29.2,29.2,106,2.28,2.28,135,7,6,3,0,50,60,76.0,F_position_specific,2025
-14,8200,Kevin Austin Jr.,WR,NO,CAR,Active,,28.9,28.9,109,2.28,2.28,136,7,6,3,0,50,78,54.0,F_position_specific,2025
-14,11377,Tyrell Shavers,WR,BUF,GB,Active,,25.8,25.8,139,2.28,2.28,133,11,2,5,0,29,41,80.0,F_position_specific,2025
-14,5773,KhaDarel Hodge,WR,SF,LAR,Active,,27.3,27.3,127,2.11,2.11,138,4,7,3,0,38,44,78.0,F_position_specific,2025
-14,13541,Lewis Bond,WR,HOU,WAS,Active,,27.5,27.5,126,2.05,2.05,139,7,0,4,0,50,58,71.0,F_position_specific,2025
-14,13179,Ja'seem Reed,WR,CAR,NO,Active,,27.9,27.9,122,1.83,1.83,140,7,0,3,7,50,61,76.0,F_position_specific,2025
-14,9497,Jalin Hyatt,WR,NYG,SEA,Active,,21.2,21.2,172,1.72,1.72,141,7,2,3,0,29,39,35.0,F_position_specific,2025
-14,11157,Brycen Tremayne,WR,CAR,NO,Active,,25.0,25.0,147,1.46,1.46,142,4,2,2,0,32,61,76.0,F_position_specific,2025
-14,6798,Jalen Reagor,WR,MIA,CHI,Active,,20.8,20.8,173,1.35,1.35,143,3,0,2,0,38,54,25.0,F_position_specific,2025
-14,10234,Derius Davis,WR,LAC,LV,Active,,23.8,23.8,160,1.18,1.18,144,2,0,1,2,44,59,55.0,F_position_specific,2025
-14,4274,David Moore,WR,CAR,NO,Active,,25.8,25.8,138,1.15,1.15,145,2,0,1,0,41,61,76.0,F_position_specific,2025
-14,8414,Britain Covey,WR,PHI,IND,Active,,25.1,25.1,145,1.13,1.13,147,2,2,1,0,28,72,65.0,F_position_specific,2025
-14,5970,Greg Dortch,WR,BUF,GB,Active,,23.9,23.9,159,1.13,1.13,146,2,1,1,2,34,41,80.0,F_position_specific,2025
-14,12863,Andrew Armstrong,WR,KC,CIN,Active,,25.3,25.3,143,1.1,1.1,148,2,0,1,0,37,60,76.0,F_position_specific,2025
-14,13420,Bryce Lance,WR,NO,CAR,Active,,24.5,24.5,150,1.1,1.1,151,2,0,1,0,37,78,54.0,F_position_specific,2025
-14,13079,Jahdae Walker,WR,CHI,MIA,Active,,28.1,28.1,121,1.1,1.1,149,2,0,1,0,37,73,85.0,F_position_specific,2025
-14,13329,Malik Benson,WR,LV,LAC,Active,,22.6,22.6,169,1.1,1.1,150,2,0,1,7,37,39,67.0,F_position_specific,2025
-14,6386,Alex Bachman,WR,LA,SF,Active,,30.7,30.7,93,1.06,1.06,155,0,0,0,0,56,60,56.0,F_position_specific,2025
-14,12829,Coleman Owen,WR,GB,BUF,Active,,22.9,22.9,167,1.06,1.06,153,0,0,0,0,56,29,70.0,F_position_specific,2025
-14,6154,David Sills V,WR,TB,BAL,Active,,24.4,24.4,152,1.06,1.06,154,0,0,0,0,56,55,56.0,F_position_specific,2025
-14,11320,Nikko Remigio,WR,HOU,WAS,Active,,24.2,24.2,156,1.06,1.06,152,2,1,1,0,28,58,71.0,F_position_specific,2025
-14,8527,Dareke Young,WR,LV,LAC,Active,,22.8,22.8,168,1.02,1.02,159,0,0,0,0,53,39,67.0,F_position_specific,2025
-14,8861,Irvin Charles,WR,SEA,NYG,Active,,24.1,24.1,157,1.02,1.02,160,0,0,0,0,53,57,72.0,F_position_specific,2025
-14,11616,Jacob Cowing,WR,SF,LAR,Active,,24.8,24.8,149,1.02,1.02,156,0,0,0,0,53,44,78.0,F_position_specific,2025
-14,11994,Kameron Johnson,WR,TB,BAL,Active,,23.3,23.3,164,1.02,1.02,157,0,0,0,0,53,55,56.0,F_position_specific,2025
-14,8250,Tay Martin,WR,DET,TEN,Active,,28.9,28.9,111,1.02,1.02,158,0,0,0,0,53,69,100.0,F_position_specific,2025
-14,13011,Brennan Presley,WR,LA,SF,Active,,29.4,29.4,101,1.01,1.01,162,0,0,0,0,52,60,56.0,F_position_specific,2025
-14,2750,DeAndre Carter,WR,DET,TEN,Active,,28.6,28.6,113,1.01,1.01,165,0,0,0,0,52,69,100.0,F_position_specific,2025
-14,12503,Isaiah Bond,WR,CLE,ATL,Active,,23.2,23.2,165,1.01,1.01,161,0,0,0,0,52,57,51.0,F_position_specific,2025
-14,13491,Kaden Wetjen,WR,PIT,JAX,Active,,24.1,24.1,158,1.01,1.01,163,0,0,0,0,52,74,39.0,F_position_specific,2025
-14,13825,Malik McClain,WR,NYJ,DEN,Active,,22.1,22.1,170,1.01,1.01,164,0,0,0,0,52,49,53.0,F_position_specific,2025
-14,7746,Austin Trammell,WR,JAX,PIT,Active,,24.5,24.5,177,0.98,0.98,175,0,0,0,0,50,43,64.0,F_position_specific,2025
-14,12888,Dalen Cambre,WR,NYG,SEA,Active,,21.3,21.3,171,0.98,0.98,167,0,0,0,0,50,39,35.0,F_position_specific,2025
-14,13101,Gage Larvadain,WR,BAL,TB,Active,,24.4,24.4,154,0.98,0.98,169,0,0,0,0,50,59,66.0,F_position_specific,2025
-14,11506,Jalen Cropper,WR,NO,CAR,Active,,26.2,26.2,135,0.98,0.98,166,0,0,0,0,50,78,54.0,F_position_specific,2025
-14,12925,Jamaal Pritchett,WR,NYJ,DEN,Active,,23.2,23.2,166,0.98,0.98,168,0,0,0,0,50,49,53.0,F_position_specific,2025
-14,7066,K.J. Osborn,WR,TEN,DET,Active,,25.4,25.4,142,0.98,0.98,174,0,0,0,0,50,61,61.0,F_position_specific,2025
-14,8755,Kaden Davis,WR,CHI,MIA,Active,,29.4,29.4,102,0.98,0.98,176,0,0,0,0,50,73,85.0,F_position_specific,2025
-14,13981,Kolbe Katsis,WR,DEN,NYJ,Active,,23.8,23.8,161,0.98,0.98,172,0,0,0,0,50,42,65.0,F_position_specific,2025
-14,13199,Montorie Foster Jr.,WR,SEA,NYG,Active,,25.1,25.1,146,0.98,0.98,170,0,0,0,0,50,57,72.0,F_position_specific,2025
-14,13963,Nick DeGennaro,WR,WAS,HOU,Active,,23.4,23.4,163,0.98,0.98,171,0,0,0,0,50,41,59.0,F_position_specific,2025
-14,5154,Trent Sherfield,WR,BUF,GB,Active,,25.0,25.0,148,0.98,0.98,173,0,0,0,0,50,41,80.0,F_position_specific,2025
-14,10228,Charlie Jones,WR,NYG,SEA,Active,Out,17.5,17.5,174,0.93,0.93,177,0,0,0,0,46,39,35.0,F_position_specific,2025
+14,9488,Jaxon Smith-Njigba,WR,SEA,NYG,Active,,52.8,52.8,8,16.19,16.19,2,47,75,38,0,60,57,72.0,F_position_specific,2025
+14,8112,Drake London,WR,ATL,CLE,Active,,54.7,54.7,4,16.06,16.06,3,73,67,35,12,87,54,40.0,F_position_specific,2025
+14,13279,Carnell Tate,WR,TEN,DET,Active,,53.2,53.2,6,14.41,14.41,4,51,79,27,5,75,61,61.0,F_position_specific,2025
+14,9997,Zay Flowers,WR,BAL,TB,Active,,53.2,53.2,7,14.2,14.2,5,62,62,30,9,80,59,66.0,F_position_specific,2025
+14,8144,Chris Olave,WR,NO,CAR,Active,,52.7,52.7,9,14.07,14.07,6,73,49,33,7,67,78,54.0,F_position_specific,2025
+14,5947,Jakobi Meyers,WR,JAX,PIT,Active,Questionable,51.5,51.5,10,13.99,13.99,7,73,50,32,27,73,43,64.0,F_position_specific,2025
+14,7564,Ja'Marr Chase,WR,CIN,KC,Active,,48.9,48.9,12,13.93,13.93,8,82,47,33,16,46,20,66.0,F_position_specific,2025
+14,13276,Omar Cooper Jr.,WR,NYJ,DEN,Active,,48.6,48.6,13,13.5,13.5,9,51,70,26,7,72,49,53.0,F_position_specific,2025
+14,5872,Deebo Samuel Sr.,WR,SF,LAR,Active,Questionable,49.2,49.2,11,13.42,13.42,10,56,60,29,7,60,44,78.0,F_position_specific,2025
+14,7547,Amon-Ra St. Brown,WR,DET,TEN,Active,,55.2,55.2,3,13.31,13.31,11,56,58,28,4,81,69,100.0,F_position_specific,2025
+14,12526,Tetairoa McMillan,WR,CAR,NO,Active,,53.6,53.6,5,13.29,13.29,12,56,63,26,23,85,61,76.0,F_position_specific,2025
+14,11635,Ladd McConkey,WR,LAC,LV,Active,,48.3,48.3,15,13.08,13.08,13,51,52,30,7,75,59,55.0,F_position_specific,2025
+14,11620,Rome Odunze,WR,CHI,MIA,Active,,56.2,56.2,2,12.81,12.81,14,44,78,21,14,73,73,85.0,F_position_specific,2025
+14,8134,Khalil Shakir,WR,BUF,GB,Active,,47.8,47.8,16,12.31,12.31,15,53,50,27,7,72,41,80.0,F_position_specific,2025
+14,8146,Garrett Wilson,WR,NYJ,DEN,Active,,45.5,45.5,22,12.11,12.11,16,53,45,28,16,68,49,53.0,F_position_specific,2025
+14,12501,Matthew Golden,WR,GB,BUF,Active,,45.6,45.6,21,12.02,12.02,17,51,51,26,14,65,29,70.0,F_position_specific,2025
+14,11632,Malik Nabers,WR,NYG,SEA,Active,,42.5,42.5,32,11.24,11.24,18,53,42,25,7,68,39,35.0,F_position_specific,2025
+14,2216,Mike Evans,WR,SF,LAR,Active,Questionable,46.0,46.0,18,11.13,11.13,19,47,46,24,18,67,44,78.0,F_position_specific,2025
+14,13298,KC Concepcion Jr.,WR,CLE,ATL,Active,,45.5,45.5,23,10.96,10.96,20,47,48,22,9,76,57,51.0,F_position_specific,2025
+14,13296,Caleb Douglas,WR,MIA,CHI,Active,,42.2,42.2,33,10.73,10.73,21,56,29,26,16,79,54,25.0,F_position_specific,2025
+14,11834,Devaughn Vele,WR,NO,CAR,Active,,48.5,48.5,14,10.64,10.64,22,44,46,21,29,87,78,54.0,F_position_specific,2025
+14,12492,Pat Bryant,WR,DEN,NYJ,Active,,44.9,44.9,26,10.64,10.64,23,42,55,20,18,56,42,65.0,F_position_specific,2025
+14,4983,DJ Moore,WR,BUF,GB,Active,,45.2,45.2,24,10.46,10.46,24,47,41,23,16,60,41,80.0,F_position_specific,2025
+14,11646,Jalen Coker,WR,CAR,NO,Active,,45.7,45.7,19,10.26,10.26,25,42,46,21,21,61,61,76.0,F_position_specific,2025
+14,12514,Emeka Egbuka,WR,TB,BAL,Active,,44.2,44.2,27,10.19,10.19,26,47,42,21,14,67,55,56.0,F_position_specific,2025
+14,13285,Malachi Fields,WR,NYG,SEA,Active,,38.6,38.6,45,10.17,10.17,27,44,39,23,4,55,39,35.0,F_position_specific,2025
+14,7526,Jaylen Waddle,WR,DEN,NYJ,Active,,44.0,44.0,28,10.07,10.07,28,47,36,21,4,93,42,65.0,F_position_specific,2025
+14,8167,Christian Watson,WR,GB,BUF,Active,,41.7,41.7,34,10.02,10.02,29,36,52,18,4,73,29,70.0,F_position_specific,2025
+14,7569,Nico Collins,WR,HOU,WAS,Active,,45.1,45.1,25,10.01,10.01,30,44,42,20,5,77,58,71.0,F_position_specific,2025
+14,2449,Stefon Diggs,WR,WAS,HOU,Active,,41.3,41.3,35,9.34,9.34,31,40,34,20,12,80,41,59.0,F_position_specific,2025
+14,8148,Jameson Williams,WR,DET,TEN,Active,,47.2,47.2,17,9.25,9.25,32,38,44,18,12,53,69,100.0,F_position_specific,2025
+14,6801,Tee Higgins,WR,CIN,KC,Active,,41.3,41.3,36,9.13,9.13,33,33,53,14,20,72,20,66.0,F_position_specific,2025
+14,5846,DK Metcalf,WR,PIT,JAX,Active,,39.7,39.7,40,8.89,8.89,34,33,28,22,5,61,74,39.0,F_position_specific,2025
+14,12718,Konata Mumpfield,WR,LA,SF,Active,,45.7,45.7,20,8.85,8.85,35,29,34,19,4,84,60,56.0,F_position_specific,2025
+14,13317,Ted Hurst III,WR,TB,BAL,Active,,40.0,40.0,39,8.75,8.75,36,36,43,16,7,58,55,56.0,F_position_specific,2025
+14,12483,Jack Bech,WR,LV,LAC,Active,,38.0,38.0,48,8.68,8.68,37,38,32,20,7,43,39,67.0,F_position_specific,2025
+14,11625,Adonai Mitchell,WR,NYJ,DEN,Active,,38.4,38.4,46,8.61,8.61,38,33,35,18,11,67,49,53.0,F_position_specific,2025
+14,9500,Josh Downs,WR,KC,CIN,Active,,42.7,42.7,31,8.5,8.5,39,42,34,17,7,59,60,76.0,F_position_specific,2025
+14,13394,Josh Cameron,WR,JAX,PIT,Active,,40.5,40.5,37,8.34,8.34,41,42,26,18,16,77,43,64.0,F_position_specific,2025
+14,10229,Rashee Rice,WR,KC,CIN,Active,,43.4,43.4,30,8.34,8.34,40,40,29,17,12,81,60,76.0,F_position_specific,2025
+14,6783,Jerry Jeudy,WR,CLE,ATL,Active,,40.4,40.4,38,8.28,8.28,42,31,44,14,14,61,57,51.0,F_position_specific,2025
+14,12519,Luther Burden III,WR,CHI,MIA,Active,,43.5,43.5,29,8.25,8.25,43,40,23,19,2,74,73,85.0,F_position_specific,2025
+14,12732,Dominic Lovett,WR,DET,TEN,Active,,48.1,48.1,178,8.23,8.23,178,50,20,20,50,50,69,100.0,F_position_specific,2025
+14,11474,Dylan Drummond,WR,ATL,CLE,Active,,41.6,41.6,181,8.23,8.23,177,50,20,20,50,50,54,40.0,F_position_specific,2025
+14,6957,James Proche II,WR,TEN,DET,Active,,43.6,43.6,177,8.23,8.23,179,50,20,20,50,50,61,61.0,F_position_specific,2025
+14,8076,Michael Bandy,WR,DEN,NYJ,Active,,42.5,42.5,180,8.23,8.23,181,50,20,20,50,50,42,65.0,F_position_specific,2025
+14,8013,Tim Jones,WR,JAX,PIT,Active,,43.4,43.4,179,8.23,8.23,180,50,20,20,50,50,43,64.0,F_position_specific,2025
+14,1479,Keenan Allen,WR,SF,LAR,Active,,39.5,39.5,41,8.22,8.22,44,31,39,16,5,51,44,78.0,F_position_specific,2025
+14,9502,Tank Dell,WR,HOU,WAS,Active,Questionable,37.5,37.5,51,7.76,7.76,45,36,27,16,2,73,58,71.0,F_position_specific,2025
+14,13150,Darius Cooper,WR,PHI,IND,Active,,37.9,37.9,49,7.62,7.62,46,27,28,17,0,60,72,65.0,F_position_specific,2025
+14,13294,Makai Lemon,WR,PHI,IND,Active,,38.3,38.3,47,7.57,7.57,47,29,27,17,4,57,72,65.0,F_position_specific,2025
+14,4037,Chris Godwin Jr.,WR,TB,BAL,Active,Questionable,36.4,36.4,59,7.53,7.53,48,36,25,16,9,66,55,56.0,F_position_specific,2025
+14,5045,Courtland Sutton,WR,DEN,NYJ,Active,,36.6,36.6,55,7.5,7.5,49,42,20,18,12,44,42,65.0,F_position_specific,2025
+14,12530,Travis Hunter,WR,JAX,PIT,Active,,38.7,38.7,43,7.34,7.34,50,20,20,20,50,50,43,64.0,F_position_specific,2025
+14,8119,Jahan Dotson,WR,ATL,CLE,Active,,35.8,35.8,62,7.16,7.16,51,29,29,14,5,64,54,40.0,F_position_specific,2025
+14,13311,Chris Bell,WR,MIA,CHI,Active,,33.2,33.2,74,7.1,7.1,52,31,20,16,0,73,54,25.0,F_position_specific,2025
+14,3286,Demarcus Robinson,WR,SF,LAR,Active,,37.5,37.5,50,7.03,7.03,53,22,29,14,12,71,44,78.0,F_position_specific,2025
+14,11628,Marvin Harrison Jr.,WR,HOU,WAS,Active,,39.2,39.2,42,6.98,6.98,54,29,35,11,5,66,58,71.0,F_position_specific,2025
+14,13274,Germie Bernard,WR,PIT,JAX,Active,,36.6,36.6,56,6.97,6.97,55,33,22,16,9,46,74,39.0,F_position_specific,2025
+14,12509,Tre' Harris,WR,LAC,LV,Active,Questionable,33.2,33.2,77,6.89,6.89,56,29,23,16,2,43,59,55.0,F_position_specific,2025
+14,10213,Tre Tucker,WR,LV,LAC,Active,,34.2,34.2,68,6.65,6.65,57,31,15,17,2,49,39,67.0,F_position_specific,2025
+14,12499,Elic Ayomanor,WR,TEN,DET,Active,,37.3,37.3,52,6.41,6.41,58,20,32,10,7,77,61,61.0,F_position_specific,2025
+14,11762,Anthony Gould,WR,IND,PHI,Active,,36.2,36.2,60,6.32,6.32,59,20,22,13,0,77,78,53.0,F_position_specific,2025
+14,3634,Kalif Raymond,WR,CHI,MIA,Active,,38.6,38.6,44,6.29,6.29,60,29,12,15,2,77,73,85.0,F_position_specific,2025
+14,6853,Van Jefferson,WR,WAS,HOU,Active,,32.8,32.8,79,6.21,6.21,61,27,24,13,4,39,41,59.0,F_position_specific,2025
+14,10218,Xavier Hutchinson,WR,HOU,WAS,Active,,35.6,35.6,63,6.18,6.18,62,29,21,13,4,50,58,71.0,F_position_specific,2025
+14,4039,Cooper Kupp,WR,SEA,NYG,Active,,34.3,34.3,65,6.07,6.07,63,16,32,11,4,42,57,72.0,F_position_specific,2025
+14,7571,Rashod Bateman,WR,BAL,TB,Active,Doubtful,32.7,32.7,80,5.89,5.89,64,27,26,11,2,36,59,66.0,F_position_specific,2025
+14,11624,Xavier Worthy,WR,KC,CIN,Active,,36.7,36.7,54,5.81,5.81,65,24,24,10,2,66,60,76.0,F_position_specific,2025
+14,8180,Jalen Nailor,WR,LV,LAC,Active,,33.2,33.2,75,5.78,5.78,66,29,8,14,11,77,39,67.0,F_position_specific,2025
+14,4981,Calvin Ridley,WR,TEN,DET,Active,,33.9,33.9,69,5.73,5.73,67,22,26,11,5,35,61,61.0,F_position_specific,2025
+14,7090,Darnell Mooney,WR,NYG,SEA,Active,,29.8,29.8,99,5.69,5.69,68,27,18,12,2,50,39,35.0,F_position_specific,2025
+14,13281,Jordyn Tyson,WR,NO,CAR,Active,,35.3,35.3,64,5.68,5.68,69,27,17,12,7,55,78,54.0,F_position_specific,2025
+14,9754,Quentin Johnston,WR,LAC,LV,Active,,33.2,33.2,76,5.62,5.62,70,22,11,13,2,81,59,55.0,F_position_specific,2025
+14,13200,Max Hurleman,WR,PIT,JAX,Active,,33.9,33.9,70,5.58,5.58,71,22,31,9,5,28,74,39.0,F_position_specific,2025
+14,13346,Denzel Boston,WR,CLE,ATL,Active,,34.3,34.3,66,5.57,5.57,72,22,25,11,25,29,57,51.0,F_position_specific,2025
+14,12482,Savion Williams,WR,GB,BUF,Active,,30.4,30.4,94,5.54,5.54,73,20,13,13,5,67,29,70.0,F_position_specific,2025
+14,10226,Andrei Iosivas,WR,CIN,KC,Active,,30.6,30.6,93,5.41,5.41,74,22,19,11,9,51,20,66.0,F_position_specific,2025
+14,8135,Treylon Burks,WR,WAS,HOU,Active,,32.7,32.7,81,5.27,5.27,75,18,21,9,2,72,41,59.0,F_position_specific,2025
+14,12520,Xavier Restrepo,WR,TEN,DET,Active,,31.7,31.7,174,5.26,5.26,76,22,18,12,4,27,61,61.0,F_position_specific,2025
+14,13411,Zavion Thomas,WR,CHI,MIA,Active,,36.1,36.1,61,5.17,5.17,77,16,27,9,0,33,73,85.0,F_position_specific,2025
+14,12634,Jordan Watkins,WR,SF,LAR,Active,,33.5,33.5,71,5.07,5.07,78,18,20,9,5,62,44,78.0,F_position_specific,2025
+14,6819,Michael Pittman Jr.,WR,PIT,JAX,Active,,31.9,31.9,85,4.96,4.96,79,18,12,11,0,66,74,39.0,F_position_specific,2025
+14,7596,Elijah Moore,WR,PHI,IND,Active,,32.0,32.0,84,4.83,4.83,80,20,16,10,0,44,72,65.0,F_position_specific,2025
+14,11608,Isaiah Williams,WR,NYJ,DEN,Active,,28.3,28.3,116,4.79,4.79,81,24,10,12,4,32,49,53.0,F_position_specific,2025
+14,3155,Laquon Treadwell,WR,IND,PHI,Active,,33.3,33.3,73,4.78,4.78,82,16,16,10,4,50,78,53.0,F_position_specific,2025
+14,12497,Tory Horton,WR,SEA,NYG,Active,,31.2,31.2,89,4.76,4.76,83,22,12,11,7,40,57,72.0,F_position_specific,2025
+14,11630,Roman Wilson,WR,PIT,JAX,Active,,32.2,32.2,83,4.66,4.66,84,18,19,8,4,52,74,39.0,F_position_specific,2025
+14,8676,Rashid Shaheed,WR,SEA,NYG,Active,,30.0,30.0,97,4.62,4.62,85,13,7,13,11,45,57,72.0,F_position_specific,2025
+14,11168,Xavier Smith,WR,LA,SF,Active,,37.0,37.0,53,4.59,4.59,86,16,18,8,5,57,60,56.0,F_position_specific,2025
+14,9494,Marvin Mims Jr.,WR,DEN,NYJ,Active,,29.4,29.4,102,4.54,4.54,87,20,13,10,4,38,42,65.0,F_position_specific,2025
+14,13413,Cyrus Allen,WR,KC,CIN,Active,,33.3,33.3,72,4.53,4.53,89,20,15,8,4,61,60,76.0,F_position_specific,2025
+14,13338,Kevin Coleman Jr.,WR,MIA,CHI,Active,,27.1,27.1,128,4.53,4.53,88,22,6,12,7,39,54,25.0,F_position_specific,2025
+14,13293,Ja'Kobi Lane,WR,BAL,TB,Active,,32.3,32.3,82,4.48,4.48,90,27,14,9,9,28,59,66.0,F_position_specific,2025
+14,13477,Colbie Young,WR,CIN,KC,Active,,29.2,29.2,104,4.43,4.43,91,13,21,6,11,69,20,66.0,F_position_specific,2025
+14,6427,Ashton Dulin,WR,IND,PHI,Active,,31.5,31.5,87,4.37,4.37,92,16,11,10,4,46,78,53.0,F_position_specific,2025
+14,13320,Zachariah Branch,WR,ATL,CLE,Active,,28.4,28.4,115,4.33,4.33,93,22,8,11,12,29,54,40.0,F_position_specific,2025
+14,11631,Brian Thomas Jr.,WR,JAX,PIT,Active,,31.3,31.3,88,4.32,4.32,94,18,13,8,4,60,43,64.0,F_position_specific,2025
+14,2197,Brandin Cooks,WR,SF,LAR,Active,,31.7,31.7,86,4.29,4.29,96,16,11,8,5,75,44,78.0,F_position_specific,2025
+14,00-0035662,Marquise Brown,WR,PHI,IND,UNKNOWN,,33.0,33.0,78,4.29,4.29,95,18,13,8,0,58,72,65.0,F_position_specific,2025
+14,8204,Bo Melton,WR,GB,BUF,Active,,27.8,27.8,124,4.26,4.26,98,16,15,9,7,31,29,70.0,F_position_specific,2025
+14,7562,Tutu Atwell,WR,LA,SF,Active,,36.5,36.5,58,4.26,4.26,97,18,12,8,0,61,60,56.0,F_position_specific,2025
+14,3200,Sterling Shepard,WR,NYJ,DEN,Active,,30.8,30.8,91,4.08,4.08,99,9,21,6,19,50,49,53.0,F_position_specific,2025
+14,13270,CJ Daniels,WR,LA,SF,Active,,36.5,36.5,57,3.95,3.95,100,13,6,9,18,67,60,56.0,F_position_specific,2025
+14,7521,Chris Blair,WR,ATL,CLE,Active,,28.7,28.7,111,3.95,3.95,101,20,9,8,9,49,54,40.0,F_position_specific,2025
+14,11637,Keon Coleman,WR,BUF,GB,Active,,30.0,30.0,96,3.93,3.93,102,18,7,9,4,47,41,80.0,F_position_specific,2025
+14,12670,KeAndre Lambert-Smith,WR,LAC,LV,Active,,28.3,28.3,117,3.75,3.75,103,16,11,8,2,31,59,55.0,F_position_specific,2025
+14,7595,Tylan Wallace,WR,CLE,ATL,Active,,27.9,27.9,123,3.64,3.64,104,18,12,7,0,28,57,51.0,F_position_specific,2025
+14,11306,Xavier Gipson,WR,NYG,SEA,Active,,25.3,25.3,175,3.56,3.56,105,9,18,5,0,43,39,35.0,F_position_specific,2025
+14,8147,John Metchie III,WR,CAR,NO,Active,,30.8,30.8,90,3.53,3.53,106,13,9,6,4,67,61,76.0,F_position_specific,2025
+14,12485,Tez Johnson,WR,TB,BAL,Active,,27.9,27.9,122,3.5,3.5,107,18,7,7,0,47,55,56.0,F_position_specific,2025
+14,13268,Elijah Sarratt,WR,BAL,TB,Active,,29.9,29.9,98,3.46,3.46,108,13,8,7,0,50,59,66.0,F_position_specific,2025
+14,6927,Quez Watkins,WR,IND,PHI,Active,,28.9,28.9,109,3.45,3.45,109,13,6,8,0,43,78,53.0,F_position_specific,2025
+14,12535,Isaac TeSlaa,WR,DET,TEN,Active,,34.3,34.3,67,3.42,3.42,110,11,13,6,11,39,69,100.0,F_position_specific,2025
+14,13770,J. Michael Sturdivant,WR,GB,BUF,Active,,25.2,25.2,143,3.33,3.33,111,11,14,6,0,26,29,70.0,F_position_specific,2025
+14,11629,Devontez Walker,WR,BAL,TB,Active,,29.3,29.3,103,3.3,3.3,113,9,13,5,4,52,59,66.0,F_position_specific,2025
+14,00-0035406,Lil'Jordan Humphrey,WR,DEN,NYJ,UNKNOWN,,28.5,28.5,113,3.3,3.3,112,9,6,6,0,76,42,65.0,F_position_specific,2025
+14,3269,Chris Moore,WR,BAL,TB,Active,,30.2,30.2,95,3.29,3.29,114,11,11,6,11,41,59,66.0,F_position_specific,2025
+14,13333,Deion Burks,WR,IND,PHI,Active,,28.2,28.2,118,3.26,3.26,115,13,3,8,0,46,78,53.0,F_position_specific,2025
+14,13264,Dohnte Meyers,WR,CIN,KC,Active,,25.6,25.6,139,3.19,3.19,116,11,7,5,2,74,20,66.0,F_position_specific,2025
+14,11627,Troy Franklin,WR,DEN,NYJ,Active,,26.6,26.6,130,3.11,3.11,117,13,4,7,2,45,42,65.0,F_position_specific,2025
+14,7865,Brandon Smith,WR,PIT,JAX,Active,,28.9,28.9,107,3.1,3.1,118,11,9,6,0,37,74,39.0,F_position_specific,2025
+14,12860,Theo Wease Jr.,WR,LAC,LV,Active,Questionable,26.4,26.4,133,3.09,3.09,119,11,8,6,7,42,59,55.0,F_position_specific,2025
+14,8756,Brandon Johnson,WR,PIT,JAX,Active,,28.4,28.4,114,2.78,2.78,120,7,7,5,0,50,74,39.0,F_position_specific,2025
+14,8117,Jalen Tolbert,WR,MIA,CHI,Active,,24.3,24.3,154,2.74,2.74,121,9,6,5,5,48,54,25.0,F_position_specific,2025
+14,13402,Skyler Bell,WR,BUF,GB,Active,,26.6,26.6,129,2.59,2.59,122,9,0,6,5,54,41,80.0,F_position_specific,2025
+14,7587,Dyami Brown,WR,WAS,HOU,Active,,24.4,24.4,152,2.57,2.57,123,9,7,5,0,28,41,59.0,F_position_specific,2025
+14,00-0038839,Mitchell Tinsley,WR,CIN,KC,UNKNOWN,,26.0,26.0,136,2.55,2.55,124,9,4,4,9,62,20,66.0,F_position_specific,2025
+14,11618,Jalen McMillan,WR,TB,BAL,Active,,26.0,26.0,135,2.47,2.47,125,10,0,5,0,59,55,56.0,F_position_specific,2025
+14,11617,Malachi Corley,WR,CLE,ATL,Active,,25.6,25.6,140,2.43,2.43,126,9,8,4,0,28,57,51.0,F_position_specific,2025
+14,13760,Jaden Bradley,WR,WAS,HOU,Active,,26.4,26.4,132,2.42,2.42,127,7,8,3,0,50,41,59.0,F_position_specific,2025
+14,6271,Olamide Zaccheaus,WR,ATL,CLE,Active,,24.5,24.5,150,2.41,2.41,129,11,4,5,5,28,54,40.0,F_position_specific,2025
+14,4351,Tim Patrick,WR,NYJ,DEN,Active,,23.6,23.6,161,2.41,2.41,128,9,5,5,0,27,49,53.0,F_position_specific,2025
+14,7496,Nick Westbrook-Ikhine,WR,IND,PHI,Active,,29.0,29.0,106,2.37,2.37,130,7,0,4,0,76,78,53.0,F_position_specific,2025
+14,13554,CJ Williams,WR,JAX,PIT,Active,,27.1,27.1,127,2.3,2.3,131,7,4,3,4,64,43,64.0,F_position_specific,2025
+14,8253,Deven Thompkins,WR,LV,LAC,Active,,26.5,26.5,131,2.28,2.28,136,7,6,3,0,50,39,67.0,F_position_specific,2025
+14,12848,Josh Kelly,WR,HOU,WAS,Active,,28.2,28.2,119,2.28,2.28,133,7,6,3,0,50,58,71.0,F_position_specific,2025
+14,5374,Justin Watson,WR,KC,CIN,Active,,29.2,29.2,105,2.28,2.28,134,7,6,3,0,50,60,76.0,F_position_specific,2025
+14,8200,Kevin Austin Jr.,WR,NO,CAR,Active,,28.9,28.9,108,2.28,2.28,135,7,6,3,0,50,78,54.0,F_position_specific,2025
+14,11377,Tyrell Shavers,WR,BUF,GB,Active,,25.8,25.8,138,2.28,2.28,132,11,2,5,0,29,41,80.0,F_position_specific,2025
+14,5773,KhaDarel Hodge,WR,SF,LAR,Active,,27.3,27.3,126,2.11,2.11,137,4,7,3,0,38,44,78.0,F_position_specific,2025
+14,13541,Lewis Bond,WR,HOU,WAS,Active,,27.5,27.5,125,2.05,2.05,138,7,0,4,0,50,58,71.0,F_position_specific,2025
+14,13179,Ja'seem Reed,WR,CAR,NO,Active,,27.9,27.9,121,1.83,1.83,139,7,0,3,7,50,61,76.0,F_position_specific,2025
+14,9497,Jalin Hyatt,WR,NYG,SEA,Active,,21.2,21.2,171,1.72,1.72,140,7,2,3,0,29,39,35.0,F_position_specific,2025
+14,11157,Brycen Tremayne,WR,CAR,NO,Active,,25.0,25.0,146,1.46,1.46,141,4,2,2,0,32,61,76.0,F_position_specific,2025
+14,6798,Jalen Reagor,WR,MIA,CHI,Active,,20.8,20.8,172,1.35,1.35,142,3,0,2,0,38,54,25.0,F_position_specific,2025
+14,10234,Derius Davis,WR,LAC,LV,Active,,23.8,23.8,159,1.18,1.18,143,2,0,1,2,44,59,55.0,F_position_specific,2025
+14,4274,David Moore,WR,CAR,NO,Active,,25.8,25.8,137,1.15,1.15,144,2,0,1,0,41,61,76.0,F_position_specific,2025
+14,8414,Britain Covey,WR,PHI,IND,Active,,25.1,25.1,144,1.13,1.13,146,2,2,1,0,28,72,65.0,F_position_specific,2025
+14,5970,Greg Dortch,WR,BUF,GB,Active,,23.9,23.9,158,1.13,1.13,145,2,1,1,2,34,41,80.0,F_position_specific,2025
+14,12863,Andrew Armstrong,WR,KC,CIN,Active,,25.3,25.3,142,1.1,1.1,147,2,0,1,0,37,60,76.0,F_position_specific,2025
+14,13420,Bryce Lance,WR,NO,CAR,Active,,24.5,24.5,149,1.1,1.1,150,2,0,1,0,37,78,54.0,F_position_specific,2025
+14,13079,Jahdae Walker,WR,CHI,MIA,Active,,28.1,28.1,120,1.1,1.1,148,2,0,1,0,37,73,85.0,F_position_specific,2025
+14,13329,Malik Benson,WR,LV,LAC,Active,,22.6,22.6,168,1.1,1.1,149,2,0,1,7,37,39,67.0,F_position_specific,2025
+14,6386,Alex Bachman,WR,LA,SF,Active,,30.7,30.7,92,1.06,1.06,154,0,0,0,0,56,60,56.0,F_position_specific,2025
+14,12829,Coleman Owen,WR,GB,BUF,Active,,22.9,22.9,166,1.06,1.06,152,0,0,0,0,56,29,70.0,F_position_specific,2025
+14,6154,David Sills V,WR,TB,BAL,Active,,24.4,24.4,151,1.06,1.06,153,0,0,0,0,56,55,56.0,F_position_specific,2025
+14,11320,Nikko Remigio,WR,HOU,WAS,Active,,24.2,24.2,155,1.06,1.06,151,2,1,1,0,28,58,71.0,F_position_specific,2025
+14,8527,Dareke Young,WR,LV,LAC,Active,,22.8,22.8,167,1.02,1.02,158,0,0,0,0,53,39,67.0,F_position_specific,2025
+14,8861,Irvin Charles,WR,SEA,NYG,Active,,24.1,24.1,156,1.02,1.02,159,0,0,0,0,53,57,72.0,F_position_specific,2025
+14,11616,Jacob Cowing,WR,SF,LAR,Active,,24.8,24.8,148,1.02,1.02,155,0,0,0,0,53,44,78.0,F_position_specific,2025
+14,11994,Kameron Johnson,WR,TB,BAL,Active,,23.3,23.3,163,1.02,1.02,156,0,0,0,0,53,55,56.0,F_position_specific,2025
+14,8250,Tay Martin,WR,DET,TEN,Active,,28.9,28.9,110,1.02,1.02,157,0,0,0,0,53,69,100.0,F_position_specific,2025
+14,13011,Brennan Presley,WR,LA,SF,Active,,29.4,29.4,100,1.01,1.01,161,0,0,0,0,52,60,56.0,F_position_specific,2025
+14,2750,DeAndre Carter,WR,DET,TEN,Active,,28.6,28.6,112,1.01,1.01,164,0,0,0,0,52,69,100.0,F_position_specific,2025
+14,12503,Isaiah Bond,WR,CLE,ATL,Active,,23.2,23.2,164,1.01,1.01,160,0,0,0,0,52,57,51.0,F_position_specific,2025
+14,13491,Kaden Wetjen,WR,PIT,JAX,Active,,24.1,24.1,157,1.01,1.01,162,0,0,0,0,52,74,39.0,F_position_specific,2025
+14,13825,Malik McClain,WR,NYJ,DEN,Active,,22.1,22.1,169,1.01,1.01,163,0,0,0,0,52,49,53.0,F_position_specific,2025
+14,7746,Austin Trammell,WR,JAX,PIT,Active,,24.5,24.5,176,0.98,0.98,174,0,0,0,0,50,43,64.0,F_position_specific,2025
+14,12888,Dalen Cambre,WR,NYG,SEA,Active,,21.3,21.3,170,0.98,0.98,166,0,0,0,0,50,39,35.0,F_position_specific,2025
+14,13101,Gage Larvadain,WR,BAL,TB,Active,,24.4,24.4,153,0.98,0.98,168,0,0,0,0,50,59,66.0,F_position_specific,2025
+14,11506,Jalen Cropper,WR,NO,CAR,Active,,26.2,26.2,134,0.98,0.98,165,0,0,0,0,50,78,54.0,F_position_specific,2025
+14,12925,Jamaal Pritchett,WR,NYJ,DEN,Active,,23.2,23.2,165,0.98,0.98,167,0,0,0,0,50,49,53.0,F_position_specific,2025
+14,7066,K.J. Osborn,WR,TEN,DET,Active,,25.4,25.4,141,0.98,0.98,173,0,0,0,0,50,61,61.0,F_position_specific,2025
+14,8755,Kaden Davis,WR,CHI,MIA,Active,,29.4,29.4,101,0.98,0.98,175,0,0,0,0,50,73,85.0,F_position_specific,2025
+14,13981,Kolbe Katsis,WR,DEN,NYJ,Active,,23.8,23.8,160,0.98,0.98,171,0,0,0,0,50,42,65.0,F_position_specific,2025
+14,13199,Montorie Foster Jr.,WR,SEA,NYG,Active,,25.1,25.1,145,0.98,0.98,169,0,0,0,0,50,57,72.0,F_position_specific,2025
+14,13963,Nick DeGennaro,WR,WAS,HOU,Active,,23.4,23.4,162,0.98,0.98,170,0,0,0,0,50,41,59.0,F_position_specific,2025
+14,5154,Trent Sherfield,WR,BUF,GB,Active,,25.0,25.0,147,0.98,0.98,172,0,0,0,0,50,41,80.0,F_position_specific,2025
+14,10228,Charlie Jones,WR,NYG,SEA,Active,Out,17.5,17.5,173,0.93,0.93,176,0,0,0,0,46,39,35.0,F_position_specific,2025
