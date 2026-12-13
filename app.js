@@ -3826,6 +3826,13 @@ function getLineupProjectionKey(projection) {
 }
 
 
+function getLineupSearchProjections() {
+  const week = Number(document.documentElement.dataset.targetWeek);
+  const editorial = window.getDataDaddyDstProjections?.(week) || [];
+  const rows = typeof week13ProjectionRows === "function" ? week13ProjectionRows() : weeklyPprProjections;
+  const teams = new Set(editorial.map(r => r.team));
+  return [...rows.filter(r => String(r.position).toUpperCase() !== "DST" || (!teams.has(r.team) && Number(r.snapshot_week) === week && r.projected_ppr != null)), ...editorial];
+}
 function renderLineupPlayerResults() {
   const searchInput =
     document.getElementById(
@@ -3863,7 +3870,7 @@ function renderLineupPlayerResults() {
     );
 
   const matches =
-    [...weeklyPprProjections, ...(Number(document.documentElement.dataset.targetWeek) === 9 ? (window.DATA_DADDY_DST_WEEK9 || []) : [])]
+    getLineupSearchProjections()
       .filter((projection) => {
         const isDefense = String(projection.position).toUpperCase() === "DST";
         const searchableText = [
