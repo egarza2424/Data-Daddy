@@ -1,0 +1,259 @@
+{
+  "week": 15,
+  "players": [
+    {
+      "name": "Pat Bryant",
+      "position": "WR",
+      "team": "DEN",
+      "espn_rostered": 42.76,
+      "opponent": "@ LV",
+      "note": "",
+      "matchup_score": 56,
+      "rank": 1
+    },
+    {
+      "name": "Anthony Richardson Sr.",
+      "position": "QB",
+      "team": "IND",
+      "espn_rostered": null,
+      "opponent": "@ TEN",
+      "note": "Monitor starting status",
+      "matchup_score": 62,
+      "rank": 2
+    },
+    {
+      "name": "Justice Hill",
+      "position": "RB",
+      "team": "BAL",
+      "espn_rostered": 42.97,
+      "opponent": "@ PIT",
+      "note": "",
+      "matchup_score": 33,
+      "rank": 3
+    },
+    {
+      "name": "Raheim Sanders",
+      "position": "RB",
+      "team": "CLE",
+      "espn_rostered": 4.43,
+      "opponent": "@ NYG",
+      "note": "Monitor Judkins availability",
+      "matchup_score": 69,
+      "rank": 4
+    },
+    {
+      "name": "Harrison Wallace III",
+      "position": "WR",
+      "team": "ARI",
+      "espn_rostered": 6.2,
+      "opponent": "NYJ",
+      "note": "",
+      "matchup_score": 43,
+      "rank": 5
+    },
+    {
+      "name": "Ted Hurst III",
+      "position": "WR",
+      "team": "TB",
+      "espn_rostered": 3.4,
+      "opponent": "NO",
+      "note": "Monitor Godwin availability",
+      "matchup_score": 64,
+      "rank": 6
+    },
+    {
+      "name": "Jaylen Wright",
+      "position": "RB",
+      "team": "MIA",
+      "espn_rostered": 28.12,
+      "opponent": "@ GB",
+      "note": "Monitor Gordon availability",
+      "matchup_score": 80,
+      "rank": 7
+    },
+    {
+      "name": "Konata Mumpfield",
+      "position": "WR",
+      "team": "LAR",
+      "espn_rostered": 22.19,
+      "opponent": "DAL",
+      "note": "Monitor Adams availability",
+      "matchup_score": 76,
+      "rank": 8
+    },
+    {
+      "name": "Shedeur Sanders",
+      "position": "QB",
+      "team": "CLE",
+      "espn_rostered": 27.4,
+      "opponent": "@ NYG",
+      "note": "Monitor starting status",
+      "matchup_score": 78,
+      "rank": 9
+    },
+    {
+      "name": "Cam Ward",
+      "position": "QB",
+      "team": "TEN",
+      "espn_rostered": 53.52,
+      "opponent": "IND",
+      "note": "",
+      "matchup_score": 45,
+      "rank": 10
+    },
+    {
+      "name": "Kaelon Black",
+      "position": "RB",
+      "team": "SF",
+      "espn_rostered": 30.39,
+      "opponent": "@ LAC",
+      "note": "Role dependent",
+      "matchup_score": 68,
+      "rank": 11
+    },
+    {
+      "name": "J.K. Dobbins",
+      "position": "RB",
+      "team": "JAX",
+      "espn_rostered": null,
+      "opponent": "@ HOU",
+      "note": "Backfield competition",
+      "matchup_score": 47,
+      "rank": 12
+    },
+    {
+      "name": "Emanuel Wilson",
+      "position": "RB",
+      "team": "SEA",
+      "espn_rostered": 30.05,
+      "opponent": "@ PHI",
+      "note": "Monitor workload",
+      "matchup_score": 68,
+      "rank": 13
+    },
+    {
+      "name": "Baker Mayfield",
+      "position": "QB",
+      "team": "TB",
+      "espn_rostered": 28.67,
+      "opponent": "NO",
+      "note": "",
+      "matchup_score": 72,
+      "rank": 14
+    },
+    {
+      "name": "Cade Otton",
+      "position": "TE",
+      "team": "TB",
+      "espn_rostered": 27.92,
+      "opponent": "NO",
+      "note": "",
+      "matchup_score": 48,
+      "rank": 15
+    },
+    {
+      "name": "Isiah Pacheco",
+      "position": "RB",
+      "team": "DET",
+      "espn_rostered": 26.1,
+      "opponent": "@ MIN",
+      "note": "Monitor Gibbs and Vaki availability",
+      "matchup_score": 37,
+      "rank": 16
+    },
+    {
+      "name": "Buccaneers",
+      "position": "DST",
+      "team": "TB",
+      "espn_rostered": null,
+      "opponent": "NO",
+      "note": "",
+      "matchup_score": null,
+      "rank": 17
+    },
+    {
+      "name": "Jets",
+      "position": "DST",
+      "team": "NYJ",
+      "espn_rostered": null,
+      "opponent": "@ ARI",
+      "note": "",
+      "matchup_score": null,
+      "rank": 18
+    },
+    {
+      "name": "Packers",
+      "position": "DST",
+      "team": "GB",
+      "espn_rostered": null,
+      "opponent": "MIA",
+      "note": "",
+      "matchup_score": null,
+      "rank": 19
+    },
+    {
+      "name": "Saints",
+      "position": "DST",
+      "team": "NO",
+      "espn_rostered": null,
+      "opponent": "@ TB",
+      "note": "",
+      "matchup_score": null,
+      "rank": 20
+    }
+  ],
+  "lists": {
+    "overall": [
+      "Pat Bryant",
+      "Anthony Richardson Sr.",
+      "Justice Hill",
+      "Raheim Sanders",
+      "Harrison Wallace III",
+      "Ted Hurst III",
+      "Jaylen Wright",
+      "Konata Mumpfield",
+      "Shedeur Sanders",
+      "Cam Ward",
+      "Kaelon Black",
+      "J.K. Dobbins",
+      "Emanuel Wilson",
+      "Baker Mayfield",
+      "Cade Otton",
+      "Isiah Pacheco",
+      "Buccaneers",
+      "Jets",
+      "Packers",
+      "Saints"
+    ],
+    "RB": [
+      "Justice Hill",
+      "Raheim Sanders",
+      "Jaylen Wright",
+      "Kaelon Black",
+      "J.K. Dobbins",
+      "Emanuel Wilson",
+      "Isiah Pacheco"
+    ],
+    "WR": [
+      "Pat Bryant",
+      "Harrison Wallace III",
+      "Ted Hurst III",
+      "Konata Mumpfield"
+    ],
+    "QB": [
+      "Anthony Richardson Sr.",
+      "Shedeur Sanders",
+      "Cam Ward",
+      "Baker Mayfield"
+    ],
+    "TE": [
+      "Cade Otton"
+    ],
+    "DST": [
+      "Buccaneers",
+      "Jets",
+      "Packers",
+      "Saints"
+    ]
+  }
+}
