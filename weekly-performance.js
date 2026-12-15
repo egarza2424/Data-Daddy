@@ -44,8 +44,8 @@
         r.actual_ppr !== "");
       const cutoff = position === "RB" || position === "WR" ? 36 : 24;
       const sorted = [...cohort].sort((a,b) => number(b.actual_ppr) - number(a.actual_ppr));
-      const actualTop = new Set(sorted.slice(0,cutoff).map(r => r.player_id));
-      const predictedTop = [...cohort].sort((a,b) => number(a.position_rank) - number(b.position_rank)).slice(0,cutoff);
+      const actualTop = new Set((Number(week)===14?cohort.filter(r=>number(r.actual_position_rank)<=cutoff):sorted.slice(0,cutoff)).map(r => r.player_id));
+      const predictedTop = [...cohort].sort((a,b) => number(a.position_rank) - number(b.position_rank)) .filter((r,i)=>Number(week)===14?number(r.position_rank)<=cutoff:i<cutoff);
       const hits = predictedTop.filter(r => actualTop.has(r.player_id)).length;
       const count = predictedTop.length;
       return {position, cutoff, hits, count, pct: count ? 100 * hits / count : null};
@@ -57,7 +57,7 @@
         '<div class="tracker-chart-track"><div class="tracker-chart-fill" style="width:'+(r.pct??0).toFixed(1)+'%"></div></div>'+
         '<strong class="tracker-chart-value">'+(r.pct===null?'N/A':r.pct.toFixed(0)+'%')+'</strong>'+
         '<small class="tracker-chart-count">'+r.hits+'/'+r.count+'</small></div>').join("")+
-      '<p class="tracker-chart-caption">Official AI ranking accuracy: top-24 QB/TE and top-36 RB/WR overlap uses the matched-player cohort only. Rankings are recalculated within that cohort; missing players are excluded. Higher is better.</p>';
+      '<p class="tracker-chart-caption">Official AI ranking accuracy: top-24 QB/TE and top-36 RB/WR overlap uses the matched-player cohort only. For Week 14, published ranks and scoring-feed finish ranks are used; missing and unverified zero-point players are excluded. Higher is better.</p>';
   }
   function render() {
     const {category,position,week,reports}=state;
@@ -87,8 +87,8 @@
       // Rank comparisons use the same matched cohort for both predictions and outcomes.
       const enriched=filtered.map(r=>{
         const group=all.filter(x=>x.position===r.position);
-        const predicted=group.filter(x=>number(x.position_rank)<number(r.position_rank)).length+1;
-        const actual=group.filter(x=>number(x.actual_ppr)>number(r.actual_ppr)).length+1;
+        const predicted=week===14?number(r.position_rank):group.filter(x=>number(x.position_rank)<number(r.position_rank)).length+1;
+        const actual=week===14?number(r.actual_position_rank):group.filter(x=>number(x.actual_ppr)>number(r.actual_ppr)).length+1;
         const projection=(reports.projections||[]).find(p=>p.player_id===r.player_id&&p.position===r.position);
         const projectedPpr=projection&&projection.projected_ppr!==""?number(projection.projected_ppr):null;
         return {...r,predicted,actual,delta:Math.abs(predicted-actual),projectedPpr,pprError:projectedPpr===null?null:number(r.actual_ppr)-projectedPpr};
@@ -111,7 +111,7 @@
         list.innerHTML=verified.sort((a,b)=>number(b.actual_ppr)-number(a.actual_ppr)).slice(0,12).map(r=>card(r.player_name+" · "+r.position,"Sleeper pick #"+r.rank+" · Sleeper Score "+r.sleeper_score,number(r.actual_ppr).toFixed(1)+" actual PPR · "+number(r.ppr_lift_pct).toFixed(1)+"% over projection"+(r.breakout_hit==="True"?" · Breakout":""))).join("")||(scored.length?'<p>No sleeper picks met both hit thresholds among the '+scored.length+' scored picks.'+(pending?' '+pending+' pick(s) remain unmatched or unverified.':'')+'</p>':'<p>No scored sleeper picks are available for this week; results remain unverified.</p>');
         return;
       }
-      note.textContent="Week "+week+(state.preliminaryMatched?(week===12?" · PRELIMINARY: 288 matched; 110 unmatched; participation unverified.":(week===13?" · PRELIMINARY: "+all.length+" matched nonzero scorers; missing and zero-point participation unverified.":" · PRELIMINARY: 249 matched; 95 unmatched.")):"")+(week===8?" · PROVISIONAL: 268 matched players; 86 unmatched pending participation/injury verification.":"")+" · matched-player cohort only. Predicted and actual ranks are recalculated among matched players by position. This is ranking agreement, not PPR projection accuracy.";
+      note.textContent="Week "+week+(state.preliminaryMatched?(week===12?" · PRELIMINARY: 288 matched; 110 unmatched; participation unverified.":(week>=13?" · PRELIMINARY: "+all.length+" matched nonzero scorers; missing and zero-point participation unverified.":" · PRELIMINARY: 249 matched; 95 unmatched.")):"")+(week===8?" · PROVISIONAL: 268 matched players; 86 unmatched pending participation/injury verification.":"")+" · matched-player cohort only. Week 14 uses published predicted ranks and scoring-feed finish ranks. This is ranking agreement, not PPR projection accuracy.";
       list.innerHTML=items.map(r=>card(r.player_name+" · "+r.position,
         "Predicted #"+r.predicted+" → actual #"+r.actual,
         number(r.actual_ppr).toFixed(1)+" actual PPR"+(r.projectedPpr===null?"": " vs "+r.projectedPpr.toFixed(1)+" projected ("+(r.pprError>=0?"+":"")+r.pprError.toFixed(1)+")")+" · "+r.delta+"-rank difference"+(category==="misses" && (reports.injuries||[]).some(i=>Number(i.week)===week && i.player_name===r.player_name && i.position===r.position && i.in_game_injury_verified==="True") ? " · Injured During Game" : ""))).join("")||"<p>No qualifying examples.</p>";
@@ -149,7 +149,7 @@
       let latest=null, ranking=null;
       for(let week=22;week>=1;week--){
         try { let result; try { result=await load("model-validation/2026-week"+week+"-validation.csv"); } catch(e) { result=await load("model-validation/2026-week"+week+"-provisional-validation.csv"); state.provisional=true; } if(result.length){latest=week;ranking=result;break;} }
-        catch(e){if(week===11||week===12||week===13){try{const rows=await load("projection-model/validation/week"+week+"_preliminary_player_level.csv");if(rows.length){latest=week;ranking=rows;state.preliminaryMatched=true;state.provisional=false;break;}}catch(_){} }continue;}
+        catch(e){if(week===11||week===12||week===13||week===14){try{const rows=await load("projection-model/validation/week"+week+"_preliminary_player_level.csv");if(rows.length){latest=week;ranking=rows;state.preliminaryMatched=true;state.provisional=false;break;}}catch(_){} }continue;}
       }
       if(state.provisional){
         state.week=latest;
@@ -191,8 +191,8 @@
         const json=async path=>{const r=await fetch(path+"?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw Error(path);return r.json();};
         try{
           const actual=(await json("data/actual-ppr-2026.json")).players.filter(r=>Number(r.week)===latest);
-          const norm=n=>String(n).toLowerCase().replace(/[^a-z0-9]/g,"").replace(/(jr|sr)$/,"");
-          const match=r=>{const x=actual.find(a=>norm(a.player_display_name)===norm(r.name)&&a.position===r.position);const value=x?.fantasy_points_ppr;return {...r,actual:value==null||!Number.isFinite(Number(value))?null:Number(value),finish:value==null?null:1+actual.filter(a=>a.position===r.position&&Number(a.fantasy_points_ppr)>Number(value)).length};};
+          const norm=n=>String(n).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]/g,"").replace(/(jr|sr|iii|ii)$/,"");
+          const match=r=>{const x=actual.find(a=>norm(a.player_display_name)===norm(r.name)&&a.position===r.position);const value=x?.fantasy_points_ppr;return {...r,actual:value==null||(latest===14&&Number(value)===0)||!Number.isFinite(Number(value))?null:Number(value),finish:value==null?null:1+actual.filter(a=>a.position===r.position&&Number(a.fantasy_points_ppr)>Number(value)).length};};
           try{state.reports.editorialSleepers=(await json("data/2026-week"+latest+"-editorial-sleepers.json")).rankings.map(match);}catch(e){}
           try{const w=await json("data/waiver_snapshots/waiver_2026_week_"+String(latest).padStart(2,"0")+"_editorial_review.json");state.reports.editorialWaivers=w.players.map(r=>match({...r,rank:w.lists.overall.indexOf(r.name)+1}));}catch(e){}
         }catch(e){}
