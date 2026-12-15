@@ -18,7 +18,7 @@
       "espn_rostered": null,
       "opponent": "@ TEN",
       "note": "Monitor starting status",
-      "matchup_score": 62,
+      "matchup_score": 60,
       "rank": 2
     },
     {
@@ -28,7 +28,7 @@
       "espn_rostered": 42.97,
       "opponent": "@ PIT",
       "note": "PLAYOFF STASH — If Baltimore falls out of playoff contention and shuts down its starting RB, Hill could see increased workload.",
-      "matchup_score": 33,
+      "matchup_score": 43,
       "rank": 3
     },
     {
@@ -78,7 +78,7 @@
       "espn_rostered": 22.19,
       "opponent": "DAL",
       "note": "Monitor Adams availability",
-      "matchup_score": 76,
+      "matchup_score": null,
       "rank": 8
     },
     {
@@ -98,7 +98,7 @@
       "espn_rostered": 53.52,
       "opponent": "IND",
       "note": "",
-      "matchup_score": 45,
+      "matchup_score": 41,
       "rank": 10
     },
     {
@@ -108,7 +108,7 @@
       "espn_rostered": 30.39,
       "opponent": "@ LAC",
       "note": "PLAYOFF STASH — Could gain carries if San Francisco rests Christian McCaffrey to preserve him for the NFL playoffs.",
-      "matchup_score": 68,
+      "matchup_score": 67,
       "rank": 11
     },
     {
@@ -118,7 +118,7 @@
       "espn_rostered": null,
       "opponent": "@ HOU",
       "note": "Backfield competition",
-      "matchup_score": 47,
+      "matchup_score": 45,
       "rank": 12
     },
     {
@@ -128,7 +128,7 @@
       "espn_rostered": 30.05,
       "opponent": "@ PHI",
       "note": "Monitor workload",
-      "matchup_score": 68,
+      "matchup_score": 67,
       "rank": 13
     },
     {
@@ -158,7 +158,7 @@
       "espn_rostered": 26.1,
       "opponent": "@ MIN",
       "note": "Monitor Gibbs and Vaki availability",
-      "matchup_score": 37,
+      "matchup_score": 35,
       "rank": 16
     },
     {
