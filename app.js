@@ -1686,7 +1686,8 @@ function renderWeeklySleepers() {
 
   // Editorial sleepers have their own published week, independent of stale matchup feeds.
   const sleeperCalendarWeek = Math.max(1, Math.min(18, Math.floor((Date.now() - Date.UTC(2026,8,8,4))/(7*86400000))+1));
-  const requestedSleeperWeek = snapshotWeek ? Number(snapshotWeek) : Math.max(Number(document.documentElement.dataset.targetWeek)||0, sleeperCalendarWeek);
+  const latestPublishedSleeperWeek = 14;
+  const requestedSleeperWeek = snapshotWeek ? Number(snapshotWeek) : Math.min(Math.max(Number(document.documentElement.dataset.targetWeek)||0, sleeperCalendarWeek), latestPublishedSleeperWeek);
   if (requestedSleeperWeek === 14) { renderWeek14PublishedSleepers(grid, weekBadge); return; }
   if (requestedSleeperWeek === 13) {
     renderWeek13PublishedSleepers(grid, weekBadge);
