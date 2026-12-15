@@ -27,7 +27,7 @@
       "team": "BAL",
       "espn_rostered": 42.97,
       "opponent": "@ PIT",
-      "note": "PLAYOFF STASH — If Baltimore falls out of contention and rests its starter, Hill could gain workload; receiving role offers standalone value.",
+      "note": "PLAYOFF STASH — If Baltimore falls out of playoff contention and shuts down its starting RB, Hill could see increased workload.",
       "matchup_score": 33,
       "rank": 3
     },
@@ -37,7 +37,7 @@
       "team": "CLE",
       "espn_rostered": 4.43,
       "opponent": "@ NYG",
-      "note": "INJURY REPLACEMENT / STASH — Monitor Judkins; could gain workload if Cleveland shuts down its starter.",
+      "note": "Monitor Judkins availability",
       "matchup_score": 69,
       "rank": 4
     },
@@ -67,7 +67,7 @@
       "team": "MIA",
       "espn_rostered": 28.12,
       "opponent": "@ GB",
-      "note": "INJURY REPLACEMENT / STASH — Monitor Gordon; additional upside if Miami shuts down its lead back.",
+      "note": "Monitor Gordon availability",
       "matchup_score": 80,
       "rank": 7
     },
@@ -107,7 +107,7 @@
       "team": "SF",
       "espn_rostered": 30.39,
       "opponent": "@ LAC",
-      "note": "PLAYOFF STASH — Could gain carries if San Francisco rests Christian McCaffrey to preserve him for the NFL playoffs. Not a confirmed role change.",
+      "note": "PLAYOFF STASH — Could gain carries if San Francisco rests Christian McCaffrey to preserve him for the NFL playoffs.",
       "matchup_score": 68,
       "rank": 11
     },
@@ -117,7 +117,7 @@
       "team": "JAX",
       "espn_rostered": null,
       "opponent": "@ HOU",
-      "note": "PLAYOFF STASH — Monitor backfield workload; potential upside if Jacksonville shuts down its starter.",
+      "note": "Backfield competition",
       "matchup_score": 47,
       "rank": 12
     },
@@ -127,7 +127,7 @@
       "team": "SEA",
       "espn_rostered": 30.05,
       "opponent": "@ PHI",
-      "note": "PLAYOFF STASH — Monitor starter availability and workload; increased opportunity if Seattle rests its lead back.",
+      "note": "Monitor workload",
       "matchup_score": 68,
       "rank": 13
     },
@@ -157,7 +157,7 @@
       "team": "DET",
       "espn_rostered": 26.1,
       "opponent": "@ MIN",
-      "note": "INJURY REPLACEMENT / STASH — Monitor Gibbs and Vaki; workload depends on availability and any decision to rest starters.",
+      "note": "Monitor Gibbs and Vaki availability",
       "matchup_score": 37,
       "rank": 16
     },
