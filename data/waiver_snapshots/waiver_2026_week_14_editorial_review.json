@@ -1,0 +1,119 @@
+{
+  "week": 14,
+  "lists": {
+    "overall": [
+      "Sione Vaki",
+      "Justice Hill",
+      "Keenan Allen",
+      "RJ Harvey",
+      "Harrison Wallace III",
+      "Pat Bryant",
+      "Shedeur Sanders",
+      "Cam Ward",
+      "Anthony Richardson Sr.",
+      "Konata Mumpfield",
+      "Xavier Restrepo",
+      "Fernando Mendoza",
+      "Audric Estimé",
+      "Samaje Perine",
+      "Caleb Douglas",
+      "Dylan Sampson",
+      "Brenton Strange",
+      "Devaughn Vele",
+      "DeMario Douglas",
+      "Kaelon Black",
+      "Michael Mayer",
+      "Ameer Abdullah"
+    ]
+  },
+  "players": [
+    {
+      "name": "Sione Vaki",
+      "position": "RB"
+    },
+    {
+      "name": "Justice Hill",
+      "position": "RB"
+    },
+    {
+      "name": "Keenan Allen",
+      "position": "WR"
+    },
+    {
+      "name": "RJ Harvey",
+      "position": "RB"
+    },
+    {
+      "name": "Harrison Wallace III",
+      "position": "WR"
+    },
+    {
+      "name": "Pat Bryant",
+      "position": "WR"
+    },
+    {
+      "name": "Shedeur Sanders",
+      "position": "QB"
+    },
+    {
+      "name": "Cam Ward",
+      "position": "QB"
+    },
+    {
+      "name": "Anthony Richardson Sr.",
+      "position": "QB"
+    },
+    {
+      "name": "Konata Mumpfield",
+      "position": "WR"
+    },
+    {
+      "name": "Xavier Restrepo",
+      "position": "WR"
+    },
+    {
+      "name": "Fernando Mendoza",
+      "position": "QB"
+    },
+    {
+      "name": "Audric Estimé",
+      "position": "RB"
+    },
+    {
+      "name": "Samaje Perine",
+      "position": "RB"
+    },
+    {
+      "name": "Caleb Douglas",
+      "position": "WR"
+    },
+    {
+      "name": "Dylan Sampson",
+      "position": "RB"
+    },
+    {
+      "name": "Brenton Strange",
+      "position": "TE"
+    },
+    {
+      "name": "Devaughn Vele",
+      "position": "WR"
+    },
+    {
+      "name": "DeMario Douglas",
+      "position": "WR"
+    },
+    {
+      "name": "Kaelon Black",
+      "position": "RB"
+    },
+    {
+      "name": "Michael Mayer",
+      "position": "TE"
+    },
+    {
+      "name": "Ameer Abdullah",
+      "position": "RB"
+    }
+  ]
+}
