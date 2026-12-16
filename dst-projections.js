@@ -19,14 +19,26 @@ const week14Editorial=[{"rank":1,"name":"Chicago Bears","team":"CHI","opponent":
 window.getDataDaddyDstProjections = function(week) {
   week = Number(week);
   if (week === 9) return window.DATA_DADDY_DST_WEEK9;
-  const rows = ({12:week12Editorial,13:week13Editorial,14:week14Editorial})[week] || [];
+  const release=window.DATA_DADDY_WEEKLY_RELEASES?.[week];
+  const rows = week>=15 ? (release?.approved===true && release.week===week ? release.positions.DST || [] : []) : ({12:week12Editorial,13:week13Editorial,14:week14Editorial})[week] || [];
   return rows.filter(r => r.projected_ppr != null && Number.isFinite(Number(r.projected_ppr))).map(r => ({
     player_id:"dst:"+r.team, player_name:r.name+" D/ST", position:"DST", team:r.team, opponent:r.opponent, projected_ppr:Number(r.projected_ppr), projected_position_rank:r.rank, snapshot_week:week, projection_model:"DST_editorial"
   }));
 };
 function draw(){
- const week=Number(document.documentElement.dataset.targetWeek)||14;
+ const week=Number(document.documentElement.dataset.targetWeek);
  const note=dstPanel.querySelector(".dst-projection-note");
+ if(!week || week>=15){
+ const release=window.DATA_DADDY_WEEKLY_RELEASES?.[week];
+ const rows=release?.approved===true && release.week===week ? release.positions.DST||[] : [];
+ if(note)note.textContent=rows.length?"Week "+week+" · Approved D/ST rankings · Editorial fantasy-point estimates":"Weekly D/ST rankings and projections will appear after approval.";
+ table.replaceChildren();cards.replaceChildren();
+ const q=(search?.value||"").trim().toLowerCase();
+ for(const r of rows.filter(r=>(r.name+" "+r.team+" "+r.opponent).toLowerCase().includes(q))){
+ const tr=document.createElement("tr");for(const v of [r.rank,r.name,r.projected_ppr==null?"—":r.projected_ppr.toFixed(2),"D/ST",r.team,r.opponent,"—",r.warning]){const td=document.createElement("td");td.textContent=String(v);tr.appendChild(td);}table.appendChild(tr);
+ const card=document.createElement("div");card.className="projection-mobile-card";const heading=document.createElement("strong");heading.textContent="#"+r.rank+" "+r.name;const details=document.createElement("p");details.textContent=r.opponent+" · Projected points: "+(r.projected_ppr==null?"—":r.projected_ppr.toFixed(2));card.append(heading,details);cards.appendChild(card);
+ }return;
+ }
  if(week===12 || week===13 || week===14){
  if(note)note.textContent=week===14?"Week 14 · Editorial Top 24 D/ST rankings · Editorial projections aligned using supplied expert estimates; Rams projection is a rank-aligned editorial estimate.":week===13?"Week 13 · Editorial Top 24 D/ST rankings · Model projections and matchup scores unavailable.":"Week 12 · Editorial Top 24 D/ST rankings · Original Week 12 model projections unavailable; completed games excluded from pregame audit.";
  const q=(search?.value||"").trim().toLowerCase();
