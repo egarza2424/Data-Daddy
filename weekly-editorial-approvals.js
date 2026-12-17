@@ -378,22 +378,6 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
         },
         {
           "rank": 24,
-          "name": "Omarion Hampton",
-          "position": "RB",
-          "player_id": "12507",
-          "team": "LAC",
-          "opponent": "vs SF",
-          "original_ppr": 11.15,
-          "original_model_score": 54.3,
-          "original_position_rank": 21,
-          "original_projected_position_rank": 34,
-          "model_score": 52.6,
-          "projected_ppr": 12.85,
-          "warning": "Vidal ruled out; projected lead back for Thursday night",
-          "matchup_score": 28
-        },
-        {
-          "rank": 25,
           "name": "Ollie Gordon II",
           "position": "RB",
           "player_id": "12495",
@@ -407,6 +391,22 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "projected_ppr": 12.8,
           "warning": "Limited Thursday after missing Wednesday; final game status pending",
           "matchup_score": 80
+        },
+        {
+          "rank": 25,
+          "name": "Omarion Hampton",
+          "position": "RB",
+          "player_id": "12507",
+          "team": "LAC",
+          "opponent": "vs SF",
+          "original_ppr": 11.15,
+          "original_model_score": 54.3,
+          "original_position_rank": 21,
+          "original_projected_position_rank": 34,
+          "model_score": 52.4,
+          "projected_ppr": 12.79,
+          "warning": "Vidal ruled out; lead back expected, but outside Eric's top 24",
+          "matchup_score": 28
         },
         {
           "rank": 26,
@@ -485,11 +485,27 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": 37,
           "model_score": 51.3,
           "projected_ppr": 12.15,
-          "warning": "Provisional workload increase: Judkins remains in concussion protocol; monitor clearance",
+          "warning": "Provisional workload increase with Judkins in concussion protocol; receiving role in shared backfield with Sanders",
           "matchup_score": 69
         },
         {
           "rank": 31,
+          "name": "Raheim Sanders",
+          "position": "RB",
+          "player_id": "12472",
+          "team": "CLE",
+          "opponent": "@ NYG",
+          "original_ppr": 4.59,
+          "original_model_score": 37,
+          "original_position_rank": 58,
+          "original_projected_position_rank": 76,
+          "model_score": 51.2,
+          "projected_ppr": 12.14,
+          "warning": "Provisional workload increase with Judkins in concussion protocol; shared backfield with Sampson",
+          "matchup_score": 69
+        },
+        {
+          "rank": 32,
           "name": "Justice Hill",
           "position": "RB",
           "player_id": "5995",
@@ -505,7 +521,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 43
         },
         {
-          "rank": 32,
+          "rank": 33,
           "name": "Cam Skattebo",
           "position": "RB",
           "player_id": "12481",
@@ -521,7 +537,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 37
         },
         {
-          "rank": 33,
+          "rank": 34,
           "name": "Aaron Jones Sr.",
           "position": "RB",
           "player_id": "4199",
@@ -537,7 +553,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 78
         },
         {
-          "rank": 34,
+          "rank": 35,
           "name": "Travis Etienne Jr.",
           "position": "RB",
           "player_id": "7543",
@@ -553,7 +569,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 53
         },
         {
-          "rank": 35,
+          "rank": 36,
           "name": "Jordan Mason",
           "position": "RB",
           "player_id": "8408",
@@ -569,7 +585,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 78
         },
         {
-          "rank": 36,
+          "rank": 37,
           "name": "Saquon Barkley",
           "position": "RB",
           "player_id": "4866",
@@ -585,7 +601,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 21
         },
         {
-          "rank": 37,
+          "rank": 38,
           "name": "Woody Marks",
           "position": "RB",
           "player_id": "12474",
@@ -601,7 +617,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 21
         },
         {
-          "rank": 38,
+          "rank": 39,
           "name": "Quinshon Judkins",
           "position": "RB",
           "player_id": "12512",
@@ -617,7 +633,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 69
         },
         {
-          "rank": 39,
+          "rank": 40,
           "name": "Tyler Allgeier",
           "position": "RB",
           "player_id": "8132",
@@ -633,7 +649,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 50
         },
         {
-          "rank": 40,
+          "rank": 41,
           "name": "Kyren Williams",
           "position": "RB",
           "player_id": "8150",
@@ -649,7 +665,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 39
         },
         {
-          "rank": 41,
+          "rank": 42,
           "name": "Samaje Perine",
           "position": "RB",
           "player_id": "4147",
@@ -665,7 +681,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 66
         },
         {
-          "rank": 42,
+          "rank": 43,
           "name": "Emmett Johnson",
           "position": "RB",
           "player_id": "13337",
@@ -681,7 +697,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 48
         },
         {
-          "rank": 43,
+          "rank": 44,
           "name": "Emanuel Wilson",
           "position": "RB",
           "player_id": "11435",
@@ -697,7 +713,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 67
         },
         {
-          "rank": 44,
+          "rank": 45,
           "name": "J.K. Dobbins",
           "position": "RB",
           "player_id": "6806",
@@ -713,7 +729,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 45
         },
         {
-          "rank": 45,
+          "rank": 46,
           "name": "Kaelon Black",
           "position": "RB",
           "player_id": "13414",
@@ -727,22 +743,6 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "projected_ppr": 7.05,
           "warning": "",
           "matchup_score": 67
-        },
-        {
-          "rank": 46,
-          "name": "Raheim Sanders",
-          "position": "RB",
-          "player_id": "12472",
-          "team": "CLE",
-          "opponent": "@ NYG",
-          "original_ppr": 4.59,
-          "original_model_score": 37,
-          "original_position_rank": 58,
-          "original_projected_position_rank": 76,
-          "model_score": 37,
-          "projected_ppr": 6.03,
-          "warning": "",
-          "matchup_score": 69
         },
         {
           "rank": 47,
@@ -3428,6 +3428,302 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
               "ppr": 6.71,
               "score": null,
               "warning": "Editorial estimate"
+            }
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "position": "RB",
+        "reason": "Eric requested Hampton remain outside top 24 (RB25) and both Cleveland backups receive workload boosts. Sampson RB30 and Sanders RB31 provisional PPR estimates based on shared workload and Judkins concussion status.",
+        "sources": [
+          "https://www.cbssports.com/fantasy/football/news/browns-dylan-sampson-tops-100-total-yards-in-split-with-sanders/",
+          "https://www.fantasypros.com/2026/12/beyond-the-waiver-wire-fantasy-football-moves-to-make-week-15-2/"
+        ],
+        "changes": [
+          {
+            "name": "Ollie Gordon II",
+            "from": {
+              "rank": 25,
+              "ppr": 12.8,
+              "score": 52.4,
+              "warning": "Limited Thursday after missing Wednesday; final game status pending"
+            },
+            "to": {
+              "rank": 24,
+              "ppr": 12.8,
+              "score": 52.4,
+              "warning": "Limited Thursday after missing Wednesday; final game status pending"
+            }
+          },
+          {
+            "name": "Omarion Hampton",
+            "from": {
+              "rank": 24,
+              "ppr": 12.85,
+              "score": 52.6,
+              "warning": "Vidal ruled out; projected lead back for Thursday night"
+            },
+            "to": {
+              "rank": 25,
+              "ppr": 12.79,
+              "score": 52.4,
+              "warning": "Vidal ruled out; lead back expected, but outside Eric's top 24"
+            }
+          },
+          {
+            "name": "Dylan Sampson",
+            "from": {
+              "rank": 30,
+              "ppr": 12.15,
+              "score": 51.3,
+              "warning": "Provisional workload increase: Judkins remains in concussion protocol; monitor clearance"
+            },
+            "to": {
+              "rank": 30,
+              "ppr": 12.15,
+              "score": 51.3,
+              "warning": "Provisional workload increase with Judkins in concussion protocol; receiving role in shared backfield with Sanders"
+            }
+          },
+          {
+            "name": "Raheim Sanders",
+            "from": {
+              "rank": 46,
+              "ppr": 6.03,
+              "score": 37,
+              "warning": ""
+            },
+            "to": {
+              "rank": 31,
+              "ppr": 12.14,
+              "score": 51.2,
+              "warning": "Provisional workload increase with Judkins in concussion protocol; shared backfield with Sampson"
+            }
+          },
+          {
+            "name": "Justice Hill",
+            "from": {
+              "rank": 31,
+              "ppr": 12.1,
+              "score": 50.9,
+              "warning": ""
+            },
+            "to": {
+              "rank": 32,
+              "ppr": 12.1,
+              "score": 50.9,
+              "warning": ""
+            }
+          },
+          {
+            "name": "Cam Skattebo",
+            "from": {
+              "rank": 32,
+              "ppr": 11.8,
+              "score": 50.9,
+              "warning": ""
+            },
+            "to": {
+              "rank": 33,
+              "ppr": 11.8,
+              "score": 50.9,
+              "warning": ""
+            }
+          },
+          {
+            "name": "Aaron Jones Sr.",
+            "from": {
+              "rank": 33,
+              "ppr": 11.78,
+              "score": 50.3,
+              "warning": ""
+            },
+            "to": {
+              "rank": 34,
+              "ppr": 11.78,
+              "score": 50.3,
+              "warning": ""
+            }
+          },
+          {
+            "name": "Travis Etienne Jr.",
+            "from": {
+              "rank": 34,
+              "ppr": 11.16,
+              "score": 49.4,
+              "warning": ""
+            },
+            "to": {
+              "rank": 35,
+              "ppr": 11.16,
+              "score": 49.4,
+              "warning": ""
+            }
+          },
+          {
+            "name": "Jordan Mason",
+            "from": {
+              "rank": 35,
+              "ppr": 11.15,
+              "score": 48,
+              "warning": ""
+            },
+            "to": {
+              "rank": 36,
+              "ppr": 11.15,
+              "score": 48,
+              "warning": ""
+            }
+          },
+          {
+            "name": "Saquon Barkley",
+            "from": {
+              "rank": 36,
+              "ppr": 10.39,
+              "score": 47.1,
+              "warning": ""
+            },
+            "to": {
+              "rank": 37,
+              "ppr": 10.39,
+              "score": 47.1,
+              "warning": ""
+            }
+          },
+          {
+            "name": "Woody Marks",
+            "from": {
+              "rank": 37,
+              "ppr": 10.07,
+              "score": 47,
+              "warning": ""
+            },
+            "to": {
+              "rank": 38,
+              "ppr": 10.07,
+              "score": 47,
+              "warning": ""
+            }
+          },
+          {
+            "name": "Quinshon Judkins",
+            "from": {
+              "rank": 38,
+              "ppr": 9.91,
+              "score": 43.7,
+              "warning": "Concussion — missed Wednesday and Thursday; clearance pending"
+            },
+            "to": {
+              "rank": 39,
+              "ppr": 9.91,
+              "score": 43.7,
+              "warning": "Concussion — missed Wednesday and Thursday; clearance pending"
+            }
+          },
+          {
+            "name": "Tyler Allgeier",
+            "from": {
+              "rank": 39,
+              "ppr": 9.69,
+              "score": 43.1,
+              "warning": ""
+            },
+            "to": {
+              "rank": 40,
+              "ppr": 9.69,
+              "score": 43.1,
+              "warning": ""
+            }
+          },
+          {
+            "name": "Kyren Williams",
+            "from": {
+              "rank": 40,
+              "ppr": 8.87,
+              "score": 41.8,
+              "warning": ""
+            },
+            "to": {
+              "rank": 41,
+              "ppr": 8.87,
+              "score": 41.8,
+              "warning": ""
+            }
+          },
+          {
+            "name": "Samaje Perine",
+            "from": {
+              "rank": 41,
+              "ppr": 8.51,
+              "score": 40.8,
+              "warning": ""
+            },
+            "to": {
+              "rank": 42,
+              "ppr": 8.51,
+              "score": 40.8,
+              "warning": ""
+            }
+          },
+          {
+            "name": "Emmett Johnson",
+            "from": {
+              "rank": 42,
+              "ppr": 8.41,
+              "score": 40.2,
+              "warning": ""
+            },
+            "to": {
+              "rank": 43,
+              "ppr": 8.41,
+              "score": 40.2,
+              "warning": ""
+            }
+          },
+          {
+            "name": "Emanuel Wilson",
+            "from": {
+              "rank": 43,
+              "ppr": 8.29,
+              "score": 39.2,
+              "warning": ""
+            },
+            "to": {
+              "rank": 44,
+              "ppr": 8.29,
+              "score": 39.2,
+              "warning": ""
+            }
+          },
+          {
+            "name": "J.K. Dobbins",
+            "from": {
+              "rank": 44,
+              "ppr": 7.47,
+              "score": 38.4,
+              "warning": ""
+            },
+            "to": {
+              "rank": 45,
+              "ppr": 7.47,
+              "score": 38.4,
+              "warning": ""
+            }
+          },
+          {
+            "name": "Kaelon Black",
+            "from": {
+              "rank": 45,
+              "ppr": 7.05,
+              "score": 37.5,
+              "warning": ""
+            },
+            "to": {
+              "rank": 46,
+              "ppr": 7.05,
+              "score": 37.5,
+              "warning": ""
             }
           }
         ]
