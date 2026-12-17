@@ -74,22 +74,6 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
         },
         {
           "rank": 5,
-          "name": "Bucky Irving",
-          "position": "RB",
-          "player_id": "11584",
-          "team": "TB",
-          "opponent": "vs NO",
-          "original_ppr": 18.04,
-          "original_model_score": 72.2,
-          "original_position_rank": 2,
-          "original_projected_position_rank": 6,
-          "model_score": 68.2,
-          "projected_ppr": 18.23,
-          "warning": "Questionable (ankle) — monitor official game status",
-          "matchup_score": 62
-        },
-        {
-          "rank": 6,
           "name": "James Cook III",
           "position": "RB",
           "player_id": "8138",
@@ -105,7 +89,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 69
         },
         {
-          "rank": 7,
+          "rank": 6,
           "name": "Jonathan Taylor",
           "position": "RB",
           "player_id": "6813",
@@ -121,7 +105,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 48
         },
         {
-          "rank": 8,
+          "rank": 7,
           "name": "Blake Corum",
           "position": "RB",
           "player_id": "11586",
@@ -137,7 +121,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 39
         },
         {
-          "rank": 9,
+          "rank": 8,
           "name": "Zach Charbonnet",
           "position": "RB",
           "player_id": "9753",
@@ -153,7 +137,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 67
         },
         {
-          "rank": 10,
+          "rank": 9,
           "name": "Bijan Robinson",
           "position": "RB",
           "player_id": "9509",
@@ -169,7 +153,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 31
         },
         {
-          "rank": 11,
+          "rank": 10,
           "name": "Tony Pollard",
           "position": "RB",
           "player_id": "5967",
@@ -185,7 +169,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 20
         },
         {
-          "rank": 12,
+          "rank": 11,
           "name": "Josh Jacobs",
           "position": "RB",
           "player_id": "5850",
@@ -201,7 +185,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 47
         },
         {
-          "rank": 13,
+          "rank": 12,
           "name": "Javonte Williams",
           "position": "RB",
           "player_id": "7588",
@@ -217,7 +201,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 46
         },
         {
-          "rank": 14,
+          "rank": 13,
           "name": "Jonah Coleman",
           "position": "RB",
           "player_id": "13345",
@@ -233,7 +217,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 44
         },
         {
-          "rank": 15,
+          "rank": 14,
           "name": "Chase Brown",
           "position": "RB",
           "player_id": "9224",
@@ -249,7 +233,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 66
         },
         {
-          "rank": 16,
+          "rank": 15,
           "name": "Jacory Croskey-Merritt",
           "position": "RB",
           "player_id": "12533",
@@ -265,7 +249,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 77
         },
         {
-          "rank": 17,
+          "rank": 16,
           "name": "Bhayshul Tuten",
           "position": "RB",
           "player_id": "12490",
@@ -281,7 +265,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 45
         },
         {
-          "rank": 18,
+          "rank": 17,
           "name": "Ashton Jeanty",
           "position": "RB",
           "player_id": "12527",
@@ -295,6 +279,22 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "projected_ppr": 14.55,
           "warning": "",
           "matchup_score": 23
+        },
+        {
+          "rank": 18,
+          "name": "Sean Tucker",
+          "position": "RB",
+          "player_id": "9506",
+          "team": "TB",
+          "opponent": "vs NO",
+          "original_ppr": 2.66,
+          "original_model_score": 29.8,
+          "original_position_rank": 90,
+          "original_projected_position_rank": 95,
+          "model_score": 56.4,
+          "projected_ppr": 14.54,
+          "warning": "Projected expanded workload if Bucky Irving sits — monitor game status",
+          "matchup_score": 62
         },
         {
           "rank": 19,
@@ -2657,6 +2657,32 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "warning": "Editorial estimate"
         }
       ]
-    }
+    },
+    "editorial_adjustments": [
+      {
+        "date": "2026-12-17",
+        "position": "RB",
+        "reason": "Eric-approved Week 15 editorial injury/workload revision; excluded Irving from public ranking (not a confirmed OUT designation); inserted Tucker immediately after Jeanty; Tucker editorial PPR 14.54 and aligned displayed AI score 56.4; cleared Allen's role competition warning for Week 15.",
+        "removed_player": {
+          "rank": 5,
+          "name": "Bucky Irving",
+          "position": "RB",
+          "player_id": "11584",
+          "team": "TB",
+          "opponent": "vs NO",
+          "original_ppr": 18.04,
+          "original_model_score": 72.2,
+          "original_position_rank": 2,
+          "original_projected_position_rank": 6,
+          "model_score": 68.2,
+          "projected_ppr": 18.23,
+          "warning": "Questionable (ankle) — monitor official game status",
+          "matchup_score": 62
+        },
+        "added_player_id": "9506",
+        "original_projected_ppr": 2.66,
+        "original_model_score": 29.8
+      }
+    ]
   }
 };
