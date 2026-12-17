@@ -1562,6 +1562,7 @@ function getRoleCompetitionWatch(projection) {
     return "Conditional sleeper: If Seattle's competing running backs are active and share carries this week, Wilson's workload could decline and he may no longer qualify as a sleeper. Check game-day availability and backfield usage before starting him.";
   }
   if (name === normalizeName("Braelon Allen") && team === "NYJ") {
+    if (snapshotSeason === 2026 && snapshotWeek === 15) return null; // Week 15 analyst-approved workload assessment.
     return "Roster watch: If Breece Hall suits up and takes his usual share of the Jets backfield, Braelon Allen's carries, projected PPR and sleeper eligibility could change. Confirm Hall's game-day status and workload before making a lineup decision.";
   }
   return null;
