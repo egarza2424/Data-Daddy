@@ -1,0 +1,9 @@
+{
+  "snapshot_utc": "2026-12-17T00:50:25.674851+00:00",
+  "week": 15,
+  "source": "projection-model/2026-week15-ppr-projections.csv",
+  "rows": 437,
+  "audit_status": "kickoff_verified",
+  "schedule_source": "https://github.com/nflverse/nfldata/raw/refs/heads/master/data/games.csv",
+  "verified_at_utc": "2026-12-17T00:50:25.768873+00:00"
+}
