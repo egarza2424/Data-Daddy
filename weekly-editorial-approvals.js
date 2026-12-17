@@ -21,7 +21,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": 1,
           "model_score": 79.4,
           "projected_ppr": 24.85,
-          "warning": "Questionable (ankle) — expected walkthrough participation; monitor official game status",
+          "warning": "Ankle — limited Wednesday and Thursday; game designation pending; monitor Friday",
           "matchup_score": 35
         },
         {
@@ -133,7 +133,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": 9,
           "model_score": 65,
           "projected_ppr": 16.81,
-          "warning": "",
+          "warning": "Questionable (knee); coach expects him to play Saturday",
           "matchup_score": 67
         },
         {
@@ -181,7 +181,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": 17,
           "model_score": 63.1,
           "projected_ppr": 15.58,
-          "warning": "",
+          "warning": "Finger/quad/illness — missed Thursday after limited Wednesday; monitor Friday",
           "matchup_score": 47
         },
         {
@@ -197,7 +197,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": 10,
           "model_score": 62.3,
           "projected_ppr": 15.55,
-          "warning": "Questionable — monitor official game status",
+          "warning": "",
           "matchup_score": 46
         },
         {
@@ -261,7 +261,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": 14,
           "model_score": 57.7,
           "projected_ppr": 14.6,
-          "warning": "",
+          "warning": "Foot/ankle — limited Wednesday and Thursday; final status pending",
           "matchup_score": 45
         },
         {
@@ -293,7 +293,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": 95,
           "model_score": 56.4,
           "projected_ppr": 14.54,
-          "warning": "Projected expanded workload if Bucky Irving sits — monitor game status",
+          "warning": "Expanded workload projected if Bucky Irving sits (missed Wednesday and Thursday); monitor final status",
           "matchup_score": 62
         },
         {
@@ -309,7 +309,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": 23,
           "model_score": 55.6,
           "projected_ppr": 13.72,
-          "warning": "",
+          "warning": "Knee — limited Thursday; monitor final status",
           "matchup_score": 44
         },
         {
@@ -378,6 +378,22 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
         },
         {
           "rank": 24,
+          "name": "Omarion Hampton",
+          "position": "RB",
+          "player_id": "12507",
+          "team": "LAC",
+          "opponent": "vs SF",
+          "original_ppr": 11.15,
+          "original_model_score": 54.3,
+          "original_position_rank": 21,
+          "original_projected_position_rank": 34,
+          "model_score": 52.6,
+          "projected_ppr": 12.85,
+          "warning": "Vidal ruled out; projected lead back for Thursday night",
+          "matchup_score": 28
+        },
+        {
+          "rank": 25,
           "name": "Ollie Gordon II",
           "position": "RB",
           "player_id": "12495",
@@ -389,11 +405,11 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": 35,
           "model_score": 52.4,
           "projected_ppr": 12.8,
-          "warning": "Doubtful — monitor official game status",
+          "warning": "Limited Thursday after missing Wednesday; final game status pending",
           "matchup_score": 80
         },
         {
-          "rank": 25,
+          "rank": 26,
           "name": "Kyle Monangai",
           "position": "RB",
           "player_id": "12534",
@@ -409,7 +425,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 41
         },
         {
-          "rank": 26,
+          "rank": 27,
           "name": "Derrick Henry",
           "position": "RB",
           "player_id": "3198",
@@ -423,22 +439,6 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "projected_ppr": 12.38,
           "warning": "",
           "matchup_score": 43
-        },
-        {
-          "rank": 27,
-          "name": "Omarion Hampton",
-          "position": "RB",
-          "player_id": "12507",
-          "team": "LAC",
-          "opponent": "vs SF",
-          "original_ppr": 11.15,
-          "original_model_score": 54.3,
-          "original_position_rank": 21,
-          "original_projected_position_rank": 34,
-          "model_score": 51.7,
-          "projected_ppr": 12.37,
-          "warning": "",
-          "matchup_score": 28
         },
         {
           "rank": 28,
@@ -474,6 +474,22 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
         },
         {
           "rank": 30,
+          "name": "Dylan Sampson",
+          "position": "RB",
+          "player_id": "12469",
+          "team": "CLE",
+          "opponent": "@ NYG",
+          "original_ppr": 9.91,
+          "original_model_score": 41.8,
+          "original_position_rank": 45,
+          "original_projected_position_rank": 37,
+          "model_score": 51.3,
+          "projected_ppr": 12.15,
+          "warning": "Provisional workload increase: Judkins remains in concussion protocol; monitor clearance",
+          "matchup_score": 69
+        },
+        {
+          "rank": 31,
           "name": "Justice Hill",
           "position": "RB",
           "player_id": "5995",
@@ -489,7 +505,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 43
         },
         {
-          "rank": 31,
+          "rank": 32,
           "name": "Cam Skattebo",
           "position": "RB",
           "player_id": "12481",
@@ -505,7 +521,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 37
         },
         {
-          "rank": 32,
+          "rank": 33,
           "name": "Aaron Jones Sr.",
           "position": "RB",
           "player_id": "4199",
@@ -521,7 +537,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 78
         },
         {
-          "rank": 33,
+          "rank": 34,
           "name": "Travis Etienne Jr.",
           "position": "RB",
           "player_id": "7543",
@@ -537,7 +553,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 53
         },
         {
-          "rank": 34,
+          "rank": 35,
           "name": "Jordan Mason",
           "position": "RB",
           "player_id": "8408",
@@ -553,7 +569,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 78
         },
         {
-          "rank": 35,
+          "rank": 36,
           "name": "Saquon Barkley",
           "position": "RB",
           "player_id": "4866",
@@ -569,7 +585,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 21
         },
         {
-          "rank": 36,
+          "rank": 37,
           "name": "Woody Marks",
           "position": "RB",
           "player_id": "12474",
@@ -585,7 +601,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 21
         },
         {
-          "rank": 37,
+          "rank": 38,
           "name": "Quinshon Judkins",
           "position": "RB",
           "player_id": "12512",
@@ -597,23 +613,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": 32,
           "model_score": 43.7,
           "projected_ppr": 9.91,
-          "warning": "Questionable — monitor official game status",
-          "matchup_score": 69
-        },
-        {
-          "rank": 38,
-          "name": "Dylan Sampson",
-          "position": "RB",
-          "player_id": "12469",
-          "team": "CLE",
-          "opponent": "@ NYG",
-          "original_ppr": 9.91,
-          "original_model_score": 41.8,
-          "original_position_rank": 45,
-          "original_projected_position_rank": 37,
-          "model_score": 43.5,
-          "projected_ppr": 9.84,
-          "warning": "",
+          "warning": "Concussion — missed Wednesday and Thursday; clearance pending",
           "matchup_score": 69
         },
         {
@@ -839,7 +839,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": 2,
           "model_score": 58.9,
           "projected_ppr": 16.82,
-          "warning": "Questionable — monitor official game status",
+          "warning": "",
           "matchup_score": 50
         },
         {
@@ -951,7 +951,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": 5,
           "model_score": 52.5,
           "projected_ppr": 14.48,
-          "warning": "",
+          "warning": "Foot — limited Thursday; monitor final status",
           "matchup_score": 49
         },
         {
@@ -1020,6 +1020,22 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
         },
         {
           "rank": 16,
+          "name": "DeVonta Smith",
+          "position": "WR",
+          "player_id": "7525",
+          "team": "PHI",
+          "opponent": "vs SEA",
+          "original_ppr": 14.48,
+          "original_model_score": 47.4,
+          "original_position_rank": 23,
+          "original_projected_position_rank": 11,
+          "model_score": 51.1,
+          "projected_ppr": 12.55,
+          "warning": "Expected target-share increase: Goedert and Darius Cooper ruled out",
+          "matchup_score": 40
+        },
+        {
+          "rank": 17,
           "name": "Parker Washington",
           "position": "WR",
           "player_id": "9487",
@@ -1031,11 +1047,11 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": 9,
           "model_score": 50.9,
           "projected_ppr": 12.4,
-          "warning": "Questionable — monitor official game status",
+          "warning": "Full practice Thursday; coach expects return. QB Lawrence in concussion protocol; monitor final status",
           "matchup_score": 34
         },
         {
-          "rank": 17,
+          "rank": 18,
           "name": "Malik Nabers",
           "position": "WR",
           "player_id": "11632",
@@ -1051,7 +1067,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 43
         },
         {
-          "rank": 18,
+          "rank": 19,
           "name": "Rome Odunze",
           "position": "WR",
           "player_id": "11620",
@@ -1067,7 +1083,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 51
         },
         {
-          "rank": 19,
+          "rank": 20,
           "name": "Jameson Williams",
           "position": "WR",
           "player_id": "8148",
@@ -1083,7 +1099,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "matchup_score": 33
         },
         {
-          "rank": 20,
+          "rank": 21,
           "name": "Mike Evans",
           "position": "WR",
           "player_id": "2216",
@@ -1095,11 +1111,11 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": 57,
           "model_score": 48.7,
           "projected_ppr": 12.14,
-          "warning": "Questionable — monitor official game status",
+          "warning": "Questionable (Achilles); monitor official Thursday inactives",
           "matchup_score": 38
         },
         {
-          "rank": 21,
+          "rank": 22,
           "name": "Ladd McConkey",
           "position": "WR",
           "player_id": "11635",
@@ -1113,22 +1129,6 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "projected_ppr": 12.12,
           "warning": "",
           "matchup_score": 48
-        },
-        {
-          "rank": 22,
-          "name": "DeVonta Smith",
-          "position": "WR",
-          "player_id": "7525",
-          "team": "PHI",
-          "opponent": "vs SEA",
-          "original_ppr": 14.48,
-          "original_model_score": 47.4,
-          "original_position_rank": 23,
-          "original_projected_position_rank": 11,
-          "model_score": 47.6,
-          "projected_ppr": 11.96,
-          "warning": "",
-          "matchup_score": 40
         },
         {
           "rank": 23,
@@ -1303,7 +1303,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": 14,
           "model_score": 44.2,
           "projected_ppr": 10.09,
-          "warning": "Questionable — monitor official game status",
+          "warning": "Questionable (shoulder); monitor official Thursday inactives",
           "matchup_score": 38
         },
         {
@@ -1367,7 +1367,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": 36,
           "model_score": 42.6,
           "projected_ppr": 9.3,
-          "warning": "Questionable — monitor official game status",
+          "warning": "Quad — full practice Thursday; final status pending",
           "matchup_score": 47
         },
         {
@@ -1479,7 +1479,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": 122,
           "model_score": 39.1,
           "projected_ppr": 7.73,
-          "warning": "Questionable — monitor official game status",
+          "warning": "Concussion/quad — missed Wednesday and Thursday; clearance pending",
           "matchup_score": 57
         },
         {
@@ -1511,7 +1511,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": 4,
           "model_score": 38.8,
           "projected_ppr": 6.99,
-          "warning": "",
+          "warning": "QB Lawrence missed Wednesday and Thursday in concussion protocol",
           "matchup_score": 34
         },
         {
@@ -1577,7 +1577,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": 2,
           "model_score": 73.7,
           "projected_ppr": 21.48,
-          "warning": "",
+          "warning": "Ribs — limited Thursday; monitor Friday",
           "matchup_score": 77
         },
         {
@@ -1769,7 +1769,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": 20,
           "model_score": 62.8,
           "projected_ppr": 18.8,
-          "warning": "Questionable — monitor official game status",
+          "warning": "",
           "matchup_score": 35
         },
         {
@@ -2027,7 +2027,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": 7,
           "model_score": 57.9,
           "projected_ppr": 12.92,
-          "warning": "",
+          "warning": "Groin — limited Wednesday and Thursday; monitor final status",
           "matchup_score": 47
         },
         {
@@ -2059,7 +2059,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": 5,
           "model_score": 55.3,
           "projected_ppr": 12.78,
-          "warning": "",
+          "warning": "Chest/illness — returned to limited practice Thursday; monitor Friday",
           "matchup_score": 45
         },
         {
@@ -2123,7 +2123,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": 9,
           "model_score": 47.7,
           "projected_ppr": 10.6,
-          "warning": "",
+          "warning": "Potential expanded receiving role if Waller remains sidelined",
           "matchup_score": 47
         },
         {
@@ -2139,7 +2139,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": 14,
           "model_score": 47.5,
           "projected_ppr": 10.12,
-          "warning": "",
+          "warning": "Foot — limited Wednesday and Thursday; monitor Friday",
           "matchup_score": 36
         },
         {
@@ -2187,7 +2187,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": 53,
           "model_score": 45,
           "projected_ppr": 9.55,
-          "warning": "",
+          "warning": "QB Lawrence missed Wednesday and Thursday in concussion protocol",
           "matchup_score": 48
         },
         {
@@ -2299,7 +2299,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": 22,
           "model_score": 38.1,
           "projected_ppr": 7.15,
-          "warning": "Questionable — monitor official game status",
+          "warning": "Missed Wednesday and Thursday; game designation pending",
           "matchup_score": 47
         },
         {
@@ -2332,7 +2332,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "model_score": null,
           "projected_ppr": 9.09,
           "matchup_score": null,
-          "warning": "Editorial estimate"
+          "warning": "Editorial estimate; Eagles Goedert and Cooper out; Seattle defensive injuries temper upside"
         },
         {
           "rank": 2,
@@ -2360,7 +2360,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "model_score": null,
           "projected_ppr": 7.92,
           "matchup_score": null,
-          "warning": "Editorial estimate"
+          "warning": "Editorial estimate; Saints QB Shough missed two practices"
         },
         {
           "rank": 4,
@@ -2388,7 +2388,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "model_score": null,
           "projected_ppr": 7.63,
           "matchup_score": null,
-          "warning": "Editorial estimate"
+          "warning": "Editorial estimate; CB Lenoir ruled out"
         },
         {
           "rank": 6,
@@ -2476,6 +2476,20 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
         },
         {
           "rank": 12,
+          "name": "Houston Texans",
+          "position": "DST",
+          "player_id": "dst:HOU",
+          "team": "HOU",
+          "opponent": "vs JAX",
+          "original_expert_projection": 6.71,
+          "original_model_score": null,
+          "model_score": null,
+          "projected_ppr": 6.72,
+          "matchup_score": null,
+          "warning": "Editorial estimate; provisional boost with opposing QB Lawrence in concussion protocol"
+        },
+        {
+          "rank": 13,
           "name": "Jacksonville Jaguars",
           "position": "DST",
           "player_id": "dst:JAX",
@@ -2485,20 +2499,6 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": null,
           "model_score": null,
           "projected_ppr": 6.71,
-          "matchup_score": null,
-          "warning": "Editorial estimate"
-        },
-        {
-          "rank": 13,
-          "name": "Houston Texans",
-          "position": "DST",
-          "player_id": "dst:HOU",
-          "team": "HOU",
-          "opponent": "vs JAX",
-          "original_expert_projection": 6.71,
-          "original_model_score": null,
-          "model_score": null,
-          "projected_ppr": 6.6,
           "matchup_score": null,
           "warning": "Editorial estimate"
         },
@@ -2682,6 +2682,755 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
         "added_player_id": "9506",
         "original_projected_ppr": 2.66,
         "original_model_score": 29.8
+      },
+      {
+        "date": "2026-12-17",
+        "reason": "Thursday pre-TNF injury review; official team reports and Thursday practice participation. Provisional workloads subject to final game statuses; no questionable player designated OUT. Existing model, source inputs and prior snapshots preserved.",
+        "sources": [
+          "https://www.chargers.com/news/49ers-injury-report-derwin-james-week-15",
+          "https://www.49ers.com/news/lenoir-ruled-out-four-questionable-vs-chargers-practice-report-sfvslac",
+          "https://www.philadelphiaeagles.com/news/seahawks-vs-eagles-injury-report-2026-week-15",
+          "https://www.nfl.com/injuries/?week=15",
+          "https://www.jaguars.com/news/washington-full-go-sunday"
+        ],
+        "changes": [
+          {
+            "position": "RB",
+            "name": "Jahmyr Gibbs",
+            "from": {
+              "rank": 1,
+              "ppr": 24.85,
+              "score": 79.4,
+              "warning": "Questionable (ankle) — expected walkthrough participation; monitor official game status"
+            },
+            "to": {
+              "rank": 1,
+              "ppr": 24.85,
+              "score": 79.4,
+              "warning": "Ankle — limited Wednesday and Thursday; game designation pending; monitor Friday"
+            }
+          },
+          {
+            "position": "RB",
+            "name": "Zach Charbonnet",
+            "from": {
+              "rank": 8,
+              "ppr": 16.81,
+              "score": 65,
+              "warning": ""
+            },
+            "to": {
+              "rank": 8,
+              "ppr": 16.81,
+              "score": 65,
+              "warning": "Questionable (knee); coach expects him to play Saturday"
+            }
+          },
+          {
+            "position": "RB",
+            "name": "Josh Jacobs",
+            "from": {
+              "rank": 11,
+              "ppr": 15.58,
+              "score": 63.1,
+              "warning": ""
+            },
+            "to": {
+              "rank": 11,
+              "ppr": 15.58,
+              "score": 63.1,
+              "warning": "Finger/quad/illness — missed Thursday after limited Wednesday; monitor Friday"
+            }
+          },
+          {
+            "position": "RB",
+            "name": "Javonte Williams",
+            "from": {
+              "rank": 12,
+              "ppr": 15.55,
+              "score": 62.3,
+              "warning": "Questionable — monitor official game status"
+            },
+            "to": {
+              "rank": 12,
+              "ppr": 15.55,
+              "score": 62.3,
+              "warning": ""
+            }
+          },
+          {
+            "position": "RB",
+            "name": "Bhayshul Tuten",
+            "from": {
+              "rank": 16,
+              "ppr": 14.6,
+              "score": 57.7,
+              "warning": ""
+            },
+            "to": {
+              "rank": 16,
+              "ppr": 14.6,
+              "score": 57.7,
+              "warning": "Foot/ankle — limited Wednesday and Thursday; final status pending"
+            }
+          },
+          {
+            "position": "RB",
+            "name": "Sean Tucker",
+            "from": {
+              "rank": 18,
+              "ppr": 14.54,
+              "score": 56.4,
+              "warning": "Projected expanded workload if Bucky Irving sits — monitor game status"
+            },
+            "to": {
+              "rank": 18,
+              "ppr": 14.54,
+              "score": 56.4,
+              "warning": "Expanded workload projected if Bucky Irving sits (missed Wednesday and Thursday); monitor final status"
+            }
+          },
+          {
+            "position": "RB",
+            "name": "Rhamondre Stevenson",
+            "from": {
+              "rank": 19,
+              "ppr": 13.72,
+              "score": 55.6,
+              "warning": ""
+            },
+            "to": {
+              "rank": 19,
+              "ppr": 13.72,
+              "score": 55.6,
+              "warning": "Knee — limited Thursday; monitor final status"
+            }
+          },
+          {
+            "position": "RB",
+            "name": "Omarion Hampton",
+            "from": {
+              "rank": 27,
+              "ppr": 12.37,
+              "score": 51.7,
+              "warning": ""
+            },
+            "to": {
+              "rank": 24,
+              "ppr": 12.85,
+              "score": 52.6,
+              "warning": "Vidal ruled out; projected lead back for Thursday night"
+            }
+          },
+          {
+            "position": "RB",
+            "name": "Ollie Gordon II",
+            "from": {
+              "rank": 24,
+              "ppr": 12.8,
+              "score": 52.4,
+              "warning": "Doubtful — monitor official game status"
+            },
+            "to": {
+              "rank": 25,
+              "ppr": 12.8,
+              "score": 52.4,
+              "warning": "Limited Thursday after missing Wednesday; final game status pending"
+            }
+          },
+          {
+            "position": "RB",
+            "name": "Kyle Monangai",
+            "from": {
+              "rank": 25,
+              "ppr": 12.57,
+              "score": 52.3,
+              "warning": ""
+            },
+            "to": {
+              "rank": 26,
+              "ppr": 12.57,
+              "score": 52.3,
+              "warning": ""
+            }
+          },
+          {
+            "position": "RB",
+            "name": "Derrick Henry",
+            "from": {
+              "rank": 26,
+              "ppr": 12.38,
+              "score": 52.3,
+              "warning": ""
+            },
+            "to": {
+              "rank": 27,
+              "ppr": 12.38,
+              "score": 52.3,
+              "warning": ""
+            }
+          },
+          {
+            "position": "RB",
+            "name": "Dylan Sampson",
+            "from": {
+              "rank": 38,
+              "ppr": 9.84,
+              "score": 43.5,
+              "warning": ""
+            },
+            "to": {
+              "rank": 30,
+              "ppr": 12.15,
+              "score": 51.3,
+              "warning": "Provisional workload increase: Judkins remains in concussion protocol; monitor clearance"
+            }
+          },
+          {
+            "position": "RB",
+            "name": "Justice Hill",
+            "from": {
+              "rank": 30,
+              "ppr": 12.1,
+              "score": 50.9,
+              "warning": ""
+            },
+            "to": {
+              "rank": 31,
+              "ppr": 12.1,
+              "score": 50.9,
+              "warning": ""
+            }
+          },
+          {
+            "position": "RB",
+            "name": "Cam Skattebo",
+            "from": {
+              "rank": 31,
+              "ppr": 11.8,
+              "score": 50.9,
+              "warning": ""
+            },
+            "to": {
+              "rank": 32,
+              "ppr": 11.8,
+              "score": 50.9,
+              "warning": ""
+            }
+          },
+          {
+            "position": "RB",
+            "name": "Aaron Jones Sr.",
+            "from": {
+              "rank": 32,
+              "ppr": 11.78,
+              "score": 50.3,
+              "warning": ""
+            },
+            "to": {
+              "rank": 33,
+              "ppr": 11.78,
+              "score": 50.3,
+              "warning": ""
+            }
+          },
+          {
+            "position": "RB",
+            "name": "Travis Etienne Jr.",
+            "from": {
+              "rank": 33,
+              "ppr": 11.16,
+              "score": 49.4,
+              "warning": ""
+            },
+            "to": {
+              "rank": 34,
+              "ppr": 11.16,
+              "score": 49.4,
+              "warning": ""
+            }
+          },
+          {
+            "position": "RB",
+            "name": "Jordan Mason",
+            "from": {
+              "rank": 34,
+              "ppr": 11.15,
+              "score": 48,
+              "warning": ""
+            },
+            "to": {
+              "rank": 35,
+              "ppr": 11.15,
+              "score": 48,
+              "warning": ""
+            }
+          },
+          {
+            "position": "RB",
+            "name": "Saquon Barkley",
+            "from": {
+              "rank": 35,
+              "ppr": 10.39,
+              "score": 47.1,
+              "warning": ""
+            },
+            "to": {
+              "rank": 36,
+              "ppr": 10.39,
+              "score": 47.1,
+              "warning": ""
+            }
+          },
+          {
+            "position": "RB",
+            "name": "Woody Marks",
+            "from": {
+              "rank": 36,
+              "ppr": 10.07,
+              "score": 47,
+              "warning": ""
+            },
+            "to": {
+              "rank": 37,
+              "ppr": 10.07,
+              "score": 47,
+              "warning": ""
+            }
+          },
+          {
+            "position": "RB",
+            "name": "Quinshon Judkins",
+            "from": {
+              "rank": 37,
+              "ppr": 9.91,
+              "score": 43.7,
+              "warning": "Questionable — monitor official game status"
+            },
+            "to": {
+              "rank": 38,
+              "ppr": 9.91,
+              "score": 43.7,
+              "warning": "Concussion — missed Wednesday and Thursday; clearance pending"
+            }
+          },
+          {
+            "position": "WR",
+            "name": "CeeDee Lamb",
+            "from": {
+              "rank": 4,
+              "ppr": 16.82,
+              "score": 58.9,
+              "warning": "Questionable — monitor official game status"
+            },
+            "to": {
+              "rank": 4,
+              "ppr": 16.82,
+              "score": 58.9,
+              "warning": ""
+            }
+          },
+          {
+            "position": "WR",
+            "name": "Zay Flowers",
+            "from": {
+              "rank": 11,
+              "ppr": 14.48,
+              "score": 52.5,
+              "warning": ""
+            },
+            "to": {
+              "rank": 11,
+              "ppr": 14.48,
+              "score": 52.5,
+              "warning": "Foot — limited Thursday; monitor final status"
+            }
+          },
+          {
+            "position": "WR",
+            "name": "DeVonta Smith",
+            "from": {
+              "rank": 22,
+              "ppr": 11.96,
+              "score": 47.6,
+              "warning": ""
+            },
+            "to": {
+              "rank": 16,
+              "ppr": 12.55,
+              "score": 51.1,
+              "warning": "Expected target-share increase: Goedert and Darius Cooper ruled out"
+            }
+          },
+          {
+            "position": "WR",
+            "name": "Parker Washington",
+            "from": {
+              "rank": 16,
+              "ppr": 12.4,
+              "score": 50.9,
+              "warning": "Questionable — monitor official game status"
+            },
+            "to": {
+              "rank": 17,
+              "ppr": 12.4,
+              "score": 50.9,
+              "warning": "Full practice Thursday; coach expects return. QB Lawrence in concussion protocol; monitor final status"
+            }
+          },
+          {
+            "position": "WR",
+            "name": "Malik Nabers",
+            "from": {
+              "rank": 17,
+              "ppr": 12.39,
+              "score": 49.8,
+              "warning": ""
+            },
+            "to": {
+              "rank": 18,
+              "ppr": 12.39,
+              "score": 49.8,
+              "warning": ""
+            }
+          },
+          {
+            "position": "WR",
+            "name": "Rome Odunze",
+            "from": {
+              "rank": 18,
+              "ppr": 12.39,
+              "score": 49.3,
+              "warning": ""
+            },
+            "to": {
+              "rank": 19,
+              "ppr": 12.39,
+              "score": 49.3,
+              "warning": ""
+            }
+          },
+          {
+            "position": "WR",
+            "name": "Jameson Williams",
+            "from": {
+              "rank": 19,
+              "ppr": 12.31,
+              "score": 48.8,
+              "warning": ""
+            },
+            "to": {
+              "rank": 20,
+              "ppr": 12.31,
+              "score": 48.8,
+              "warning": ""
+            }
+          },
+          {
+            "position": "WR",
+            "name": "Mike Evans",
+            "from": {
+              "rank": 20,
+              "ppr": 12.14,
+              "score": 48.7,
+              "warning": "Questionable — monitor official game status"
+            },
+            "to": {
+              "rank": 21,
+              "ppr": 12.14,
+              "score": 48.7,
+              "warning": "Questionable (Achilles); monitor official Thursday inactives"
+            }
+          },
+          {
+            "position": "WR",
+            "name": "Ladd McConkey",
+            "from": {
+              "rank": 21,
+              "ppr": 12.12,
+              "score": 47.9,
+              "warning": ""
+            },
+            "to": {
+              "rank": 22,
+              "ppr": 12.12,
+              "score": 47.9,
+              "warning": ""
+            }
+          },
+          {
+            "position": "WR",
+            "name": "Deebo Samuel Sr.",
+            "from": {
+              "rank": 33,
+              "ppr": 10.09,
+              "score": 44.2,
+              "warning": "Questionable — monitor official game status"
+            },
+            "to": {
+              "rank": 33,
+              "ppr": 10.09,
+              "score": 44.2,
+              "warning": "Questionable (shoulder); monitor official Thursday inactives"
+            }
+          },
+          {
+            "position": "WR",
+            "name": "Caleb Douglas",
+            "from": {
+              "rank": 37,
+              "ppr": 9.3,
+              "score": 42.6,
+              "warning": "Questionable — monitor official game status"
+            },
+            "to": {
+              "rank": 37,
+              "ppr": 9.3,
+              "score": 42.6,
+              "warning": "Quad — full practice Thursday; final status pending"
+            }
+          },
+          {
+            "position": "WR",
+            "name": "Denzel Boston",
+            "from": {
+              "rank": 44,
+              "ppr": 7.73,
+              "score": 39.1,
+              "warning": "Questionable — monitor official game status"
+            },
+            "to": {
+              "rank": 44,
+              "ppr": 7.73,
+              "score": 39.1,
+              "warning": "Concussion/quad — missed Wednesday and Thursday; clearance pending"
+            }
+          },
+          {
+            "position": "WR",
+            "name": "Jakobi Meyers",
+            "from": {
+              "rank": 46,
+              "ppr": 6.99,
+              "score": 38.8,
+              "warning": ""
+            },
+            "to": {
+              "rank": 46,
+              "ppr": 6.99,
+              "score": 38.8,
+              "warning": "QB Lawrence missed Wednesday and Thursday in concussion protocol"
+            }
+          },
+          {
+            "position": "QB",
+            "name": "Joe Burrow",
+            "from": {
+              "rank": 2,
+              "ppr": 21.48,
+              "score": 73.7,
+              "warning": ""
+            },
+            "to": {
+              "rank": 2,
+              "ppr": 21.48,
+              "score": 73.7,
+              "warning": "Ribs — limited Thursday; monitor Friday"
+            }
+          },
+          {
+            "position": "QB",
+            "name": "Patrick Mahomes",
+            "from": {
+              "rank": 14,
+              "ppr": 18.8,
+              "score": 62.8,
+              "warning": "Questionable — monitor official game status"
+            },
+            "to": {
+              "rank": 14,
+              "ppr": 18.8,
+              "score": 62.8,
+              "warning": ""
+            }
+          },
+          {
+            "position": "TE",
+            "name": "Harold Fannin Jr.",
+            "from": {
+              "rank": 6,
+              "ppr": 12.92,
+              "score": 57.9,
+              "warning": ""
+            },
+            "to": {
+              "rank": 6,
+              "ppr": 12.92,
+              "score": 57.9,
+              "warning": "Groin — limited Wednesday and Thursday; monitor final status"
+            }
+          },
+          {
+            "position": "TE",
+            "name": "T.J. Hockenson",
+            "from": {
+              "rank": 8,
+              "ppr": 12.78,
+              "score": 55.3,
+              "warning": ""
+            },
+            "to": {
+              "rank": 8,
+              "ppr": 12.78,
+              "score": 55.3,
+              "warning": "Chest/illness — returned to limited practice Thursday; monitor Friday"
+            }
+          },
+          {
+            "position": "TE",
+            "name": "Tommy Tremble",
+            "from": {
+              "rank": 12,
+              "ppr": 10.6,
+              "score": 47.7,
+              "warning": ""
+            },
+            "to": {
+              "rank": 12,
+              "ppr": 10.6,
+              "score": 47.7,
+              "warning": "Potential expanded receiving role if Waller remains sidelined"
+            }
+          },
+          {
+            "position": "TE",
+            "name": "Kyle Pitts Sr.",
+            "from": {
+              "rank": 13,
+              "ppr": 10.12,
+              "score": 47.5,
+              "warning": ""
+            },
+            "to": {
+              "rank": 13,
+              "ppr": 10.12,
+              "score": 47.5,
+              "warning": "Foot — limited Wednesday and Thursday; monitor Friday"
+            }
+          },
+          {
+            "position": "TE",
+            "name": "Brenton Strange",
+            "from": {
+              "rank": 16,
+              "ppr": 9.55,
+              "score": 45,
+              "warning": ""
+            },
+            "to": {
+              "rank": 16,
+              "ppr": 9.55,
+              "score": 45,
+              "warning": "QB Lawrence missed Wednesday and Thursday in concussion protocol"
+            }
+          },
+          {
+            "position": "TE",
+            "name": "Darren Waller",
+            "from": {
+              "rank": 23,
+              "ppr": 7.15,
+              "score": 38.1,
+              "warning": "Questionable — monitor official game status"
+            },
+            "to": {
+              "rank": 23,
+              "ppr": 7.15,
+              "score": 38.1,
+              "warning": "Missed Wednesday and Thursday; game designation pending"
+            }
+          },
+          {
+            "position": "DST",
+            "name": "Seattle Seahawks",
+            "from": {
+              "rank": 1,
+              "ppr": 9.09,
+              "score": null,
+              "warning": "Editorial estimate"
+            },
+            "to": {
+              "rank": 1,
+              "ppr": 9.09,
+              "score": null,
+              "warning": "Editorial estimate; Eagles Goedert and Cooper out; Seattle defensive injuries temper upside"
+            }
+          },
+          {
+            "position": "DST",
+            "name": "Tampa Bay Buccaneers",
+            "from": {
+              "rank": 3,
+              "ppr": 7.92,
+              "score": null,
+              "warning": "Editorial estimate"
+            },
+            "to": {
+              "rank": 3,
+              "ppr": 7.92,
+              "score": null,
+              "warning": "Editorial estimate; Saints QB Shough missed two practices"
+            }
+          },
+          {
+            "position": "DST",
+            "name": "San Francisco 49ers",
+            "from": {
+              "rank": 5,
+              "ppr": 7.63,
+              "score": null,
+              "warning": "Editorial estimate"
+            },
+            "to": {
+              "rank": 5,
+              "ppr": 7.63,
+              "score": null,
+              "warning": "Editorial estimate; CB Lenoir ruled out"
+            }
+          },
+          {
+            "position": "DST",
+            "name": "Houston Texans",
+            "from": {
+              "rank": 13,
+              "ppr": 6.6,
+              "score": null,
+              "warning": "Editorial estimate"
+            },
+            "to": {
+              "rank": 12,
+              "ppr": 6.72,
+              "score": null,
+              "warning": "Editorial estimate; provisional boost with opposing QB Lawrence in concussion protocol"
+            }
+          },
+          {
+            "position": "DST",
+            "name": "Jacksonville Jaguars",
+            "from": {
+              "rank": 12,
+              "ppr": 6.71,
+              "score": null,
+              "warning": "Editorial estimate"
+            },
+            "to": {
+              "rank": 13,
+              "ppr": 6.71,
+              "score": null,
+              "warning": "Editorial estimate"
+            }
+          }
+        ]
       }
     ]
   }
