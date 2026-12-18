@@ -1945,10 +1945,11 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 65.5,
           "original_position_rank": 1,
           "original_projected_position_rank": 4,
-          "model_score": 65.5,
+          "model_score": 66.8,
           "projected_ppr": 17.01,
           "warning": "",
-          "matchup_score": 42
+          "matchup_score": 42,
+          "usage_score": 33
         },
         {
           "rank": 2,
@@ -1961,10 +1962,11 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 62.5,
           "original_position_rank": 2,
           "original_projected_position_rank": 2,
-          "model_score": 62.5,
+          "model_score": 61.2,
           "projected_ppr": 16.46,
           "warning": "",
-          "matchup_score": 40
+          "matchup_score": 40,
+          "usage_score": 27
         },
         {
           "rank": 3,
@@ -1977,10 +1979,11 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 57.9,
           "original_position_rank": 5,
           "original_projected_position_rank": 6,
-          "model_score": 62.4,
+          "model_score": 62,
           "projected_ppr": 14.8,
           "warning": "",
-          "matchup_score": 56
+          "matchup_score": 56,
+          "usage_score": 18
         },
         {
           "rank": 4,
@@ -1993,10 +1996,11 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 47.5,
           "original_position_rank": 13,
           "original_projected_position_rank": 12,
-          "model_score": 61.2,
+          "model_score": 60.4,
           "projected_ppr": 14.63,
           "warning": "",
-          "matchup_score": 22
+          "matchup_score": 22,
+          "usage_score": 19
         },
         {
           "rank": 5,
@@ -2009,10 +2013,11 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 62.4,
           "original_position_rank": 3,
           "original_projected_position_rank": 1,
-          "model_score": 57.9,
+          "model_score": 55.8,
           "projected_ppr": 13.43,
           "warning": "",
-          "matchup_score": 37
+          "matchup_score": 37,
+          "usage_score": 25
         },
         {
           "rank": 6,
@@ -2025,10 +2030,11 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 57.9,
           "original_position_rank": 6,
           "original_projected_position_rank": 7,
-          "model_score": 57.9,
+          "model_score": 59.2,
           "projected_ppr": 12.92,
           "warning": "Groin — limited Wednesday and Thursday; monitor final status",
-          "matchup_score": 47
+          "matchup_score": 47,
+          "usage_score": 30
         },
         {
           "rank": 7,
@@ -2041,10 +2047,11 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 46.4,
           "original_position_rank": 15,
           "original_projected_position_rank": 15,
-          "model_score": 55.9,
+          "model_score": 56.8,
           "projected_ppr": 12.85,
           "warning": "",
-          "matchup_score": 29
+          "matchup_score": 29,
+          "usage_score": 25
         },
         {
           "rank": 8,
@@ -2057,10 +2064,11 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 55.9,
           "original_position_rank": 7,
           "original_projected_position_rank": 5,
-          "model_score": 55.3,
+          "model_score": 53.8,
           "projected_ppr": 12.78,
           "warning": "Chest/illness — returned to limited practice Thursday; monitor Friday",
-          "matchup_score": 45
+          "matchup_score": 45,
+          "usage_score": 18
         },
         {
           "rank": 9,
@@ -2073,10 +2081,11 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 43.7,
           "original_position_rank": 19,
           "original_projected_position_rank": 24,
-          "model_score": 50.3,
+          "model_score": 51.3,
           "projected_ppr": 12.7,
           "warning": "",
-          "matchup_score": 47
+          "matchup_score": 47,
+          "usage_score": 17
         },
         {
           "rank": 10,
@@ -2089,10 +2098,11 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 48.2,
           "original_position_rank": 11,
           "original_projected_position_rank": 13,
-          "model_score": 48.2,
+          "model_score": 47.6,
           "projected_ppr": 11.57,
           "warning": "",
-          "matchup_score": 38
+          "matchup_score": 38,
+          "usage_score": 16
         },
         {
           "rank": 11,
@@ -2105,10 +2115,11 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 61.2,
           "original_position_rank": 4,
           "original_projected_position_rank": 3,
-          "model_score": 48.2,
+          "model_score": 46.9,
           "projected_ppr": 10.73,
           "warning": "",
-          "matchup_score": 48
+          "matchup_score": 48,
+          "usage_score": 18
         },
         {
           "rank": 12,
@@ -2121,10 +2132,11 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 55.3,
           "original_position_rank": 8,
           "original_projected_position_rank": 9,
-          "model_score": 47.7,
+          "model_score": 46.4,
           "projected_ppr": 10.6,
           "warning": "Potential expanded receiving role if Waller remains sidelined",
-          "matchup_score": 47
+          "matchup_score": 47,
+          "usage_score": 15
         },
         {
           "rank": 13,
@@ -2137,10 +2149,11 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 45,
           "original_position_rank": 17,
           "original_projected_position_rank": 14,
-          "model_score": 47.5,
+          "model_score": 46.9,
           "projected_ppr": 10.12,
           "warning": "Foot — limited Wednesday and Thursday; monitor Friday",
-          "matchup_score": 36
+          "matchup_score": 36,
+          "usage_score": 19
         },
         {
           "rank": 14,
@@ -2153,10 +2166,11 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 42,
           "original_position_rank": 22,
           "original_projected_position_rank": 20,
-          "model_score": 46.4,
+          "model_score": 46.1,
           "projected_ppr": 9.93,
           "warning": "",
-          "matchup_score": 38
+          "matchup_score": 38,
+          "usage_score": 17
         },
         {
           "rank": 15,
@@ -2169,10 +2183,11 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 46.4,
           "original_position_rank": 14,
           "original_projected_position_rank": 17,
-          "model_score": 46.4,
+          "model_score": 45.5,
           "projected_ppr": 9.71,
           "warning": "",
-          "matchup_score": 80
+          "matchup_score": 80,
+          "usage_score": 15
         },
         {
           "rank": 16,
@@ -2185,10 +2200,11 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 34.6,
           "original_position_rank": 44,
           "original_projected_position_rank": 53,
-          "model_score": 45,
+          "model_score": 46,
           "projected_ppr": 9.55,
           "warning": "QB Lawrence missed Wednesday and Thursday in concussion protocol",
-          "matchup_score": 48
+          "matchup_score": 48,
+          "usage_score": 9
         },
         {
           "rank": 17,
@@ -2201,10 +2217,11 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 50.3,
           "original_position_rank": 9,
           "original_projected_position_rank": 10,
-          "model_score": 43.7,
+          "model_score": 41.6,
           "projected_ppr": 8.31,
           "warning": "",
-          "matchup_score": 26
+          "matchup_score": 26,
+          "usage_score": 18
         },
         {
           "rank": 18,
@@ -2217,10 +2234,11 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 41.4,
           "original_position_rank": 24,
           "original_projected_position_rank": 21,
-          "model_score": 42,
+          "model_score": 40.7,
           "projected_ppr": 8.17,
           "warning": "",
-          "matchup_score": 63
+          "matchup_score": 63,
+          "usage_score": 12
         },
         {
           "rank": 19,
@@ -2233,10 +2251,11 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 42,
           "original_position_rank": 21,
           "original_projected_position_rank": 30,
-          "model_score": 42,
+          "model_score": 43.3,
           "projected_ppr": 8.09,
           "warning": "",
-          "matchup_score": 29
+          "matchup_score": 29,
+          "usage_score": 19
         },
         {
           "rank": 20,
@@ -2249,10 +2268,11 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 47.7,
           "original_position_rank": 12,
           "original_projected_position_rank": 8,
-          "model_score": 41.4,
+          "model_score": 40.1,
           "projected_ppr": 7.79,
           "warning": "",
-          "matchup_score": 56
+          "matchup_score": 56,
+          "usage_score": 27
         },
         {
           "rank": 21,
@@ -2265,10 +2285,11 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 48.2,
           "original_position_rank": 10,
           "original_projected_position_rank": 16,
-          "model_score": 40.9,
+          "model_score": 39.7,
           "projected_ppr": 7.65,
           "warning": "",
-          "matchup_score": 26
+          "matchup_score": 26,
+          "usage_score": 15
         },
         {
           "rank": 22,
@@ -2281,10 +2302,11 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 38.1,
           "original_position_rank": 29,
           "original_projected_position_rank": 27,
-          "model_score": 40.3,
+          "model_score": 39.3,
           "projected_ppr": 7.33,
           "warning": "",
-          "matchup_score": 51
+          "matchup_score": 51,
+          "usage_score": 9
         },
         {
           "rank": 23,
@@ -2297,10 +2319,11 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 40.9,
           "original_position_rank": 25,
           "original_projected_position_rank": 22,
-          "model_score": 38.1,
+          "model_score": 37.6,
           "projected_ppr": 7.15,
           "warning": "Missed Wednesday and Thursday; game designation pending",
-          "matchup_score": 47
+          "matchup_score": 47,
+          "usage_score": 10
         },
         {
           "rank": 24,
@@ -2313,10 +2336,11 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 40.3,
           "original_position_rank": 26,
           "original_projected_position_rank": 23,
-          "model_score": 34.6,
+          "model_score": 34,
           "projected_ppr": 3.66,
           "warning": "",
-          "matchup_score": 22
+          "matchup_score": 22,
+          "usage_score": 11
         }
       ],
       "DST": [
@@ -3725,6 +3749,278 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
               "score": 37.5,
               "warning": ""
             }
+          }
+        ]
+      },
+      {
+        "date": "2026-12-17",
+        "position": "TE",
+        "reason": "Eric approved the Week 15 TE usage correction for AI scores only. Remove target-share trend adjustment and multi-TE bonus; preserve approved ranking order, projected PPR, original model values, and historical snapshots. Apply only the balanced AI usage delta (12.9% effective weight with both trench and scoring environment available) to each approved AI score. Formula is base-only for Week 15 onward; older archived weeks retain legacy calculation.",
+        "source_commit": "736b17534aae8b95d45767b25ec410e66089d37f",
+        "changes": [
+          {
+            "player_id": "8130",
+            "name": "Trey McBride",
+            "rank": 1,
+            "projected_ppr": 17.01,
+            "usage_before": 23,
+            "usage_after": 33,
+            "ai_score_before": 65.5,
+            "ai_score_after": 66.8,
+            "usage_effective_weight": 0.12899999999999998
+          },
+          {
+            "player_id": "8131",
+            "name": "Isaiah Likely",
+            "rank": 2,
+            "projected_ppr": 16.46,
+            "usage_before": 37,
+            "usage_after": 27,
+            "ai_score_before": 62.5,
+            "ai_score_after": 61.2,
+            "usage_effective_weight": 0.12899999999999998
+          },
+          {
+            "player_id": "4217",
+            "name": "George Kittle",
+            "rank": 3,
+            "projected_ppr": 14.8,
+            "usage_before": 21,
+            "usage_after": 18,
+            "ai_score_before": 62.4,
+            "ai_score_after": 62,
+            "usage_effective_weight": 0.12899999999999998
+          },
+          {
+            "player_id": "11604",
+            "name": "Brock Bowers",
+            "rank": 4,
+            "projected_ppr": 14.63,
+            "usage_before": 25,
+            "usage_after": 19,
+            "ai_score_before": 61.2,
+            "ai_score_after": 60.4,
+            "usage_effective_weight": 0.12899999999999998
+          },
+          {
+            "player_id": "1466",
+            "name": "Travis Kelce",
+            "rank": 5,
+            "projected_ppr": 13.43,
+            "usage_before": 41,
+            "usage_after": 25,
+            "ai_score_before": 57.9,
+            "ai_score_after": 55.8,
+            "usage_effective_weight": 0.12899999999999998
+          },
+          {
+            "player_id": "12506",
+            "name": "Harold Fannin Jr.",
+            "rank": 6,
+            "projected_ppr": 12.92,
+            "usage_before": 20,
+            "usage_after": 30,
+            "ai_score_before": 57.9,
+            "ai_score_after": 59.2,
+            "usage_effective_weight": 0.12899999999999998
+          },
+          {
+            "player_id": "12518",
+            "name": "Tyler Warren",
+            "rank": 7,
+            "projected_ppr": 12.85,
+            "usage_before": 18,
+            "usage_after": 25,
+            "ai_score_before": 55.9,
+            "ai_score_after": 56.8,
+            "usage_effective_weight": 0.12899999999999998
+          },
+          {
+            "player_id": "5844",
+            "name": "T.J. Hockenson",
+            "rank": 8,
+            "projected_ppr": 12.78,
+            "usage_before": 30,
+            "usage_after": 18,
+            "ai_score_before": 55.3,
+            "ai_score_after": 53.8,
+            "usage_effective_weight": 0.12899999999999998
+          },
+          {
+            "player_id": "10859",
+            "name": "Sam LaPorta",
+            "rank": 9,
+            "projected_ppr": 12.7,
+            "usage_before": 9,
+            "usage_after": 17,
+            "ai_score_before": 50.3,
+            "ai_score_after": 51.3,
+            "usage_effective_weight": 0.12899999999999998
+          },
+          {
+            "player_id": "10236",
+            "name": "Dalton Kincaid",
+            "rank": 10,
+            "projected_ppr": 11.57,
+            "usage_before": 21,
+            "usage_after": 16,
+            "ai_score_before": 48.2,
+            "ai_score_after": 47.6,
+            "usage_effective_weight": 0.12899999999999998
+          },
+          {
+            "player_id": "8111",
+            "name": "Cade Otton",
+            "rank": 11,
+            "projected_ppr": 10.73,
+            "usage_before": 28,
+            "usage_after": 18,
+            "ai_score_before": 48.2,
+            "ai_score_after": 46.9,
+            "usage_effective_weight": 0.12899999999999998
+          },
+          {
+            "player_id": "7694",
+            "name": "Tommy Tremble",
+            "rank": 12,
+            "projected_ppr": 10.6,
+            "usage_before": 25,
+            "usage_after": 15,
+            "ai_score_before": 47.7,
+            "ai_score_after": 46.4,
+            "usage_effective_weight": 0.12899999999999998
+          },
+          {
+            "player_id": "7553",
+            "name": "Kyle Pitts Sr.",
+            "rank": 13,
+            "projected_ppr": 10.12,
+            "usage_before": 24,
+            "usage_after": 19,
+            "ai_score_before": 47.5,
+            "ai_score_after": 46.9,
+            "usage_effective_weight": 0.12899999999999998
+          },
+          {
+            "player_id": "3214",
+            "name": "Hunter Henry",
+            "rank": 14,
+            "projected_ppr": 9.93,
+            "usage_before": 19,
+            "usage_after": 17,
+            "ai_score_before": 46.4,
+            "ai_score_after": 46.1,
+            "usage_effective_weight": 0.12899999999999998
+          },
+          {
+            "player_id": "7600",
+            "name": "Pat Freiermuth",
+            "rank": 15,
+            "projected_ppr": 9.71,
+            "usage_before": 22,
+            "usage_after": 15,
+            "ai_score_before": 46.4,
+            "ai_score_after": 45.5,
+            "usage_effective_weight": 0.12899999999999998
+          },
+          {
+            "player_id": "9480",
+            "name": "Brenton Strange",
+            "rank": 16,
+            "projected_ppr": 9.55,
+            "usage_before": 1,
+            "usage_after": 9,
+            "ai_score_before": 45,
+            "ai_score_after": 46,
+            "usage_effective_weight": 0.12899999999999998
+          },
+          {
+            "player_id": "3271",
+            "name": "Tyler Higbee",
+            "rank": 17,
+            "projected_ppr": 8.31,
+            "usage_before": 34,
+            "usage_after": 18,
+            "ai_score_before": 43.7,
+            "ai_score_after": 41.6,
+            "usage_effective_weight": 0.12899999999999998
+          },
+          {
+            "player_id": "7002",
+            "name": "Juwan Johnson",
+            "rank": 18,
+            "projected_ppr": 8.17,
+            "usage_before": 22,
+            "usage_after": 12,
+            "ai_score_before": 42,
+            "ai_score_after": 40.7,
+            "usage_effective_weight": 0.12899999999999998
+          },
+          {
+            "player_id": "11603",
+            "name": "AJ Barner",
+            "rank": 19,
+            "projected_ppr": 8.09,
+            "usage_before": 9,
+            "usage_after": 19,
+            "ai_score_before": 42,
+            "ai_score_after": 43.3,
+            "usage_effective_weight": 0.12899999999999998
+          },
+          {
+            "player_id": "8210",
+            "name": "Chig Okonkwo",
+            "rank": 20,
+            "projected_ppr": 7.79,
+            "usage_before": 37,
+            "usage_after": 27,
+            "ai_score_before": 41.4,
+            "ai_score_after": 40.1,
+            "usage_effective_weight": 0.12899999999999998
+          },
+          {
+            "player_id": "6865",
+            "name": "Colby Parkinson",
+            "rank": 21,
+            "projected_ppr": 7.65,
+            "usage_before": 24,
+            "usage_after": 15,
+            "ai_score_before": 40.9,
+            "ai_score_after": 39.7,
+            "usage_effective_weight": 0.12899999999999998
+          },
+          {
+            "player_id": "4993",
+            "name": "Mike Gesicki",
+            "rank": 22,
+            "projected_ppr": 7.33,
+            "usage_before": 17,
+            "usage_after": 9,
+            "ai_score_before": 40.3,
+            "ai_score_after": 39.3,
+            "usage_effective_weight": 0.12899999999999998
+          },
+          {
+            "player_id": "2505",
+            "name": "Darren Waller",
+            "rank": 23,
+            "projected_ppr": 7.15,
+            "usage_before": 14,
+            "usage_after": 10,
+            "ai_score_before": 38.1,
+            "ai_score_after": 37.6,
+            "usage_effective_weight": 0.12899999999999998
+          },
+          {
+            "player_id": "5001",
+            "name": "Dalton Schultz",
+            "rank": 24,
+            "projected_ppr": 3.66,
+            "usage_before": 16,
+            "usage_after": 11,
+            "ai_score_before": 34.6,
+            "ai_score_after": 34,
+            "usage_effective_weight": 0.12899999999999998
           }
         ]
       }

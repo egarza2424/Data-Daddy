@@ -1108,6 +1108,7 @@ function approvedWeeklyProjection(e, original) {
     player_name:e.name,position:e.position,team:e.team,opponent:e.opponent,
     projected_ppr:e.projected_ppr,projected_position_rank:e.rank,position_rank:e.rank,
     model_score:e.model_score,original_model_score:e.original_model_score,
+    ...(Number.isFinite(e.usage_score) ? {usage_score:e.usage_score} : {}),
     original_projected_ppr:e.original_ppr??null,matchup_score:e.matchup_score,
     editorial_warning:e.warning,analyst_editorial_rank:true,editorial_release:true,
     projection_model:original?.projection_model||"editorial_release"};
@@ -6890,7 +6891,14 @@ function calculateUsageScore(player) {
   const averageShare =
     totalShare / validGames;
 
-  // TE-only, bounded recent target-share trend. Games are newest first.
+  // Week 15 onward: TE Usage is the observed mean of rushing and target shares,
+  // consistent with Model F training. Preserve the legacy formula when viewing
+  // or reconstructing an explicitly earlier week; never rewrite frozen snapshots.
+  if (player.position === "TE" && Number(snapshotWeek || document.documentElement.dataset.targetWeek || 15) >= 15) {
+    return Math.max(0, Math.min(100, Math.round(averageShare * 100)));
+  }
+
+  // Legacy TE-only, bounded recent target-share trend. Games are newest first.
   // Week 6 proxy holdout: top-24 hits 16 -> 17, rank MAE 13.200 -> 13.345.
   const teTrendAdjustment = player.position === "TE" && teTargetShares.length === 3
     ? Math.max(-10, Math.min(10, Math.round(
@@ -7118,7 +7126,7 @@ function getCoreSignalEvidence(player, signal) {
     };
     add("Team rushing-attempt share", averageShare("rush"));
     if (player.position !== "QB") add("Team target share", averageShare("target"));
-    add("Method", player.position === "QB" ? "QB rushing share" : "Rushing and target shares");
+    add("Method", player.position === "QB" ? "QB rushing share" : player.position === "TE" && Number(snapshotWeek || document.documentElement.dataset.targetWeek || 15) >= 15 ? "Mean rushing and target shares (last 3 recorded games)" : "Rushing and target shares");
   }
   if (games.length < 3) add("Sample warning", "Fewer than 3 games");
   return '<div class="confidence-breakdown core-signal-breakdown">' +
