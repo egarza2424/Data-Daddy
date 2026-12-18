@@ -1,437 +1,437 @@
 snapshot_week,player_id,player_name,position,team,roster_status,injury_status,opponent,offensive_play_caller,defensive_play_caller,play_caller_matchup_score,play_caller_historical_ppr,play_caller_sample_size,player_vs_defensive_caller_score,player_vs_defensive_caller_ppr,player_vs_defensive_caller_sample_size,opportunity_score,production_score,usage_score,matchup_score,redzone_score,expert_score,risk_score,trench_score,scoring_environment_score,implied_team_total,game_total,spread_line,model_score,position_rank,recommendation
-15,4984,Josh Allen,QB,BUF,Active,,CHI,Joe Brady,Dennis Allen,50,,0,50,,0,79,88,100,45,96,74,6,55.02,97,29.8,56.5,-3.1,78.4,1,START
-15,4892,Baker Mayfield,QB,TB,Active,,NO,Zac Robinson,Brandon Staley,47,13.83,2,48,9.58,2,92,89,40,72,100,87,6,43.88,74,24.5,42.5,-6.5,73.5,2,START
-15,12522,Cam Ward,QB,TEN,Active,,IND,Brian Daboll,Lou Anarumo,46,8.78,1,49,8.78,1,85,93,78,41,79,91,6,43.17,69,23.5,48.5,1.5,73.4,3,START
-15,8183,Brock Purdy,QB,SF,Active,,LAC,Kyle Shanahan,Chris O'Leary,50,,0,50,,0,72,92,59,50,88,86,2,48.07,100,30.5,50.5,-10.5,73.1,4,START
-15,6797,Justin Herbert,QB,LAC,Active,,SF,Mike McDaniel,Raheem Morris,50,,0,52,16.68,1,68,85,100,45,83,79,2,40.24,54,20,50.5,10.5,71.5,5,START
-15,6770,Joe Burrow,QB,CIN,Active,,CAR,Zac Taylor,Ejiro Evero,50,,0,52,18.28,1,79,62,65,77,83,85,6,42.39,96,29.5,55.5,-3.5,70.4,6,START
-15,9758,C.J. Stroud,QB,HOU,Active,,JAX,Nick Caley,Anthony Campanile,55,24.98,1,54,24.98,1,100,69,50,49,88,86,2,46.39,67,23,42.5,-3.5,69.9,7,START
-15,3294,Dak Prescott,QB,DAL,Active,,LAR,Brian Schottenheimer,Chris Shula,50,,0,50,,0,68,100,45,39,88,82,10,54.25,71,24,51.5,3.5,69.1,8,START
-15,11560,Caleb Williams,QB,CHI,Active,,BUF,Ben Johnson,Jim Leonhard,50,,0,50,,0,81,82,53,53,33,91,2,48.28,83,26.8,56.5,2.9,66.4,9,START
-15,1166,Kirk Cousins,QB,MIN,Active,,DET,Kevin O'Connell,Kelvin Sheppard,53,19.9,1,50,,0,87,59,60,54,71,80,10,47.96,76,25,45.5,-4.5,66,10,START
-15,3163,Jared Goff,QB,DET,Active,,MIN,Drew Petzing,Brian Flores,47,11.04,1,50,11.04,1,81,76,64,29,75,89,6,47.74,56,20.5,45.5,4.5,65.9,11,START
-15,9228,Bryce Young,QB,CAR,Active,,CIN,Brad Idzik,Al Golden,50,,0,50,,0,71,86,10,54,83,89,2,46.59,80,26,55.5,3.5,64,12,START
-15,6804,Jordan Love,QB,GB,Active,,MIA,Matt LaFleur,Jeff Hafley,50,,0,50,,0,70,88,20,49,58,85,2,51.78,89,28,42.5,-13.5,63.7,13,SIT
-15,9229,Anthony Richardson Sr.,QB,IND,Active,,TEN,Shane Steichen,Robert Saleh,51,17.76,1,50,,0,58,60,85,60,63,43,2,52.03,76,25,48.5,-1.5,63.3,14,SIT
-15,7523,Trevor Lawrence,QB,JAX,Active,Questionable,HOU,Liam Coen,Matt Burke,58,29.34,1,56,29.34,1,79,57,65,36,83,85,32,52.77,51,19.5,42.5,3.5,63.1,15,SIT
-15,11563,Bo Nix,QB,DEN,Active,,LV,Davis Webb,Rob Leonard,49,13.5,1,51,13.5,1,80,61,44,62,54,79,2,49.7,81,26.2,45.5,-6.9,63,16,SIT
-15,4046,Patrick Mahomes,QB,KC,Active,Questionable,NE,Andy Reid,Zak Kuhr,50,,0,50,,0,84,55,68,35,71,76,36,53.48,71,24,37.5,-10.5,62.7,17,SIT
-15,3257,Jacoby Brissett,QB,BAL,Active,,PIT,Declan Doyle,Patrick Graham,50,,0,50,,0,71,70,39,20,58,87,10,53.57,47,18.5,39.5,2.5,57.4,18,SIT
-15,13269,Fernando Mendoza,QB,LV,Active,,DEN,Klint Kubiak,Vance Joseph,55,24.88,1,54,24.88,1,71,61,65,22,46,73,10,37.41,50,19.2,45.5,7.1,57.1,19,SIT
-15,829,Andy Dalton,QB,ATL,Active,,WAS,Tommy Rees,Daronte Jones,50,,0,50,,0,61,63,30,51,63,93,10,52.17,45,18,41.5,5.5,56.5,20,SIT
-15,12494,Kyle McCord,QB,MIA,Active,,GB,Bobby Slowik,Jonathan Gannon,50,,0,50,,0,82,55,32,52,58,84,6,47.34,29,14.5,42.5,13.5,56.4,21,SIT
-15,11565,J.J. McCarthy,QB,NYG,Active,,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,66,61,38,34,58,91,2,33.78,64,22.2,41.5,-2.9,56.3,22,SIT
-15,4943,Sam Darnold,QB,SEA,Active,,PHI,Brian Fleury,Vic Fangio,50,,0,50,,0,44,71,14,80,50,72,2,33.66,78,25.5,39.5,-11.5,55,23,SIT
-15,12524,Shedeur Sanders,QB,CLE,Active,,NYG,Todd Monken,Dennard Wilson,50,,0,58,35.46,1,50,51,61,78,42,38,6,48.09,50,19.2,41.5,3.1,54.9,24,SIT
-15,1373,Geno Smith,QB,NYJ,Active,,ARI,Frank Reich,Nick Rallis,50,,0,59,15.95,4,63,60,27,39,38,82,10,51.29,71,24,43.5,-4.5,54.4,25,SIT
-15,11557,Joe Milton,QB,PHI,Active,,SEA,Sean Mannion,Mike Macdonald,50,,0,50,,0,62,65,68,39,21,65,2,42.07,27,14,39.5,11.5,54.3,26,SIT
-15,4972,Mason Rudolph,QB,PIT,Active,,BAL,Mike McCarthy,Jesse Minter,50,,0,50,,0,58,46,37,69,54,80,6,41.74,58,21,39.5,-2.5,54.2,27,SIT
-15,11562,Spencer Rattler,QB,NO,Active,,TB,Kellen Moore,Todd Bowles,51,15.89,4,52,12.59,3,49,65,43,46,63,37,2,46.14,45,18,42.5,6.5,53.5,28,SIT
-15,11292,Tommy DeVito,QB,NE,Active,Questionable,KC,Josh McDaniels,Steve Spagnuolo,40,12.93,4,50,,0,65,59,53,23,50,75,32,41.39,25,13.5,37.5,10.5,51.2,29,SIT
-15,11648,Kedon Slovis,QB,ARI,Active,,NYJ,Mike LaFleur,Aaron Glenn,53,21.38,1,50,,0,41,66,21,47,56,64,2,37.98,51,19.5,43.5,4.5,50.3,30,SIT
-15,421,Matthew Stafford,QB,LA,Active,,DAL,Sean McVay,Christian Parker,50,,0,50,,0,60,32,25,59,42,84,10,39.53,87,27.5,51.5,-3.5,50.3,31,SIT
-15,11566,Jayden Daniels,QB,WAS,Active,,ATL,David Blough,Jeff Ulbrich,50,,0,50,,0,47,31,62,32,46,46,2,44.89,69,23.5,41.5,-5.5,48.4,32,SIT
-15,7594,Chuba Hubbard,RB,CAR,Active,,CIN,Brad Idzik,Al Golden,50,,0,50,,0,92,97,97,30,100,75,2,48.46,80,26,55.5,3.5,79.4,1,START
-15,9221,Jahmyr Gibbs,RB,DET,Active,Questionable,MIN,Drew Petzing,Brian Flores,57,32.8,1,54,24.8,1,87,100,83,35,66,75,51,43.46,56,20.5,45.5,4.5,71.4,2,START
-15,7588,Javonte Williams,RB,DAL,Active,,LAR,Brian Schottenheimer,Chris Shula,50,,0,50,,0,80,65,74,46,53,71,2,46.31,71,24,51.5,3.5,70.9,3,START
-15,11584,Bucky Irving,RB,TB,Active,Questionable,NO,Zac Robinson,Brandon Staley,49,14.4,2,52,16.1,1,82,61,91,62,67,71,32,40.31,74,24.5,42.5,-6.5,70.7,4,START
-15,9753,Zach Charbonnet,RB,SEA,Active,,PHI,Brian Fleury,Vic Fangio,50,,0,50,,0,72,54,72,67,66,82,2,46.87,78,25.5,39.5,-11.5,68.3,5,START
-15,6813,Jonathan Taylor,RB,IND,Active,,TEN,Shane Steichen,Robert Saleh,54,25.8,1,54,23.1,1,87,63,81,48,48,71,2,45.65,76,25,48.5,-1.5,67,6,START
-15,8138,James Cook III,RB,BUF,Active,,CHI,Joe Brady,Dennis Allen,50,,0,50,,0,77,61,68,69,53,77,2,45.85,97,29.8,56.5,-3.1,66.9,7,START
-15,4034,Christian McCaffrey,RB,SF,Active,,LAC,Kyle Shanahan,Chris O'Leary,50,,0,50,,0,71,58,71,67,47,87,6,42.26,100,30.5,50.5,-10.5,65.4,8,START
-15,8151,Kenneth Walker III,RB,KC,Active,,NE,Andy Reid,Zak Kuhr,50,,0,50,,0,78,66,82,48,39,79,2,42.2,71,24,37.5,-10.5,64.9,9,START
-15,9509,Bijan Robinson,RB,ATL,Active,,WAS,Tommy Rees,Daronte Jones,50,,0,50,,0,77,56,98,31,34,76,2,39.3,45,18,41.5,5.5,63.8,10,START
-15,7611,Rhamondre Stevenson,RB,NE,Active,,KC,Josh McDaniels,Steve Spagnuolo,67,22.43,4,50,,0,72,65,77,44,36,72,2,43.88,25,13.5,37.5,10.5,63.1,11,START
-15,11586,Blake Corum,RB,LA,Active,,DAL,Sean McVay,Christian Parker,50,,0,50,,0,78,54,75,39,45,71,2,45.91,87,27.5,51.5,-3.5,62.4,12,START
-15,5967,Tony Pollard,RB,TEN,Active,Questionable,IND,Brian Daboll,Lou Anarumo,47,9.4,1,49,7.6,1,100,51,88,20,39,74,32,46.66,69,23.5,48.5,1.5,62.2,13,START
-15,8132,Tyler Allgeier,RB,ARI,Active,,NYJ,Mike LaFleur,Aaron Glenn,46,6.4,1,48,4.9,1,69,41,60,50,17,58,2,45.81,51,19.5,43.5,4.5,59.6,14,START
-15,13345,Jonah Coleman,RB,DEN,Active,,LV,Davis Webb,Rob Leonard,58,35.2,1,58,34.9,1,68,43,68,44,33,84,10,44.51,81,26.2,45.5,-6.9,58,15,START
-15,12490,Bhayshul Tuten,RB,JAX,Active,Questionable,HOU,Liam Coen,Matt Burke,56,30.3,1,54,24.7,1,74,43,71,45,61,70,36,46.95,51,19.5,42.5,3.5,57.7,16,START
-15,12533,Jacory Croskey-Merritt,RB,WAS,Active,,ATL,David Blough,Jeff Ulbrich,50,,0,49,7.7,1,56,42,58,77,50,89,6,47.16,69,23.5,41.5,-5.5,57.7,17,START
-15,11435,Emanuel Wilson,RB,SEA,Active,,PHI,Brian Fleury,Vic Fangio,50,,0,44,4.1,2,59,37,48,67,9,69,13,46.87,78,25.5,39.5,-11.5,56.6,18,START
-15,12507,Omarion Hampton,RB,LAC,Active,,SF,Mike McDaniel,Raheem Morris,50,,0,50,,0,66,38,71,28,42,75,6,38.43,54,20,50.5,10.5,56,19,START
-15,3198,Derrick Henry,RB,BAL,Active,,PIT,Declan Doyle,Patrick Graham,50,,0,57,20.95,2,66,39,72,43,53,79,6,41.28,47,18.5,39.5,2.5,55.9,20,START
-15,12527,Ashton Jeanty,RB,LV,Active,,DEN,Klint Kubiak,Vance Joseph,57,32.1,1,56,27.9,1,71,54,73,23,17,79,6,35.21,50,19.2,45.5,7.1,55,21,START
-15,7543,Travis Etienne Jr.,RB,NO,Active,,TB,Kellen Moore,Todd Bowles,43,13.43,4,48,6.1,1,59,40,61,53,48,89,2,36.08,45,18,42.5,6.5,53.2,22,START
-15,8408,Jordan Mason,RB,MIN,Active,,DET,Kevin O'Connell,Kelvin Sheppard,47,8.4,1,47,2,1,48,36,49,78,28,93,2,47.21,76,25,45.5,-4.5,53,23,START
-15,8155,Breece Hall,RB,NYJ,Active,,ARI,Frank Reich,Nick Rallis,50,,0,50,12.3,1,62,30,58,61,33,65,2,43.71,71,24,43.5,-4.5,52.5,24,START
-15,12534,Kyle Monangai,RB,CHI,Active,,BUF,Ben Johnson,Jim Leonhard,50,,0,50,,0,53,40,54,41,31,72,6,54.58,83,26.8,56.5,2.9,52.3,25,FLEX
-15,8228,Jaylen Warren,RB,PIT,Active,,BAL,Mike McCarthy,Jesse Minter,50,,0,46,6.1,2,70,27,79,45,9,87,2,36.57,58,21,39.5,-2.5,51.9,26,FLEX
-15,4199,Aaron Jones Sr.,RB,MIN,Active,,DET,Kevin O'Connell,Kelvin Sheppard,47,8.4,1,48,6,1,46,41,46,78,20,86,17,47.21,76,25,45.5,-4.5,51.6,27,FLEX
-15,9224,Chase Brown,RB,CIN,Active,,CAR,Zac Taylor,Ejiro Evero,50,,0,54,23.2,1,52,35,51,66,9,61,2,41.64,96,29.5,55.5,-3.5,51,28,FLEX
-15,6790,D'Andre Swift,RB,CHI,Active,,BUF,Ben Johnson,Jim Leonhard,50,,0,50,,0,52,47,51,41,20,67,30,54.58,83,26.8,56.5,2.9,50.9,29,FLEX
-15,5850,Josh Jacobs,RB,GB,Active,Questionable,MIA,Matt LaFleur,Jeff Hafley,50,,0,50,,0,55,29,59,47,52,43,32,47.2,89,28,42.5,-13.5,50.8,30,FLEX
-15,11576,Braelon Allen,RB,NYJ,Active,,ARI,Frank Reich,Nick Rallis,50,,0,48,4.4,1,59,26,56,61,17,91,13,43.71,71,24,43.5,-4.5,50.4,31,FLEX
-15,12474,Woody Marks,RB,HOU,Active,,JAX,Nick Caley,Anthony Campanile,53,22.1,1,50,10.1,1,52,25,55,21,31,88,6,37.88,67,23,42.5,-3.5,49.5,32,FLEX
-15,12495,Ollie Gordon II,RB,MIA,Active,Questionable,GB,Bobby Slowik,Jonathan Gannon,50,,0,50,,0,53,33,68,80,3,56,64,40.8,29,14.5,42.5,13.5,48.7,33,FLEX
-15,12512,Quinshon Judkins,RB,CLE,Active,Questionable,NYG,Todd Monken,Dennard Wilson,50,,0,49,9.4,1,51,35,57,69,27,77,64,43.03,50,19.2,41.5,3.1,48.1,34,FLEX
-15,12481,Cam Skattebo,RB,NYG,Active,,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,54,21,58,37,25,87,6,42.59,64,22.2,41.5,-2.9,47.2,35,FLEX
-15,11649,Kendall Milton,RB,CIN,Active,,CAR,Zac Taylor,Ejiro Evero,50,,0,50,,0,50,20,20,66,50,50,5,41.64,96,29.5,55.5,-3.5,46.4,36,FLEX
-15,8205,Isiah Pacheco,RB,DET,Active,,MIN,Drew Petzing,Brian Flores,57,32.8,1,51,13.4,1,55,26,53,35,38,50,30,43.46,56,20.5,45.5,4.5,45.6,37,SIT
-15,9757,Kendre Miller,RB,DAL,Active,,LAR,Brian Schottenheimer,Chris Shula,50,,0,50,,0,48,5,26,46,34,50,5,46.31,71,24,51.5,3.5,45.5,38,SIT
-15,00-0037157,Bam Knight,RB,ARI,UNKNOWN,,NYJ,Mike LaFleur,Aaron Glenn,46,6.4,1,47,2.3,1,26,13,39,50,6,79,5,45.81,51,19.5,43.5,4.5,44.9,39,SIT
-15,12489,RJ Harvey,RB,DEN,Active,,LV,Davis Webb,Rob Leonard,58,35.2,1,50,,0,26,47,27,44,6,85,17,44.51,81,26.2,45.5,-6.9,43.9,40,SIT
-15,5995,Justice Hill,RB,BAL,Active,,PIT,Declan Doyle,Patrick Graham,50,,0,48,5.2,1,33,47,36,43,16,82,13,41.28,47,18.5,39.5,2.5,43.8,41,SIT
-15,12412,Terrell Jennings,RB,NE,Active,,KC,Josh McDaniels,Steve Spagnuolo,67,22.43,4,50,,0,50,20,20,44,50,50,5,43.88,25,13.5,37.5,10.5,43.7,42,SIT
-15,4147,Samaje Perine,RB,CIN,Active,,CAR,Zac Taylor,Ejiro Evero,50,,0,48,4.4,1,32,17,35,66,25,69,17,41.64,96,29.5,55.5,-3.5,43.2,43,SIT
-15,11588,Jawhar Jordan,RB,HOU,Active,,JAX,Nick Caley,Anthony Campanile,53,22.1,1,50,12,1,38,28,39,21,9,72,5,37.88,67,23,42.5,-3.5,43.1,44,SIT
-15,12469,Dylan Sampson,RB,CLE,Active,,NYG,Todd Monken,Dennard Wilson,50,,0,50,11.8,1,34,32,32,69,6,66,6,43.03,50,19.2,41.5,3.1,41.9,45,SIT
-15,13047,Jacardia Wright,RB,SEA,Active,Out,PHI,Brian Fleury,Vic Fangio,50,,0,50,,0,50,20,20,67,50,50,100,46.87,78,25.5,39.5,-11.5,41.5,46,OUT
-15,12504,Kaleb Johnson,RB,GB,Active,,MIA,Matt LaFleur,Jeff Hafley,50,,0,50,,0,29,10,47,47,22,64,25,47.2,89,28,42.5,-13.5,40.5,47,SIT
-15,4663,Austin Ekeler,RB,WAS,Active,,ATL,David Blough,Jeff Ulbrich,50,,0,53,21,1,24,21,24,77,11,72,17,47.16,69,23.5,41.5,-5.5,40,48,SIT
-15,10219,Chris Rodriguez Jr.,RB,JAX,Active,,HOU,Liam Coen,Matt Burke,56,30.3,1,48,5.5,1,30,30,38,45,23,49,30,46.95,51,19.5,42.5,3.5,39.7,49,SIT
-15,8194,Jashaun Corbin,RB,DAL,Active,,LAR,Brian Schottenheimer,Chris Shula,50,,0,50,,0,19,10,17,46,3,81,5,46.31,71,24,51.5,3.5,39.7,50,SIT
-15,8150,Kyren Williams,RB,LA,Active,Questionable,DAL,Sean McVay,Christian Parker,50,,0,50,,0,33,23,36,39,22,43,43,45.91,87,27.5,51.5,-3.5,39.3,51,SIT
-15,00-0038098,Pierre Strong,RB,GB,UNKNOWN,,MIA,Matt LaFleur,Jeff Hafley,50,,0,50,,0,32,17,31,47,17,37,5,47.2,89,28,42.5,-13.5,39.2,52,SIT
-15,13337,Emmett Johnson,RB,KC,Active,,NE,Andy Reid,Zak Kuhr,50,,0,50,,0,30,26,38,48,19,29,21,42.2,71,24,37.5,-10.5,39.1,53,SIT
-15,11643,Jaylen Wright,RB,MIA,Active,,GB,Bobby Slowik,Jonathan Gannon,50,,0,50,,0,25,18,28,80,5,49,2,40.8,29,14.5,42.5,13.5,38.8,54,SIT
-15,4866,Saquon Barkley,RB,PHI,Active,,SEA,Sean Mannion,Mike Macdonald,50,,0,52,18.5,1,34,31,52,21,9,54,2,44.16,27,14,39.5,11.5,38.5,55,SIT
-15,13405,Kaytron Allen,RB,MIA,Active,,GB,Bobby Slowik,Jonathan Gannon,50,,0,50,,0,25,11,27,80,2,29,21,40.8,29,14.5,42.5,13.5,38.3,56,SIT
-15,13414,Kaelon Black,RB,SF,Active,,LAC,Kyle Shanahan,Chris O'Leary,50,,0,50,,0,20,18,20,67,6,54,21,42.26,100,30.5,50.5,-10.5,37.5,57,SIT
-15,12472,Raheim Sanders,RB,CLE,Active,,NYG,Todd Monken,Dennard Wilson,50,,0,50,,0,32,24,25,69,9,29,17,43.03,50,19.2,41.5,3.1,37,58,SIT
-15,13424,Seth McGowan,RB,IND,Active,Questionable,TEN,Shane Steichen,Robert Saleh,54,25.8,1,47,2.7,1,26,27,29,48,14,51,68,45.65,76,25,48.5,-1.5,36.8,59,SIT
-15,11655,Tyrone Tracy Jr.,RB,NYG,Active,,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,24,30,26,37,16,59,30,42.59,64,22.2,41.5,-2.9,36.8,60,SIT
-15,12491,Corey Kiner,RB,NE,Active,,KC,Josh McDaniels,Steve Spagnuolo,67,22.43,4,50,,0,21,6,21,44,2,79,17,43.88,25,13.5,37.5,10.5,36.6,61,SIT
-15,11729,Sione Vaki,RB,DET,Active,Questionable,MIN,Drew Petzing,Brian Flores,57,32.8,1,49,8,1,32,16,29,35,11,82,32,43.46,56,20.5,45.5,4.5,36.2,62,SIT
-15,6806,J.K. Dobbins,RB,JAX,Active,,HOU,Liam Coen,Matt Burke,56,30.3,1,48,6.9,1,17,32,25,45,12,50,21,46.95,51,19.5,42.5,3.5,35.9,63,SIT
-15,6130,Devin Singletary,RB,NYG,Active,,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,26,15,31,37,19,53,13,42.59,64,22.2,41.5,-2.9,35.6,64,SIT
-15,11370,Chris Brooks,RB,GB,Active,,MIA,Matt LaFleur,Jeff Hafley,50,,0,50,,0,16,16,17,47,3,81,13,47.2,89,28,42.5,-13.5,35.5,65,SIT
-15,11583,Jonathon Brooks,RB,CAR,Active,,CIN,Brad Idzik,Al Golden,50,,0,50,,0,23,20,24,30,9,56,13,48.46,80,26,55.5,3.5,35.4,66,SIT
-15,8143,Jerome Ford,RB,ARI,Active,,NYJ,Mike LaFleur,Aaron Glenn,46,6.4,1,50,,0,10,3,8,50,6,50,5,45.81,51,19.5,43.5,4.5,35.2,67,SIT
-15,6918,Salvon Ahmed,RB,CHI,Active,,BUF,Ben Johnson,Jim Leonhard,50,,0,50,,0,18,15,17,41,5,74,13,54.58,83,26.8,56.5,2.9,35,68,SIT
-15,2359,Ameer Abdullah,RB,JAX,Active,,HOU,Liam Coen,Matt Burke,56,30.3,1,46,0,1,28,17,33,45,11,35,21,46.95,51,19.5,42.5,3.5,34.8,69,SIT
-15,9227,Israel Abanikanda,RB,DAL,Active,,LAR,Brian Schottenheimer,Chris Shula,50,,0,50,,0,10,6,10,46,0,50,5,46.31,71,24,51.5,3.5,34.8,70,SIT
-15,00-0036567,Elijah Mitchell,RB,PHI,UNKNOWN,,SEA,Sean Mannion,Mike Macdonald,50,,0,50,,0,36,20,35,21,4,69,5,44.16,27,14,39.5,11.5,34.7,71,SIT
-15,6039,Ty Johnson,RB,BUF,Active,,CHI,Joe Brady,Dennis Allen,50,,0,50,,0,9,7,10,69,19,58,13,45.85,97,29.8,56.5,-3.1,34.3,72,SIT
-15,8181,Connor Heyward,RB,LV,Active,,DEN,Klint Kubiak,Vance Joseph,57,32.1,1,50,,0,20,20,20,23,50,50,21,35.21,50,19.2,45.5,7.1,34.1,73,SIT
-15,11579,Audric Estime,RB,NO,Active,,TB,Kellen Moore,Todd Bowles,43,13.43,4,46,1.1,1,33,14,31,53,9,42,13,36.08,45,18,42.5,6.5,34,74,SIT
-15,7021,Rico Dowdle,RB,PIT,Active,,BAL,Mike McCarthy,Jesse Minter,50,,0,50,,0,28,13,31,45,5,48,13,36.57,58,21,39.5,-2.5,34,75,SIT
-15,11199,Emari Demercado,RB,HOU,Active,,JAX,Nick Caley,Anthony Campanile,53,22.1,1,50,,0,18,7,19,21,3,32,13,37.88,67,23,42.5,-3.5,33.6,76,SIT
-15,13305,Mike Washington Jr.,RB,LV,Active,,DEN,Klint Kubiak,Vance Joseph,57,32.1,1,47,4.2,1,31,12,35,23,5,78,21,35.21,50,19.2,45.5,7.1,33.6,77,SIT
-15,9220,Evan Hull,RB,ARI,Active,,NYJ,Mike LaFleur,Aaron Glenn,46,6.4,1,50,,0,9,2,8,50,2,35,13,45.81,51,19.5,43.5,4.5,33.4,78,SIT
-15,12738,Phil Mafah,RB,NYG,Active,,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,21,6,29,37,25,50,9,42.59,64,22.2,41.5,-2.9,33.4,79,SIT
-15,00-0036893,Najee Harris,RB,NYG,UNKNOWN,,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,22,6,24,37,16,62,5,42.59,64,22.2,41.5,-2.9,33,80,SIT
-15,13603,Gregory Desrosiers,RB,LAC,Active,,SF,Mike McDaniel,Raheem Morris,50,,0,47,1.7,1,20,20,20,28,0,50,29,38.43,54,20,50.5,10.5,32.8,81,SIT
-15,12787,Josh Williams,RB,TB,Active,,NO,Zac Robinson,Brandon Staley,49,14.4,2,46,1.1,1,3,8,2,62,0,35,17,40.31,74,24.5,42.5,-6.5,32.7,82,SIT
-15,11581,MarShawn Lloyd,RB,GB,Active,,MIA,Matt LaFleur,Jeff Hafley,50,,0,50,,0,15,12,20,47,2,54,30,47.2,89,28,42.5,-13.5,32.7,83,SIT
-15,7607,Michael Carter,RB,TEN,Active,,IND,Brian Daboll,Lou Anarumo,47,9.4,1,46,7,2,16,7,16,20,16,90,5,46.66,69,23.5,48.5,1.5,31.4,84,SIT
-15,11186,Carlos Washington Jr.,RB,MIA,Active,,GB,Bobby Slowik,Jonathan Gannon,50,,0,50,,0,3,5,4,80,0,88,5,40.8,29,14.5,42.5,13.5,31.3,85,SIT
-15,00-0038738,Hunter Luepke,RB,DAL,UNKNOWN,,LAR,Brian Schottenheimer,Chris Shula,50,,0,50,,0,2,2,2,46,0,34,5,46.31,71,24,51.5,3.5,31,86,SIT
-15,9511,Keaton Mitchell,RB,LAC,Active,,SF,Mike McDaniel,Raheem Morris,50,,0,49,7.2,1,10,3,12,28,6,33,13,38.43,54,20,50.5,10.5,30.5,87,SIT
-15,7608,Khalil Herbert,RB,ATL,Active,,WAS,Tommy Rees,Daronte Jones,50,,0,50,,0,8,9,6,31,0,38,13,39.3,45,18,41.5,5.5,30,88,SIT
-15,11573,Frank Gore Jr.,RB,BUF,Active,,CHI,Joe Brady,Dennis Allen,50,,0,50,,0,3,1,5,69,0,50,5,45.85,97,29.8,56.5,-3.1,29.9,89,SIT
-15,9506,Sean Tucker,RB,TB,Active,,NO,Zac Robinson,Brandon Staley,49,14.4,2,49,9.55,2,6,4,7,62,0,32,21,40.31,74,24.5,42.5,-6.5,29.9,90,SIT
-15,11280,Brady Russell,RB,SEA,Active,,PHI,Brian Fleury,Vic Fangio,50,,0,50,,0,0,0,0,67,0,53,30,46.87,78,25.5,39.5,-11.5,29.3,91,SIT
-15,8136,Rachaad White,RB,WAS,Active,Questionable,ATL,David Blough,Jeff Ulbrich,50,,0,44,3.1,2,14,6,13,77,2,31,51,47.16,69,23.5,41.5,-5.5,29.3,92,SIT
-15,11575,Ray Davis,RB,BUF,Active,,CHI,Joe Brady,Dennis Allen,50,,0,50,,0,7,1,6,69,2,32,21,45.85,97,29.8,56.5,-3.1,29.2,93,SIT
-15,8195,Ronnie Rivers,RB,LA,Active,,DAL,Sean McVay,Christian Parker,50,,0,50,,0,17,8,11,39,0,29,21,45.91,87,27.5,51.5,-3.5,29.1,94,SIT
-15,11647,Kimani Vidal,RB,LAC,Active,Out,SF,Mike McDaniel,Raheem Morris,50,,0,50,,0,25,18,27,28,3,55,100,38.43,54,20,50.5,10.5,28.8,95,OUT
-15,12543,Tahj Brooks,RB,CIN,Active,,CAR,Zac Taylor,Ejiro Evero,50,,0,50,,0,6,2,10,66,0,28,25,41.64,96,29.5,55.5,-3.5,28.6,96,SIT
-15,12471,DJ Giddens,RB,IND,Active,,TEN,Shane Steichen,Robert Saleh,54,25.8,1,50,,0,8,5,8,48,0,52,17,45.65,76,25,48.5,-1.5,28.4,97,SIT
-15,13418,Robert Henry Jr.,RB,WAS,Active,,ATL,David Blough,Jeff Ulbrich,50,,0,50,,0,7,1,6,77,0,50,38,47.16,69,23.5,41.5,-5.5,28.1,98,SIT
-15,6931,DeeJay Dallas,RB,MIN,Active,,DET,Kevin O'Connell,Kelvin Sheppard,47,8.4,1,46,0.4,1,2,4,2,78,2,41,21,47.21,76,25,45.5,-4.5,27.9,99,SIT
-15,13403,Jam Miller,RB,ATL,Active,,WAS,Tommy Rees,Daronte Jones,50,,0,50,,0,9,5,7,31,3,62,29,39.3,45,18,41.5,5.5,27.9,100,SIT
-15,11644,Cody Schrader,RB,DEN,Active,,LV,Davis Webb,Rob Leonard,58,35.2,1,46,0.3,1,9,3,10,44,0,31,5,44.51,81,26.2,45.5,-6.9,27.8,101,SIT
-15,10235,Roschon Johnson,RB,CHI,Active,,BUF,Ben Johnson,Jim Leonhard,50,,0,50,,0,7,4,6,41,12,29,21,54.58,83,26.8,56.5,2.9,27.7,102,SIT
-15,12467,Jordan James,RB,SF,Active,,LAC,Kyle Shanahan,Chris O'Leary,50,,0,50,,0,0,0,0,67,0,52,34,42.26,100,30.5,50.5,-10.5,27.3,103,SIT
-15,8208,Tyler Badie,RB,DEN,Active,,LV,Davis Webb,Rob Leonard,58,35.2,1,50,,0,10,4,8,44,0,29,21,44.51,81,26.2,45.5,-6.9,27.3,104,SIT
-15,11577,Will Shipley,RB,PHI,Active,,SEA,Sean Mannion,Mike Macdonald,50,,0,50,,0,21,8,29,21,6,33,13,44.16,27,14,39.5,11.5,27.3,105,SIT
-15,13339,Davon Booth,RB,IND,Active,,TEN,Shane Steichen,Robert Saleh,54,25.8,1,50,,0,3,5,4,48,0,50,13,45.65,76,25,48.5,-1.5,27.2,106,SIT
-15,14026,DJ Herman,RB,MIA,Active,,GB,Bobby Slowik,Jonathan Gannon,50,,0,50,,0,3,4,3,80,0,34,29,40.8,29,14.5,42.5,13.5,27.2,107,SIT
-15,13516,Max Bredeson,RB,MIN,Active,,DET,Kevin O'Connell,Kelvin Sheppard,47,8.4,1,50,,0,2,0,3,78,2,46,38,47.21,76,25,45.5,-4.5,27.1,108,SIT
-15,9225,Tank Bigsby,RB,PHI,Active,,SEA,Sean Mannion,Mike Macdonald,50,,0,46,-0.2,1,21,8,24,21,17,28,30,44.16,27,14,39.5,11.5,26.3,109,SIT
-15,4035,Alvin Kamara,RB,NO,Active,,TB,Kellen Moore,Todd Bowles,43,13.43,4,53,13.05,4,6,5,5,53,11,65,25,36.08,45,18,42.5,6.5,26.1,110,SIT
-15,00-0033376,Patrick Ricard,RB,NYG,UNKNOWN,,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,3,3,4,37,5,58,5,42.59,64,22.2,41.5,-2.9,25.7,111,SIT
-15,12969,Lan Larison,RB,NE,Active,,KC,Josh McDaniels,Steve Spagnuolo,67,22.43,4,50,,0,5,1,5,44,3,34,25,43.88,25,13.5,37.5,10.5,25.5,112,SIT
-15,00-0033854,Dare Ogunbowale,RB,HOU,UNKNOWN,,JAX,Nick Caley,Anthony Campanile,53,22.1,1,46,0,1,3,4,3,21,0,31,5,37.88,67,23,42.5,-3.5,25.4,113,SIT
-15,11571,Isaiah Davis,RB,NYJ,Active,,ARI,Frank Reich,Nick Rallis,50,,0,47,2,1,0,0,0,61,0,54,21,43.71,71,24,43.5,-4.5,25.3,114,SIT
-15,7720,Kene Nwangwu,RB,NYJ,Active,,ARI,Frank Reich,Nick Rallis,50,,0,50,,0,0,0,0,61,0,53,30,43.71,71,24,43.5,-4.5,25,115,SIT
-15,12544,LeQuint Allen Jr.,RB,JAX,Active,,HOU,Liam Coen,Matt Burke,56,30.3,1,46,0.1,1,6,6,6,45,0,46,34,46.95,51,19.5,42.5,3.5,24.9,116,SIT
-15,00-0038614,Scott Matlock,RB,LAC,UNKNOWN,,SF,Mike McDaniel,Raheem Morris,50,,0,50,,0,0,0,0,28,0,57,5,38.43,54,20,50.5,10.5,24.9,117,SIT
-15,12897,Nate Carter,RB,KC,Active,,NE,Andy Reid,Zak Kuhr,50,,0,50,,0,3,1,4,48,0,31,9,42.2,71,24,37.5,-10.5,24.8,118,SIT
-15,12928,Amar Johnson,RB,LAC,Active,,SF,Mike McDaniel,Raheem Morris,50,,0,50,,0,0,0,0,28,0,56,9,38.43,54,20,50.5,10.5,24.7,119,SIT
-15,7204,Reggie Gilliam,RB,NE,Active,,KC,Josh McDaniels,Steve Spagnuolo,67,22.43,4,43,2.4,2,3,3,4,44,0,37,30,43.88,25,13.5,37.5,10.5,24.7,120,SIT
-15,6828,A.J. Dillon,RB,PHI,Active,,SEA,Sean Mannion,Mike Macdonald,50,,0,50,,0,15,8,8,21,2,50,5,44.16,27,14,39.5,11.5,24.5,121,SIT
-15,12531,Trevor Etienne,RB,CAR,Active,,CIN,Brad Idzik,Al Golden,50,,0,50,,0,2,0,2,30,12,39,25,48.46,80,26,55.5,3.5,24.4,122,SIT
-15,13419,Jaydn Ott,RB,KC,Active,,NE,Andy Reid,Zak Kuhr,50,,0,50,,0,6,1,5,48,0,28,29,42.2,71,24,37.5,-10.5,24.3,123,SIT
-15,8139,Zamir White,RB,NO,Active,,TB,Kellen Moore,Todd Bowles,43,13.43,4,50,,0,3,2,3,53,0,50,5,36.08,45,18,42.5,6.5,23.7,124,SIT
-15,12516,Kalel Mullings,RB,TEN,Active,,IND,Brian Daboll,Lou Anarumo,47,9.4,1,50,,0,3,1,6,20,0,50,9,46.66,69,23.5,48.5,1.5,23.6,125,SIT
-15,13288,Nicholas Singleton,RB,TEN,Active,,IND,Brian Daboll,Lou Anarumo,47,9.4,1,50,,0,3,2,3,20,5,56,21,46.66,69,23.5,48.5,1.5,23.6,126,SIT
-15,12939,Anthony Tyus III,RB,CAR,Active,,CIN,Brad Idzik,Al Golden,50,,0,50,,0,0,0,0,30,0,52,34,48.46,80,26,55.5,3.5,23.1,127,SIT
-15,12356,Jabari Small,RB,DET,Active,,MIN,Drew Petzing,Brian Flores,57,32.8,1,50,,0,0,0,0,35,0,50,5,43.46,56,20.5,45.5,4.5,23.1,128,SIT
-15,13423,Eli Heidenreich,RB,PIT,Active,,BAL,Mike McCarthy,Jesse Minter,50,,0,50,,0,0,0,0,45,0,52,38,36.57,58,21,39.5,-2.5,22.6,129,SIT
-15,11237,Jacob Saylors,RB,DET,Active,,MIN,Drew Petzing,Brian Flores,57,32.8,1,46,0,1,2,2,2,35,2,30,13,43.46,56,20.5,45.5,4.5,22.6,130,SIT
-15,9510,Lew Nichols,RB,PIT,Active,,BAL,Mike McCarthy,Jesse Minter,50,,0,50,,0,2,0,2,45,3,29,21,36.57,58,21,39.5,-2.5,22.2,131,SIT
-15,11570,Rasheen Ali,RB,BAL,Active,,PIT,Declan Doyle,Patrick Graham,50,,0,50,,0,0,0,0,43,0,54,21,41.28,47,18.5,39.5,2.5,22.1,132,SIT
-15,8254,Julius Chestnut,RB,TEN,Active,,IND,Brian Daboll,Lou Anarumo,47,9.4,1,46,0,1,0,0,0,20,0,54,21,46.66,69,23.5,48.5,1.5,21.6,133,SIT
-15,11582,Carson Steele,RB,PHI,Active,,SEA,Sean Mannion,Mike Macdonald,50,,0,50,,0,3,2,2,21,0,37,5,44.16,27,14,39.5,11.5,19.9,134,SIT
-15,11574,Dylan Laube,RB,LV,Active,,DEN,Klint Kubiak,Vance Joseph,57,32.1,1,46,0,1,2,2,2,23,0,28,30,35.21,50,19.2,45.5,7.1,19.5,135,SIT
-15,00-0040586,Jaydon Blue,RB,PHI,UNKNOWN,,SEA,Sean Mannion,Mike Macdonald,50,,0,50,,0,1,2,1,21,0,37,5,44.16,27,14,39.5,11.5,19.5,136,SIT
-15,6794,Justin Jefferson,WR,MIN,Active,,DET,Kevin O'Connell,Kelvin Sheppard,49,27,1,53,14.3,1,100,85,44,59,12,75,2,47.96,76,25,45.5,-4.5,66.2,1,START
-15,6786,CeeDee Lamb,WR,DAL,Active,,LAR,Brian Schottenheimer,Chris Shula,50,,0,50,,0,67,85,35,50,23,89,2,54.25,71,24,51.5,3.5,60.8,2,START
-15,8112,Drake London,WR,ATL,Active,,WAS,Tommy Rees,Daronte Jones,50,,0,50,,0,72,79,35,65,19,86,2,52.17,45,18,41.5,5.5,59.3,3,START
-15,13279,Carnell Tate,WR,TEN,Active,,IND,Brian Daboll,Lou Anarumo,48,25.5,1,55,19,1,63,91,30,54,8,87,10,43.17,69,23.5,48.5,1.5,58.6,4,START
-15,7564,Ja'Marr Chase,WR,CIN,Active,,CAR,Zac Taylor,Ejiro Evero,50,,0,54,17.5,1,78,56,36,80,12,50,2,42.39,96,29.5,55.5,-3.5,58,5,START
-15,9488,Jaxon Smith-Njigba,WR,SEA,Active,,PHI,Brian Fleury,Vic Fangio,50,,0,50,,0,43,88,35,76,5,61,2,33.66,78,25.5,39.5,-11.5,56,6,START
-15,5947,Jakobi Meyers,WR,JAX,Active,,HOU,Liam Coen,Matt Burke,47,23.7,1,53,13.3,1,76,63,40,34,31,78,6,52.77,51,19.5,42.5,3.5,55.8,7,START
-15,7547,Amon-Ra St. Brown,WR,DET,Active,,MIN,Drew Petzing,Brian Flores,50,29.6,1,52,12.6,1,70,70,34,33,19,83,2,47.74,56,20.5,45.5,4.5,54.8,8,START
-15,9997,Zay Flowers,WR,BAL,Active,Questionable,PIT,Declan Doyle,Patrick Graham,50,,0,57,22.1,1,67,71,37,49,8,87,32,53.57,47,18.5,39.5,2.5,54.4,9,START
-15,11620,Rome Odunze,WR,CHI,Active,,BUF,Ben Johnson,Jim Leonhard,50,,0,50,,0,48,80,24,51,8,79,2,48.28,83,26.8,56.5,2.9,54.2,10,START
-15,8167,Christian Watson,WR,GB,Active,,MIA,Matt LaFleur,Jeff Hafley,50,,0,50,,0,48,64,23,67,8,77,13,51.78,89,28,42.5,-13.5,52.5,11,START
-15,8134,Khalil Shakir,WR,BUF,Active,,CHI,Joe Brady,Dennis Allen,50,,0,50,,0,50,57,28,53,11,74,13,55.02,97,29.8,56.5,-3.1,51.9,12,START
-15,12501,Matthew Golden,WR,GB,Active,,MIA,Matt LaFleur,Jeff Hafley,50,,0,50,,0,43,67,22,67,6,67,6,51.78,89,28,42.5,-13.5,51.8,13,START
-15,9487,Parker Washington,WR,JAX,Active,Questionable,HOU,Liam Coen,Matt Burke,47,23.7,1,51,10.4,1,72,72,31,34,16,66,60,52.77,51,19.5,42.5,3.5,51.4,14,START
-15,12526,Tetairoa McMillan,WR,CAR,Active,,CIN,Brad Idzik,Al Golden,50,,0,50,,0,48,62,23,49,20,83,6,46.59,80,26,55.5,3.5,51.3,15,START
-15,12492,Pat Bryant,WR,DEN,Active,,LV,Davis Webb,Rob Leonard,46,21,1,49,6.2,1,46,69,22,56,14,71,17,49.7,81,26.2,45.5,-6.9,51.1,16,START
-15,8137,George Pickens,WR,DAL,Active,,LAR,Brian Schottenheimer,Chris Shula,50,,0,50,,0,54,49,28,50,23,65,13,54.25,71,24,51.5,3.5,49.4,17,START
-15,8144,Chris Olave,WR,NO,Active,,TB,Kellen Moore,Todd Bowles,30,22.65,4,46,6.78,4,63,59,31,56,5,70,2,46.14,45,18,42.5,6.5,48.9,18,START
-15,5872,Deebo Samuel Sr.,WR,SF,Active,Questionable,LAC,Kyle Shanahan,Chris O'Leary,50,,0,50,,0,61,46,34,38,9,68,47,48.07,100,30.5,50.5,-10.5,48.7,19,START
-15,12718,Konata Mumpfield,WR,LA,Active,Questionable,DAL,Sean McVay,Christian Parker,50,,0,50,,0,35,32,21,76,0,78,36,39.53,87,27.5,51.5,-3.5,48.4,20,START
-15,7569,Nico Collins,WR,HOU,Active,,JAX,Nick Caley,Anthony Campanile,58,44.6,1,51,10.9,1,52,43,19,68,8,80,2,46.39,67,23,42.5,-3.5,48,21,START
-15,12514,Emeka Egbuka,WR,TB,Active,,NO,Zac Robinson,Brandon Staley,49,27.85,2,46,5,2,48,48,21,64,12,75,6,43.88,74,24.5,42.5,-6.5,47.6,22,START
-15,7525,DeVonta Smith,WR,PHI,Active,,SEA,Sean Mannion,Mike Macdonald,50,,0,50,,0,57,70,31,40,5,49,2,42.07,27,14,39.5,11.5,47.5,23,START
-15,11646,Jalen Coker,WR,CAR,Active,,CIN,Brad Idzik,Al Golden,50,,0,50,,0,46,56,23,49,9,61,13,46.59,80,26,55.5,3.5,47.4,24,START
-15,4983,DJ Moore,WR,BUF,Active,,CHI,Joe Brady,Dennis Allen,50,,0,44,2.25,2,43,39,25,53,17,62,2,55.02,97,29.8,56.5,-3.1,47,25,FLEX
-15,13298,KC Concepcion Jr.,WR,CLE,Active,,NYG,Todd Monken,Dennard Wilson,50,,0,50,,0,48,54,24,57,8,74,10,48.09,50,19.2,41.5,3.1,46.9,26,FLEX
-15,6801,Tee Higgins,WR,CIN,Active,,CAR,Zac Taylor,Ejiro Evero,50,,0,52,12,1,33,38,15,80,17,74,13,42.39,96,29.5,55.5,-3.5,46,27,FLEX
-15,8148,Jameson Williams,WR,DET,Active,,MIN,Drew Petzing,Brian Flores,50,29.6,1,54,17,1,52,58,24,33,12,51,13,47.74,56,20.5,45.5,4.5,45.9,28,FLEX
-15,11635,Ladd McConkey,WR,LAC,Active,,SF,Mike McDaniel,Raheem Morris,50,,0,50,,0,48,49,27,48,9,76,2,40.24,54,20,50.5,10.5,45.8,29,FLEX
-15,13670,Harrison Wallace III,WR,ARI,Active,,NYJ,Mike LaFleur,Aaron Glenn,55,39.6,1,50,,0,48,44,28,43,5,63,21,37.98,51,19.5,43.5,4.5,45.7,30,FLEX
-15,5846,DK Metcalf,WR,PIT,Active,,BAL,Mike McCarthy,Jesse Minter,50,,0,49,6.5,1,37,41,26,72,0,87,2,41.74,58,21,39.5,-2.5,44.7,31,FLEX
-15,13276,Omar Cooper Jr.,WR,NYJ,Active,,ARI,Frank Reich,Nick Rallis,50,,0,50,,0,46,49,22,52,6,56,29,51.29,71,24,43.5,-4.5,44.7,32,FLEX
-15,7526,Jaylen Waddle,WR,DEN,Active,,LV,Davis Webb,Rob Leonard,46,21,1,50,9.1,1,41,37,19,56,3,86,2,49.7,81,26.2,45.5,-6.9,44.5,33,FLEX
-15,8146,Garrett Wilson,WR,NYJ,Active,,ARI,Frank Reich,Nick Rallis,50,,0,50,9.1,1,39,36,24,52,8,81,2,51.29,71,24,43.5,-4.5,44.1,34,FLEX
-15,13317,Ted Hurst III,WR,TB,Active,,NO,Zac Robinson,Brandon Staley,49,27.85,2,50,,0,39,46,15,64,17,55,21,43.88,74,24.5,42.5,-6.5,44.1,35,FLEX
-15,11628,Marvin Harrison Jr.,WR,HOU,Active,,JAX,Nick Caley,Anthony Campanile,58,44.6,1,49,6.4,1,39,40,14,68,3,75,13,46.39,67,23,42.5,-3.5,43.5,36,FLEX
-15,12519,Luther Burden III,WR,CHI,Active,,BUF,Ben Johnson,Jim Leonhard,50,,0,50,,0,41,36,21,51,3,79,17,48.28,83,26.8,56.5,2.9,43.4,37,SIT
-15,6957,James Proche II,WR,TEN,Active,,IND,Brian Daboll,Lou Anarumo,48,25.5,1,50,,0,50,20,20,54,50,50,9,43.17,69,23.5,48.5,1.5,43.3,38,SIT
-15,11632,Malik Nabers,WR,NYG,Active,,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,46,36,25,43,8,76,2,33.78,64,22.2,41.5,-2.9,42.5,39,SIT
-15,2449,Stefon Diggs,WR,WAS,Active,,ATL,David Blough,Jeff Ulbrich,50,,0,65,13.1,4,37,34,24,38,6,78,10,44.89,69,23.5,41.5,-5.5,41.8,40,SIT
-15,10218,Xavier Hutchinson,WR,HOU,Active,Questionable,JAX,Nick Caley,Anthony Campanile,58,44.6,1,47,3,1,43,37,16,68,6,52,51,46.39,67,23,42.5,-3.5,41.1,41,SIT
-15,11834,Devaughn Vele,WR,NO,Active,,TB,Kellen Moore,Todd Bowles,30,22.65,4,46,4.5,2,37,36,19,56,28,75,13,46.14,45,18,42.5,6.5,40.8,42,SIT
-15,7562,Tutu Atwell,WR,LA,Active,,DAL,Sean McVay,Christian Parker,50,,0,50,,0,17,17,9,76,0,51,21,39.53,87,27.5,51.5,-3.5,40.5,43,SIT
-15,13270,CJ Daniels,WR,LA,Active,,DAL,Sean McVay,Christian Parker,50,,0,50,,0,15,7,9,76,15,64,21,39.53,87,27.5,51.5,-3.5,40.2,44,SIT
-15,6783,Jerry Jeudy,WR,CLE,Active,,NYG,Todd Monken,Dennard Wilson,50,,0,54,16.6,1,30,39,15,57,14,57,21,48.09,50,19.2,41.5,3.1,39.5,45,SIT
-15,9500,Josh Downs,WR,KC,Active,,NE,Andy Reid,Zak Kuhr,50,,0,50,,0,41,27,18,42,9,53,13,53.48,71,24,37.5,-10.5,39.4,46,SIT
-15,9756,Jordan Addison,WR,MIN,Active,,DET,Kevin O'Connell,Kelvin Sheppard,49,27,1,51,9.6,1,30,25,13,59,8,76,13,47.96,76,25,45.5,-4.5,39.2,47,SIT
-15,3634,Kalif Raymond,WR,CHI,Active,,BUF,Ben Johnson,Jim Leonhard,50,,0,50,,0,37,28,20,51,0,53,25,48.28,83,26.8,56.5,2.9,39.2,48,SIT
-15,2216,Mike Evans,WR,SF,Active,Questionable,LAC,Kyle Shanahan,Chris O'Leary,50,,0,50,,0,37,22,18,38,16,63,40,48.07,100,30.5,50.5,-10.5,39.1,49,SIT
-15,10229,Rashee Rice,WR,KC,Active,,NE,Andy Reid,Zak Kuhr,50,,0,50,,0,35,22,16,42,11,77,2,53.48,71,24,37.5,-10.5,39.1,50,SIT
-15,13296,Caleb Douglas,WR,MIA,Active,Questionable,GB,Bobby Slowik,Jonathan Gannon,50,,0,50,,0,41,37,20,47,16,71,40,47.34,29,14.5,42.5,13.5,39,51,SIT
-15,4037,Chris Godwin Jr.,WR,TB,Active,,NO,Zac Robinson,Brandon Staley,49,27.85,2,51,10.5,1,35,25,16,64,8,68,34,43.88,74,24.5,42.5,-6.5,39,52,SIT
-15,1479,Keenan Allen,WR,SF,Active,,LAC,Kyle Shanahan,Chris O'Leary,50,,0,50,,0,28,38,14,38,5,47,29,48.07,100,30.5,50.5,-10.5,38.9,53,SIT
-15,11168,Xavier Smith,WR,LA,Active,,DAL,Sean McVay,Christian Parker,50,,0,50,,0,15,7,8,76,5,66,30,39.53,87,27.5,51.5,-3.5,38.9,54,SIT
-15,11762,Anthony Gould,WR,IND,Active,,TEN,Shane Steichen,Robert Saleh,54,35.8,1,46,0,1,22,30,12,61,6,72,13,52.03,76,25,48.5,-1.5,38.8,55,SIT
-15,13394,Josh Cameron,WR,JAX,Active,,HOU,Liam Coen,Matt Burke,47,23.7,1,46,0,1,39,29,21,34,14,81,21,52.77,51,19.5,42.5,3.5,38.8,56,SIT
-15,13285,Malachi Fields,WR,NYG,Active,,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,41,34,23,43,3,53,21,33.78,64,22.2,41.5,-2.9,38.7,57,SIT
-15,7812,Simi Fehoko,WR,ARI,Active,,NYJ,Mike LaFleur,Aaron Glenn,55,39.6,1,50,,0,35,22,20,43,5,52,2,37.98,51,19.5,43.5,4.5,38.7,58,SIT
-15,12482,Savion Williams,WR,GB,Active,,MIA,Matt LaFleur,Jeff Hafley,50,,0,50,,0,33,18,19,67,0,52,25,51.78,89,28,42.5,-13.5,38.5,59,SIT
-15,13301,Antonio Williams,WR,WAS,Active,Questionable,ATL,David Blough,Jeff Ulbrich,50,,0,50,,0,37,48,18,38,5,41,68,44.89,69,23.5,41.5,-5.5,38.3,60,SIT
-15,10213,Tre Tucker,WR,LV,Active,,DEN,Klint Kubiak,Vance Joseph,52,32.4,1,49,7,1,41,36,20,39,0,55,2,37.41,50,19.2,45.5,7.1,38.3,61,SIT
-15,12499,Elic Ayomanor,WR,TEN,Active,,IND,Brian Daboll,Lou Anarumo,48,25.5,1,47,1.3,1,24,35,11,54,6,80,17,43.17,69,23.5,48.5,1.5,38.2,62,SIT
-15,11625,Adonai Mitchell,WR,NYJ,Active,Questionable,ARI,Frank Reich,Nick Rallis,50,,0,50,,0,28,33,17,52,5,65,43,51.29,71,24,43.5,-4.5,38.1,63,SIT
-15,9504,Kayshon Boutte,WR,HOU,Active,,JAX,Nick Caley,Anthony Campanile,58,44.6,1,48,3.6,1,17,48,8,68,2,37,30,46.39,67,23,42.5,-3.5,38,64,SIT
-15,9754,Quentin Johnston,WR,LAC,Active,,SF,Mike McDaniel,Raheem Morris,50,,0,50,,0,33,38,19,48,2,47,13,40.24,54,20,50.5,10.5,37.8,65,SIT
-15,11783,Ryan Flournoy,WR,DAL,Active,,LAR,Brian Schottenheimer,Chris Shula,50,,0,50,,0,28,34,12,50,9,42,21,54.25,71,24,51.5,3.5,37.7,66,SIT
-15,10226,Andrei Iosivas,WR,CIN,Active,,CAR,Zac Taylor,Ejiro Evero,50,,0,48,3.9,1,22,19,11,80,8,51,21,42.39,96,29.5,55.5,-3.5,37.6,67,SIT
-15,9502,Tank Dell,WR,HOU,Active,Questionable,JAX,Nick Caley,Anthony Campanile,58,44.6,1,50,,0,33,27,13,68,2,65,60,46.39,67,23,42.5,-3.5,37.4,68,SIT
-15,13297,Reggie Virgil,WR,ARI,Active,,NYJ,Mike LaFleur,Aaron Glenn,55,39.6,1,50,,0,24,34,13,43,8,47,29,37.98,51,19.5,43.5,4.5,37.2,69,SIT
-15,13311,Chris Bell,WR,MIA,Active,,GB,Bobby Slowik,Jonathan Gannon,50,,0,50,,0,41,26,20,47,0,73,21,47.34,29,14.5,42.5,13.5,36.4,70,SIT
-15,12530,Travis Hunter,WR,JAX,Active,,HOU,Liam Coen,Matt Burke,47,23.7,1,50,,0,20,20,20,34,50,50,6,52.77,51,19.5,42.5,3.5,36.4,71,SIT
-15,13294,Makai Lemon,WR,PHI,Active,,SEA,Sean Mannion,Mike Macdonald,50,,0,50,,0,33,36,18,40,3,74,21,42.07,27,14,39.5,11.5,36,72,SIT
-15,4039,Cooper Kupp,WR,SEA,Active,,PHI,Brian Fleury,Vic Fangio,50,,0,56,20,1,15,28,11,76,8,39,21,33.66,78,25.5,39.5,-11.5,35.9,73,SIT
-15,8204,Bo Melton,WR,GB,Active,,MIA,Matt LaFleur,Jeff Hafley,50,,0,50,,0,17,18,11,67,6,50,30,51.78,89,28,42.5,-13.5,35.2,74,SIT
-15,5045,Courtland Sutton,WR,DEN,Active,,LV,Davis Webb,Rob Leonard,46,21,1,46,0,1,35,6,15,56,17,46,25,49.7,81,26.2,45.5,-6.9,35.1,75,SIT
-15,3155,Laquon Treadwell,WR,IND,Active,,TEN,Shane Steichen,Robert Saleh,54,35.8,1,48,4.1,1,24,15,13,61,5,38,6,52.03,76,25,48.5,-1.5,35,76,SIT
-15,13281,Jordyn Tyson,WR,NO,Active,,TB,Kellen Moore,Todd Bowles,30,22.65,4,50,,0,30,29,14,56,6,66,29,46.14,45,18,42.5,6.5,34.9,77,SIT
-15,13274,Germie Bernard,WR,PIT,Active,,BAL,Mike McCarthy,Jesse Minter,50,,0,50,,0,20,16,14,72,8,64,21,41.74,58,21,39.5,-2.5,34.5,78,SIT
-15,8917,KaVontae Turpin,WR,DAL,Active,Questionable,LAR,Brian Schottenheimer,Chris Shula,50,,0,50,,0,24,29,11,50,0,61,64,54.25,71,24,51.5,3.5,34.4,79,SIT
-15,8119,Jahan Dotson,WR,ATL,Active,,WAS,Tommy Rees,Daronte Jones,50,,0,50,,0,26,17,11,65,6,57,13,52.17,45,18,41.5,5.5,34.3,80,SIT
-15,6386,Alex Bachman,WR,LA,Active,,DAL,Sean McVay,Christian Parker,50,,0,50,,0,0,0,0,76,0,56,9,39.53,87,27.5,51.5,-3.5,34.2,81,SIT
-15,13293,Ja'Kobi Lane,WR,BAL,Active,,PIT,Declan Doyle,Patrick Graham,50,,0,50,,0,33,24,12,49,8,32,21,53.57,47,18.5,39.5,2.5,34.2,82,SIT
-15,3286,Demarcus Robinson,WR,SF,Active,,LAC,Kyle Shanahan,Chris O'Leary,50,,0,50,,0,17,17,12,38,8,60,34,48.07,100,30.5,50.5,-10.5,33.7,83,SIT
-15,13477,Colbie Young,WR,CIN,Active,,CAR,Zac Taylor,Ejiro Evero,50,,0,50,,0,11,14,5,80,9,50,38,42.39,96,29.5,55.5,-3.5,33.6,84,SIT
-15,00-0038839,Mitchell Tinsley,WR,CIN,UNKNOWN,,CAR,Zac Taylor,Ejiro Evero,50,,0,50,,0,9,4,4,80,8,62,5,42.39,96,29.5,55.5,-3.5,33.2,85,SIT
-15,12483,Jack Bech,WR,LV,Active,Questionable,DEN,Klint Kubiak,Vance Joseph,52,32.4,1,57,22.8,1,26,38,12,39,6,27,47,37.41,50,19.2,45.5,7.1,33,86,SIT
-15,00-0036259,Jauan Jennings,WR,MIN,UNKNOWN,,DET,Kevin O'Connell,Kelvin Sheppard,49,27,1,47,3.1,1,20,12,8,59,2,54,5,47.96,76,25,45.5,-4.5,33,87,SIT
-15,13011,Brennan Presley,WR,LA,Active,,DAL,Sean McVay,Christian Parker,50,,0,50,,0,0,0,0,76,0,52,34,39.53,87,27.5,51.5,-3.5,32.9,88,SIT
-15,7571,Rashod Bateman,WR,BAL,Active,,PIT,Declan Doyle,Patrick Graham,50,,0,49,7,1,26,26,11,49,2,42,30,53.57,47,18.5,39.5,2.5,32.9,89,SIT
-15,11637,Keon Coleman,WR,BUF,Active,,CHI,Joe Brady,Dennis Allen,50,,0,50,,0,20,7,9,53,0,50,21,55.02,97,29.8,56.5,-3.1,32.8,90,SIT
-15,4177,Mack Hollins,WR,NE,Active,,KC,Josh McDaniels,Steve Spagnuolo,54,30.1,4,33,2.73,3,37,30,21,20,5,63,21,41.39,25,13.5,37.5,10.5,32.8,91,SIT
-15,00-0036988,Josh Palmer,WR,BUF,INACTIVE,,CHI,Joe Brady,Dennis Allen,50,,0,50,,0,15,7,8,53,5,44,5,55.02,97,29.8,56.5,-3.1,32.7,92,SIT
-15,13411,Zavion Thomas,WR,CHI,Active,,BUF,Ben Johnson,Jim Leonhard,50,,0,50,,0,15,27,9,51,0,33,38,48.28,83,26.8,56.5,2.9,32.6,93,SIT
-15,9501,DeMario Douglas,WR,NE,Active,,KC,Josh McDaniels,Steve Spagnuolo,54,30.1,4,49,6.3,1,33,29,20,20,0,66,21,41.39,25,13.5,37.5,10.5,32.5,94,SIT
-15,13264,Dohnte Meyers,WR,CIN,Active,,CAR,Zac Taylor,Ejiro Evero,50,,0,50,,0,11,8,5,80,0,66,38,42.39,96,29.5,55.5,-3.5,32.5,95,SIT
-15,13075,Myles Price,WR,MIN,Active,Questionable,DET,Kevin O'Connell,Kelvin Sheppard,49,27,1,46,0,1,20,25,9,59,5,40,64,47.96,76,25,45.5,-4.5,32.5,96,SIT
-15,3200,Sterling Shepard,WR,NYJ,Active,,ARI,Frank Reich,Nick Rallis,50,,0,42,1.45,2,9,21,6,52,17,50,13,51.29,71,24,43.5,-4.5,32.5,97,SIT
-15,6927,Quez Watkins,WR,IND,Active,,TEN,Shane Steichen,Robert Saleh,54,35.8,1,50,,0,13,18,7,61,0,47,30,52.03,76,25,48.5,-1.5,32.2,98,SIT
-15,2197,Brandin Cooks,WR,SF,Active,,LAC,Kyle Shanahan,Chris O'Leary,50,,0,50,,0,15,11,8,38,5,75,38,48.07,100,30.5,50.5,-10.5,32.1,99,SIT
-15,13338,Kevin Coleman Jr.,WR,MIA,Active,,GB,Bobby Slowik,Jonathan Gannon,50,,0,50,,0,30,19,15,47,6,58,29,47.34,29,14.5,42.5,13.5,32.1,100,SIT
-15,8676,Rashid Shaheed,WR,SEA,Active,,PHI,Brian Fleury,Vic Fangio,50,,0,46,0,1,13,9,13,76,6,47,21,33.66,78,25.5,39.5,-11.5,31.9,101,SIT
-15,12497,Tory Horton,WR,SEA,Active,,PHI,Brian Fleury,Vic Fangio,50,,0,50,,0,20,12,9,76,6,30,34,33.66,78,25.5,39.5,-11.5,31.8,102,SIT
-15,13320,Zachariah Branch,WR,ATL,Active,,WAS,Tommy Rees,Daronte Jones,50,,0,50,,0,26,11,12,65,8,34,29,52.17,45,18,41.5,5.5,31.6,103,SIT
-15,13413,Cyrus Allen,WR,KC,Active,,NE,Andy Reid,Zak Kuhr,50,,0,50,,0,17,21,8,42,3,51,38,53.48,71,24,37.5,-10.5,31.5,104,SIT
-15,4981,Calvin Ridley,WR,TEN,Active,,IND,Brian Daboll,Lou Anarumo,48,25.5,1,46,0,1,17,24,9,54,3,28,25,43.17,69,23.5,48.5,1.5,31.4,105,SIT
-15,12509,Tre' Harris,WR,LAC,Active,Questionable,SF,Mike McDaniel,Raheem Morris,50,,0,50,,0,28,23,16,48,2,42,64,40.24,54,20,50.5,10.5,31.4,106,SIT
-15,6427,Ashton Dulin,WR,IND,Active,Questionable,TEN,Shane Steichen,Robert Saleh,54,35.8,1,50,,0,17,11,10,61,6,42,51,52.03,76,25,48.5,-1.5,31.3,107,SIT
-15,11630,Roman Wilson,WR,PIT,Active,,BAL,Mike McCarthy,Jesse Minter,50,,0,52,11.5,1,7,14,5,72,3,82,30,41.74,58,21,39.5,-2.5,31.2,108,SIT
-15,5938,Lil'Jordan Humphrey,WR,DEN,Active,,LV,Davis Webb,Rob Leonard,46,21,1,50,,0,9,6,6,56,0,76,5,49.7,81,26.2,45.5,-6.9,31.1,109,SIT
-15,11624,Xavier Worthy,WR,KC,Active,,NE,Andy Reid,Zak Kuhr,50,,0,50,,0,20,10,9,42,2,57,21,53.48,71,24,37.5,-10.5,31,110,SIT
-15,11618,Jalen McMillan,WR,TB,Active,,NO,Zac Robinson,Brandon Staley,49,27.85,2,50,,0,15,13,7,64,2,43,30,43.88,74,24.5,42.5,-6.5,30.8,111,SIT
-15,8147,John Metchie III,WR,CAR,Active,,CIN,Brad Idzik,Al Golden,50,,0,50,,0,13,9,6,49,3,67,21,46.59,80,26,55.5,3.5,30.7,112,SIT
-15,6819,Michael Pittman Jr.,WR,PIT,Active,,BAL,Mike McCarthy,Jesse Minter,50,,0,55,18.8,1,11,10,9,72,0,58,21,41.74,58,21,39.5,-2.5,30.6,113,SIT
-15,12485,Tez Johnson,WR,TB,Active,,NO,Zac Robinson,Brandon Staley,49,27.85,2,50,9.3,1,20,7,7,64,0,45,25,43.88,74,24.5,42.5,-6.5,30.6,114,SIT
-15,7521,Chris Blair,WR,ATL,Active,,WAS,Tommy Rees,Daronte Jones,50,,0,50,,0,20,9,8,65,8,49,30,52.17,45,18,41.5,5.5,30.5,115,SIT
-15,8121,Romeo Doubs,WR,NE,Active,,KC,Josh McDaniels,Steve Spagnuolo,54,30.1,4,51,11.2,1,22,29,11,20,5,49,2,41.39,25,13.5,37.5,10.5,30.2,116,SIT
-15,11608,Isaiah Williams,WR,NYJ,Active,,ARI,Frank Reich,Nick Rallis,50,,0,50,,0,22,9,10,52,2,28,30,51.29,71,24,43.5,-4.5,30.1,117,SIT
-15,7496,Nick Westbrook-Ikhine,WR,IND,Active,,TEN,Shane Steichen,Robert Saleh,54,35.8,1,50,,0,7,0,4,61,0,76,5,52.03,76,25,48.5,-1.5,30.1,118,SIT
-15,11377,Tyrell Shavers,WR,BUF,Active,,CHI,Joe Brady,Dennis Allen,50,,0,50,,0,9,12,4,53,3,28,30,55.02,97,29.8,56.5,-3.1,30.1,119,SIT
-15,8135,Treylon Burks,WR,WAS,Active,,ATL,David Blough,Jeff Ulbrich,50,,0,46,0,1,13,15,8,38,2,52,13,44.89,69,23.5,41.5,-5.5,29.5,120,SIT
-15,7865,Brandon Smith,WR,PIT,Active,,BAL,Mike McCarthy,Jesse Minter,50,,0,50,,0,11,9,6,72,0,37,5,41.74,58,21,39.5,-2.5,29.4,121,SIT
-15,12848,Josh Kelly,WR,HOU,Active,,JAX,Nick Caley,Anthony Campanile,58,44.6,1,50,,0,7,6,3,68,0,50,9,46.39,67,23,42.5,-3.5,29.4,122,SIT
-15,8180,Jalen Nailor,WR,LV,Active,Questionable,DEN,Klint Kubiak,Vance Joseph,52,32.4,1,47,2.6,1,28,6,13,39,11,71,51,37.41,50,19.2,45.5,7.1,29.3,123,SIT
-15,12496,Tai Felton,WR,MIN,Active,,DET,Kevin O'Connell,Kelvin Sheppard,49,27,1,46,0,1,13,11,6,59,3,28,25,47.96,76,25,45.5,-4.5,29.3,124,SIT
-15,11627,Troy Franklin,WR,DEN,Active,,LV,Davis Webb,Rob Leonard,46,21,1,46,0,1,11,10,6,56,0,46,30,49.7,81,26.2,45.5,-6.9,29.3,125,SIT
-15,13402,Skyler Bell,WR,BUF,Active,,CHI,Joe Brady,Dennis Allen,50,,0,50,,0,9,0,6,53,4,54,38,55.02,97,29.8,56.5,-3.1,29.2,126,SIT
-15,12634,Jordan Watkins,WR,SF,Active,,LAC,Kyle Shanahan,Chris O'Leary,50,,0,50,,0,11,12,6,38,5,27,34,48.07,100,30.5,50.5,-10.5,29.1,127,SIT
-15,13346,Denzel Boston,WR,CLE,Active,Questionable,NYG,Todd Monken,Dennard Wilson,50,,0,50,,0,11,10,5,57,9,79,51,48.09,50,19.2,41.5,3.1,29,128,SIT
-15,8756,Brandon Johnson,WR,PIT,Active,,BAL,Mike McCarthy,Jesse Minter,50,,0,50,,0,7,7,5,72,0,50,5,41.74,58,21,39.5,-2.5,28.9,129,SIT
-15,13333,Deion Burks,WR,IND,Active,,TEN,Shane Steichen,Robert Saleh,54,35.8,1,49,6.8,1,11,6,6,61,0,41,38,52.03,76,25,48.5,-1.5,28.8,130,SIT
-15,9494,Marvin Mims Jr.,WR,DEN,Active,,LV,Davis Webb,Rob Leonard,46,21,1,49,5.7,1,13,7,7,56,2,28,30,49.7,81,26.2,45.5,-6.9,28.6,131,SIT
-15,13541,Lewis Bond,WR,HOU,Active,,JAX,Nick Caley,Anthony Campanile,58,44.6,1,50,,0,7,0,4,68,0,50,13,46.39,67,23,42.5,-3.5,28.5,132,SIT
-15,3269,Chris Moore,WR,BAL,Active,,PIT,Declan Doyle,Patrick Graham,50,,0,49,7.25,2,11,11,6,49,9,41,13,53.57,47,18.5,39.5,2.5,28.4,133,SIT
-15,12829,Coleman Owen,WR,GB,Active,,MIA,Matt LaFleur,Jeff Hafley,50,,0,50,,0,2,4,1,67,0,31,9,51.78,89,28,42.5,-13.5,28.3,134,SIT
-15,5773,KhaDarel Hodge,WR,SF,Active,,LAC,Kyle Shanahan,Chris O'Leary,50,,0,50,,0,4,7,3,38,0,38,9,48.07,100,30.5,50.5,-10.5,27.9,135,SIT
-15,8117,Jalen Tolbert,WR,MIA,Active,,GB,Bobby Slowik,Jonathan Gannon,50,,0,50,,0,20,14,9,47,8,34,30,47.34,29,14.5,42.5,13.5,27.8,136,SIT
-15,7090,Darnell Mooney,WR,NYG,Active,Questionable,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,17,18,9,43,2,32,51,33.78,64,22.2,41.5,-2.9,27.7,137,SIT
-15,11629,Devontez Walker,WR,BAL,Active,Questionable,PIT,Declan Doyle,Patrick Graham,50,,0,50,,0,13,16,7,49,0,47,51,53.57,47,18.5,39.5,2.5,27.7,138,SIT
-15,00-0035662,Marquise Brown,WR,PHI,UNKNOWN,,SEA,Sean Mannion,Mike Macdonald,50,,0,54,15.3,1,17,13,8,40,0,58,5,42.07,27,14,39.5,11.5,27.7,139,SIT
-15,12860,Theo Wease Jr.,WR,LAC,Active,,SF,Mike McDaniel,Raheem Morris,50,,0,50,,0,11,8,6,48,6,50,9,40.24,54,20,50.5,10.5,27.7,140,SIT
-15,5154,Trent Sherfield,WR,BUF,Active,,CHI,Joe Brady,Dennis Allen,50,,0,50,,0,0,0,0,53,0,50,9,55.02,97,29.8,56.5,-3.1,27.7,141,SIT
-15,12535,Isaac TeSlaa,WR,DET,Active,,MIN,Drew Petzing,Brian Flores,50,29.6,1,53,13.9,1,7,14,3,33,6,66,25,47.74,56,20.5,45.5,4.5,27.6,142,SIT
-15,13179,Ja'seem Reed,WR,CAR,Active,,CIN,Brad Idzik,Al Golden,50,,0,50,,0,7,0,3,49,6,50,9,46.59,80,26,55.5,3.5,27.6,143,SIT
-15,11631,Brian Thomas Jr.,WR,JAX,Active,,HOU,Liam Coen,Matt Burke,47,23.7,1,46,0,1,20,4,10,34,3,57,21,52.77,51,19.5,42.5,3.5,27.5,144,SIT
-15,5374,Justin Watson,WR,KC,Active,,NE,Andy Reid,Zak Kuhr,50,,0,50,,0,7,6,3,42,0,50,9,53.48,71,24,37.5,-10.5,27.4,145,SIT
-15,8253,Deven Thompkins,WR,LV,Active,,DEN,Klint Kubiak,Vance Joseph,52,32.4,1,46,0,1,10,11,4,39,0,70,5,37.41,50,19.2,45.5,7.1,27.2,146,SIT
-15,7595,Tylan Wallace,WR,CLE,Active,,NYG,Todd Monken,Dennard Wilson,50,,0,50,,0,15,10,6,57,0,28,30,48.09,50,19.2,41.5,3.1,27.2,147,SIT
-15,13150,Darius Cooper,WR,PHI,Active,Questionable,SEA,Sean Mannion,Mike Macdonald,50,,0,50,,0,22,19,12,40,0,45,55,42.07,27,14,39.5,11.5,27.1,148,SIT
-15,13200,Max Hurleman,WR,PIT,Active,,BAL,Mike McCarthy,Jesse Minter,50,,0,50,,0,7,9,4,72,3,27,34,41.74,58,21,39.5,-2.5,27,149,SIT
-15,13325,Jordan Hudson,WR,DAL,Active,,LAR,Brian Schottenheimer,Chris Shula,50,,0,50,,0,7,0,3,50,0,50,13,54.25,71,24,51.5,3.5,26.9,150,SIT
-15,13199,Montorie Foster Jr.,WR,SEA,Active,,PHI,Brian Fleury,Vic Fangio,50,,0,50,,0,0,0,0,76,0,50,9,33.66,78,25.5,39.5,-11.5,26.9,151,SIT
-15,5970,Greg Dortch,WR,BUF,Active,,CHI,Joe Brady,Dennis Allen,50,,0,50,7.6,1,2,1,1,53,2,34,30,55.02,97,29.8,56.5,-3.1,26.8,152,SIT
-15,13770,J. Michael Sturdivant,WR,GB,Active,,MIA,Matt LaFleur,Jeff Hafley,50,,0,50,,0,2,0,1,67,0,37,38,51.78,89,28,42.5,-13.5,26.7,153,SIT
-15,6853,Van Jefferson,WR,WAS,Active,,ATL,David Blough,Jeff Ulbrich,50,,0,51,9.5,1,13,6,8,38,3,34,25,44.89,69,23.5,41.5,-5.5,26.7,154,SIT
-15,13760,Jaden Bradley,WR,WAS,Active,,ATL,David Blough,Jeff Ulbrich,50,,0,50,,0,7,8,3,38,0,50,13,44.89,69,23.5,41.5,-5.5,26.6,155,SIT
-15,11911,Jeshaun Jones,WR,MIN,Active,,DET,Kevin O'Connell,Kelvin Sheppard,49,27,1,50,,0,4,7,2,59,0,31,30,47.96,76,25,45.5,-4.5,26.5,156,SIT
-15,6271,Olamide Zaccheaus,WR,ATL,Active,,WAS,Tommy Rees,Daronte Jones,50,,0,50,,0,11,4,5,65,5,28,30,52.17,45,18,41.5,5.5,26.4,157,SIT
-15,6154,David Sills V,WR,TB,Active,,NO,Zac Robinson,Brandon Staley,49,27.85,2,47,5.85,2,0,0,0,64,0,56,9,43.88,74,24.5,42.5,-6.5,26.3,158,SIT
-15,8755,Kaden Davis,WR,CHI,Active,,BUF,Ben Johnson,Jim Leonhard,50,,0,50,,0,0,0,0,51,0,50,5,48.28,83,26.8,56.5,2.9,26.3,159,SIT
-15,13981,Kolbe Katsis,WR,DEN,Active,,LV,Davis Webb,Rob Leonard,46,21,1,50,,0,0,0,0,56,0,50,13,49.7,81,26.2,45.5,-6.9,26.1,160,SIT
-15,8168,Skyy Moore,WR,GB,Active,Questionable,MIA,Matt LaFleur,Jeff Hafley,50,,0,50,,0,2,3,1,67,3,23,60,51.78,89,28,42.5,-13.5,25.8,161,SIT
-15,4274,David Moore,WR,CAR,Active,,CIN,Brad Idzik,Al Golden,50,,0,50,,0,2,0,1,49,0,41,9,46.59,80,26,55.5,3.5,25.6,162,SIT
-15,11617,Malachi Corley,WR,CLE,Active,,NYG,Todd Monken,Dennard Wilson,50,,0,42,0.8,2,9,10,4,57,0,28,30,48.09,50,19.2,41.5,3.1,25.6,163,SIT
-15,4351,Tim Patrick,WR,NYJ,Active,,ARI,Frank Reich,Nick Rallis,50,,0,42,0.9,2,9,5,5,52,0,27,38,51.29,71,24,43.5,-4.5,25.6,164,SIT
-15,7596,Elijah Moore,WR,PHI,Active,,SEA,Sean Mannion,Mike Macdonald,50,,0,53,9.1,3,17,13,10,40,0,32,30,42.07,27,14,39.5,11.5,25.5,165,SIT
-15,12925,Jamaal Pritchett,WR,NYJ,Active,,ARI,Frank Reich,Nick Rallis,50,,0,50,,0,0,0,0,52,0,50,9,51.29,71,24,43.5,-4.5,25.5,166,SIT
-15,11616,Jacob Cowing,WR,SF,Active,,LAC,Kyle Shanahan,Chris O'Leary,50,,0,50,,0,0,0,0,38,0,53,30,48.07,100,30.5,50.5,-10.5,25.4,167,SIT
-15,11157,Brycen Tremayne,WR,CAR,Active,,CIN,Brad Idzik,Al Golden,50,,0,50,,0,4,0,2,49,0,42,30,46.59,80,26,55.5,3.5,25.1,168,SIT
-15,7039,Cody White,WR,MIN,Active,,DET,Kevin O'Connell,Kelvin Sheppard,49,27,1,50,,0,2,0,1,59,0,38,30,47.96,76,25,45.5,-4.5,25.1,169,SIT
-15,7066,K.J. Osborn,WR,TEN,Active,,IND,Brian Daboll,Lou Anarumo,48,25.5,1,45,3.2,2,0,0,0,54,0,57,5,43.17,69,23.5,48.5,1.5,25.1,170,SIT
-15,8200,Kevin Austin Jr.,WR,NO,Active,,TB,Kellen Moore,Todd Bowles,30,22.65,4,47,2.3,1,7,6,3,56,0,50,5,46.14,45,18,42.5,6.5,25.1,171,SIT
-15,11320,Nikko Remigio,WR,HOU,Active,,JAX,Nick Caley,Anthony Campanile,58,44.6,1,46,0,1,2,1,1,68,0,28,30,46.39,67,23,42.5,-3.5,25.1,172,SIT
-15,12889,Beaux Collins,WR,ATL,Active,Questionable,WAS,Tommy Rees,Daronte Jones,50,,0,50,,0,9,2,4,65,4,47,64,52.17,45,18,41.5,5.5,25,173,SIT
-15,13554,CJ Williams,WR,JAX,Active,,HOU,Liam Coen,Matt Burke,47,23.7,1,50,,0,7,4,3,34,3,64,38,52.77,51,19.5,42.5,3.5,25,174,SIT
-15,11994,Kameron Johnson,WR,TB,Active,,NO,Zac Robinson,Brandon Staley,49,27.85,2,41,0,2,0,0,0,64,0,53,30,43.88,74,24.5,42.5,-6.5,24.9,175,SIT
-15,13726,Camden Brown,WR,DAL,Active,,LAR,Brian Schottenheimer,Chris Shula,50,,0,50,,0,4,3,2,50,0,31,38,54.25,71,24,51.5,3.5,24.8,176,SIT
-15,13079,Jahdae Walker,WR,CHI,Active,,BUF,Ben Johnson,Jim Leonhard,50,,0,50,,0,2,0,1,51,0,37,34,48.28,83,26.8,56.5,2.9,24.8,177,SIT
-15,10225,Jonathan Mingo,WR,DAL,Active,Questionable,LAR,Brian Schottenheimer,Chris Shula,50,,0,50,,0,9,4,4,50,0,23,60,54.25,71,24,51.5,3.5,24.7,178,SIT
-15,12971,Ke'Shawn Williams,WR,ARI,Active,,NYJ,Mike LaFleur,Aaron Glenn,55,39.6,1,50,,0,0,0,0,43,0,50,34,37.98,51,19.5,43.5,4.5,24.7,179,SIT
-15,13268,Elijah Sarratt,WR,BAL,Active,,PIT,Declan Doyle,Patrick Graham,50,,0,50,,0,7,4,3,49,0,26,38,53.57,47,18.5,39.5,2.5,24.6,180,SIT
-15,13491,Kaden Wetjen,WR,PIT,Active,,BAL,Mike McCarthy,Jesse Minter,50,,0,50,,0,0,0,0,72,0,52,38,41.74,58,21,39.5,-2.5,24.5,181,SIT
-15,8861,Irvin Charles,WR,SEA,Active,Questionable,PHI,Brian Fleury,Vic Fangio,50,,0,46,0,1,0,0,0,76,0,49,60,33.66,78,25.5,39.5,-11.5,24.4,182,SIT
-15,12670,KeAndre Lambert-Smith,WR,LAC,Active,,SF,Mike McDaniel,Raheem Morris,50,,0,50,,0,9,4,5,48,2,28,25,40.24,54,20,50.5,10.5,24.4,183,SIT
-15,13825,Malik McClain,WR,NYJ,Active,,ARI,Frank Reich,Nick Rallis,50,,0,50,,0,0,0,0,52,0,52,38,51.29,71,24,43.5,-4.5,24.4,184,SIT
-15,12542,Efton Chism III,WR,NE,Active,,KC,Josh McDaniels,Steve Spagnuolo,54,30.1,4,50,,0,15,19,7,20,6,29,34,41.39,25,13.5,37.5,10.5,24.3,185,SIT
-15,12863,Andrew Armstrong,WR,KC,Active,,NE,Andy Reid,Zak Kuhr,50,,0,50,,0,2,3,1,42,0,27,34,53.48,71,24,37.5,-10.5,23.6,186,SIT
-15,13963,Nick DeGennaro,WR,WAS,Active,,ATL,David Blough,Jeff Ulbrich,50,,0,50,,0,0,0,0,38,0,50,13,44.89,69,23.5,41.5,-5.5,23.6,187,SIT
-15,00-0038728,Jared Wayne,WR,MIA,UNKNOWN,,GB,Bobby Slowik,Jonathan Gannon,50,,0,50,,0,9,0,0,47,0,50,5,47.34,29,14.5,42.5,13.5,23.5,188,SIT
-15,12888,Dalen Cambre,WR,NYG,Active,,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,0,0,0,43,0,50,9,33.78,64,22.2,41.5,-2.9,23.1,189,SIT
-15,12503,Isaiah Bond,WR,CLE,Active,,NYG,Todd Monken,Dennard Wilson,50,,0,46,0,1,0,0,0,57,0,52,34,48.09,50,19.2,41.5,3.1,23.1,190,SIT
-15,9497,Jalin Hyatt,WR,NYG,Active,,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,7,2,3,43,0,29,30,33.78,64,22.2,41.5,-2.9,22.9,191,SIT
-15,10234,Derius Davis,WR,LAC,Active,,SF,Mike McDaniel,Raheem Morris,50,,0,50,,0,4,3,2,48,0,30,30,40.24,54,20,50.5,10.5,22.7,192,SIT
-15,13101,Gage Larvadain,WR,BAL,Active,,PIT,Declan Doyle,Patrick Graham,50,,0,46,0,1,0,0,0,49,0,52,34,53.57,47,18.5,39.5,2.5,22.6,193,SIT
-15,8414,Britain Covey,WR,PHI,Active,,SEA,Sean Mannion,Mike Macdonald,50,,0,50,,0,7,5,4,40,3,28,30,42.07,27,14,39.5,11.5,21.6,194,SIT
-15,6798,Jalen Reagor,WR,MIA,Active,,GB,Bobby Slowik,Jonathan Gannon,50,,0,48,3.4,1,7,2,3,47,0,28,30,47.34,29,14.5,42.5,13.5,21.6,195,SIT
-15,11506,Jalen Cropper,WR,NO,Active,Questionable,TB,Kellen Moore,Todd Bowles,30,22.65,4,50,,0,0,0,0,56,0,52,35,46.14,45,18,42.5,6.5,21.5,196,SIT
-15,7587,Dyami Brown,WR,WAS,Active,Out,ATL,David Blough,Jeff Ulbrich,50,,0,46,0,1,9,7,5,38,0,20,100,44.89,69,23.5,41.5,-5.5,21.4,197,OUT
-15,2750,DeAndre Carter,WR,DET,Active,,MIN,Drew Petzing,Brian Flores,50,29.6,1,46,0,1,0,0,0,33,0,52,38,47.74,56,20.5,45.5,4.5,21.2,198,SIT
-15,12547,Kyle Williams,WR,NE,Active,,KC,Josh McDaniels,Steve Spagnuolo,54,30.1,4,50,,0,7,0,4,20,3,75,34,41.39,25,13.5,37.5,10.5,21.2,199,SIT
-15,8250,Tay Martin,WR,DET,Active,,MIN,Drew Petzing,Brian Flores,50,29.6,1,46,0,1,2,2,1,33,0,28,30,47.74,56,20.5,45.5,4.5,21.2,200,SIT
-15,13329,Malik Benson,WR,LV,Active,,DEN,Klint Kubiak,Vance Joseph,52,32.4,1,50,,0,2,0,1,39,6,37,38,37.41,50,19.2,45.5,7.1,21.1,201,SIT
-15,13420,Bryce Lance,WR,NO,Active,,TB,Kellen Moore,Todd Bowles,30,22.65,4,50,,0,2,0,1,56,0,37,38,46.14,45,18,42.5,6.5,21,202,SIT
-15,8527,Dareke Young,WR,LV,Active,,DEN,Klint Kubiak,Vance Joseph,52,32.4,1,41,0,2,2,0,1,39,0,38,30,37.41,50,19.2,45.5,7.1,20.5,203,SIT
-15,13533,Barion Brown,WR,NO,Active,Out,TB,Kellen Moore,Todd Bowles,30,22.65,4,50,,0,7,0,4,56,0,23,100,46.14,45,18,42.5,6.5,18.8,204,OUT
-15,10228,Charlie Jones,WR,NYG,Active,Out,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,0,0,0,43,0,43,100,33.78,64,22.2,41.5,-2.9,18.8,205,OUT
-15,8076,Michael Bandy,WR,DEN,Active,,LV,Davis Webb,Rob Leonard,46,21,1,50,,0,50,20,20,56,50,50,5,49.7,81,26.2,45.5,-6.9,44.8,206,SIT
-15,11474,Dylan Drummond,WR,ATL,Active,,WAS,Tommy Rees,Daronte Jones,50,,0,50,,0,50,20,20,65,50,50,5,52.17,45,18,41.5,5.5,43.5,207,SIT
-15,8013,Tim Jones,WR,JAX,Active,,HOU,Liam Coen,Matt Burke,47,23.7,1,50,,0,50,20,20,34,50,50,5,52.77,51,19.5,42.5,3.5,41.1,208,SIT
-15,12520,Xavier Restrepo,WR,TEN,Active,,IND,Brian Daboll,Lou Anarumo,48,25.5,1,50,,0,30,23,16,54,5,47,34,43.17,69,23.5,48.5,1.5,35.1,209,SIT
-15,11306,Xavier Gipson,WR,NYG,Active,Questionable,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,11,19,6,43,0,43,60,33.78,64,22.2,41.5,-2.9,26.6,210,SIT
-15,7746,Austin Trammell,WR,JAX,Active,,HOU,Liam Coen,Matt Burke,47,23.7,1,49,5.3,1,0,0,0,34,0,57,5,52.77,51,19.5,42.5,3.5,23,211,SIT
-15,12732,Dominic Lovett,WR,DET,Active,,MIN,Drew Petzing,Brian Flores,50,29.6,1,50,,0,0,0,0,33,0,50,9,47.74,56,20.5,45.5,4.5,22.6,212,SIT
-15,8130,Trey McBride,TE,ARI,Active,,NYJ,Mike LaFleur,Aaron Glenn,56,20,1,49,5.5,1,100,100,23,42,8,74,2,41.894999999999996,51,19.5,43.5,4.5,65.5,1,START
-15,8131,Isaiah Likely,TE,NYG,Active,,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,89,100,37,40,17,56,2,38.185,64,22.2,41.5,-2.9,62.6,2,START
-15,1466,Travis Kelce,TE,KC,Active,,NE,Andy Reid,Zak Kuhr,50,,0,50,,0,86,92,41,37,16,67,10,47.84,71,24,37.5,-10.5,62.2,3,START
-15,8111,Cade Otton,TE,TB,Active,,NO,Zac Robinson,Brandon Staley,54,10.95,2,48,6.45,2,75,98,28,48,12,75,2,42.095,74,24.5,42.5,-6.5,61.3,4,START
-15,4217,George Kittle,TE,SF,Active,,LAC,Kyle Shanahan,Chris O'Leary,50,,0,50,,0,61,78,21,56,22,82,10,45.165,100,30.5,50.5,-10.5,57.9,5,START
-15,12506,Harold Fannin Jr.,TE,CLE,Active,Questionable,NYG,Todd Monken,Dennard Wilson,50,,0,58,25.4,1,86,85,20,47,6,76,36,45.56,50,19.2,41.5,3.1,56.4,6,START
-15,7694,Tommy Tremble,TE,CAR,Active,,CIN,Brad Idzik,Al Golden,50,,0,50,,0,50,96,25,47,5,49,2,47.525000000000006,80,26,55.5,3.5,55.3,7,START
-15,5844,T.J. Hockenson,TE,MIN,Active,Questionable,DET,Kevin O'Connell,Kelvin Sheppard,56,19.2,1,54,15.8,1,64,73,30,45,14,71,32,47.585,76,25,45.5,-4.5,54.5,8,START
-15,3271,Tyler Higbee,TE,LA,Active,,DAL,Sean McVay,Christian Parker,50,,0,50,,0,54,33,34,26,11,62,10,42.72,87,27.5,51.5,-3.5,50.3,9,START
-15,6865,Colby Parkinson,TE,LA,Active,,DAL,Sean McVay,Christian Parker,50,,0,50,,0,43,41,24,26,5,64,13,42.72,87,27.5,51.5,-3.5,48.3,10,START
-15,10236,Dalton Kincaid,TE,BUF,Active,,CHI,Joe Brady,Dennis Allen,50,,0,50,,0,50,54,21,38,6,62,2,50.435,97,29.8,56.5,-3.1,48.2,11,START
-15,8210,Chig Okonkwo,TE,WAS,Active,,ATL,David Blough,Jeff Ulbrich,50,,0,48,4.6,1,68,27,37,56,2,82,2,46.025,69,23.5,41.5,-5.5,47.8,12,START
-15,12518,Tyler Warren,TE,IND,Active,,TEN,Shane Steichen,Robert Saleh,53,12.8,1,49,6,1,71,46,18,29,3,67,6,48.84,76,25,48.5,-1.5,47.1,13,SIT
-15,7600,Pat Freiermuth,TE,PIT,Active,,BAL,Mike McCarthy,Jesse Minter,50,,0,48,6.8,2,39,53,22,80,14,53,2,39.155,58,21,39.5,-2.5,46.6,14,SIT
-15,11604,Brock Bowers,TE,LV,Active,Questionable,DEN,Klint Kubiak,Vance Joseph,51,10.3,1,62,12.45,4,64,63,25,22,12,47,32,36.31,50,19.2,45.5,7.1,46.2,15,SIT
-15,12502,Gunnar Helm,TE,TEN,Active,,IND,Brian Daboll,Lou Anarumo,46,0,1,50,8,2,54,51,30,39,3,35,6,44.915,69,23.5,48.5,1.5,45.1,16,SIT
-15,12498,Mason Taylor,TE,NYJ,Active,,ARI,Frank Reich,Nick Rallis,50,,0,50,,0,36,49,20,48,0,75,6,47.5,71,24,43.5,-4.5,43.8,17,SIT
-15,10859,Sam LaPorta,TE,DET,Active,,MIN,Drew Petzing,Brian Flores,50,8.2,1,49,6.5,1,57,45,9,47,5,69,2,45.6,56,20.5,45.5,4.5,43.8,18,SIT
-15,7553,Kyle Pitts Sr.,TE,ATL,Active,Questionable,WAS,Tommy Rees,Daronte Jones,50,,0,50,,0,64,41,24,36,3,81,32,45.735,45,18,41.5,5.5,43.6,19,SIT
-15,13273,Josh Cuevas,TE,BAL,Active,,PIT,Declan Doyle,Patrick Graham,50,,0,50,,0,36,68,22,20,8,58,29,47.425,47,18.5,39.5,2.5,42.4,20,SIT
-15,11603,AJ Barner,TE,SEA,Active,,PHI,Brian Fleury,Vic Fangio,50,,0,50,,0,46,44,9,29,19,54,2,40.265,78,25.5,39.5,-11.5,42,21,SIT
-15,3214,Hunter Henry,TE,NE,Active,,KC,Josh McDaniels,Steve Spagnuolo,45,6.1,4,55,19.6,1,46,54,19,38,5,73,6,42.635000000000005,25,13.5,37.5,10.5,42,22,SIT
-15,7002,Juwan Johnson,TE,NO,Active,,TB,Kellen Moore,Todd Bowles,68,13.55,4,54,9.97,4,39,42,22,63,3,32,6,41.11,45,18,42.5,6.5,41.6,23,SIT
-15,2505,Darren Waller,TE,CAR,Active,Questionable,CIN,Brad Idzik,Al Golden,50,,0,49,7,1,32,50,14,47,9,69,68,47.525000000000006,80,26,55.5,3.5,40.9,24,SIT
-15,5001,Dalton Schultz,TE,HOU,Active,,JAX,Nick Caley,Anthony Campanile,58,23.4,1,50,7.3,1,50,36,16,22,9,56,6,42.135000000000005,67,23,42.5,-3.5,40.4,25,SIT
-15,9482,Michael Mayer,TE,LV,Active,,DEN,Klint Kubiak,Vance Joseph,51,10.3,1,47,1.4,1,54,53,12,22,2,53,13,36.31,50,19.2,45.5,7.1,40.4,26,SIT
-15,8172,Greg Dulcich,TE,MIA,Active,Questionable,GB,Bobby Slowik,Jonathan Gannon,50,,0,50,,0,54,52,12,34,8,53,32,44.07,29,14.5,42.5,13.5,40.2,27,SIT
-15,13421,Eli Raridon,TE,NE,Active,,KC,Josh McDaniels,Steve Spagnuolo,45,6.1,4,50,,0,25,64,19,38,8,54,21,42.635000000000005,25,13.5,37.5,10.5,39,28,SIT
-15,4993,Mike Gesicki,TE,CIN,Active,,CAR,Zac Taylor,Ejiro Evero,50,,0,46,0.1,1,25,25,17,51,8,54,6,42.015,96,29.5,55.5,-3.5,38.1,29,SIT
-15,7828,Noah Gray,TE,KC,Active,,NE,Andy Reid,Zak Kuhr,50,,0,50,,0,29,31,11,37,2,84,13,47.84,71,24,37.5,-10.5,37.5,30,SIT
-15,13308,Bauer Sharp,TE,TB,Active,,NO,Zac Robinson,Brandon Staley,54,10.95,2,50,,0,29,27,14,48,3,64,21,42.095,74,24.5,42.5,-6.5,36.9,31,SIT
-15,4033,David Njoku,TE,LAC,Active,,SF,Mike McDaniel,Raheem Morris,50,,0,48,3.7,1,36,30,11,47,12,52,6,39.335,54,20,50.5,10.5,36.9,32,SIT
-15,9479,Darnell Washington,TE,PIT,Active,,BAL,Mike McCarthy,Jesse Minter,50,,0,47,2.5,1,25,23,8,80,5,75,13,39.155,58,21,39.5,-2.5,36.8,33,SIT
-15,11596,Ben Sinnott,TE,WAS,Active,,ATL,David Blough,Jeff Ulbrich,50,,0,46,0,1,21,41,8,56,5,31,13,46.025,69,23.5,41.5,-5.5,36.5,34,SIT
-15,6869,Adam Trautman,TE,DEN,Active,,LV,Davis Webb,Rob Leonard,57,21.8,1,49,7.1,1,21,23,11,57,5,51,13,47.105000000000004,81,26.2,45.5,-6.9,36.1,35,SIT
-15,11593,Brevyn Spann-Ford,TE,DAL,Active,,LAR,Brian Schottenheimer,Chris Shula,50,,0,50,,0,25,29,14,27,8,58,2,50.28,71,24,51.5,3.5,35.9,36,SIT
-15,13322,Sam Roush,TE,CHI,Active,,BUF,Ben Johnson,Jim Leonhard,50,,0,50,,0,29,22,3,61,0,44,10,51.43,83,26.8,56.5,2.9,35.9,37,SIT
-15,00-0040879,Matthew Hibner,TE,BAL,UNKNOWN,,PIT,Declan Doyle,Patrick Graham,50,,0,50,,0,29,35,16,20,2,77,5,47.425,47,18.5,39.5,2.5,35.8,38,SIT
-15,4066,Evan Engram,TE,DEN,Active,,LV,Davis Webb,Rob Leonard,57,21.8,1,52,13.4,1,18,23,9,57,5,49,6,47.105000000000004,81,26.2,45.5,-6.9,35.7,39,SIT
-15,12517,Colston Loveland,TE,CHI,Active,Out,BUF,Ben Johnson,Jim Leonhard,50,,0,50,,0,36,38,1,61,3,35,100,51.43,83,26.8,56.5,2.9,35.6,40,OUT
-15,13330,Kenyon Sadiq,TE,NYJ,Active,,ARI,Frank Reich,Nick Rallis,50,,0,50,,0,25,26,3,48,5,73,21,47.5,71,24,43.5,-4.5,35.2,41,SIT
-15,12473,Mitchell Evans,TE,CAR,Active,,CIN,Brad Idzik,Al Golden,50,,0,50,,0,25,28,2,47,5,47,17,47.525000000000006,80,26,55.5,3.5,34.8,42,SIT
-15,9480,Brenton Strange,TE,JAX,Active,,HOU,Liam Coen,Matt Burke,55,18.2,1,50,9.4,1,32,26,1,48,8,43,2,49.86,51,19.5,42.5,3.5,34.6,43,SIT
-15,13282,Jack Endries,TE,CIN,Active,,CAR,Zac Taylor,Ejiro Evero,50,,0,50,,0,21,22,7,51,5,48,29,42.015,96,29.5,55.5,-3.5,34.3,44,SIT
-15,5857,Noah Fant,TE,NO,Active,,TB,Kellen Moore,Todd Bowles,68,13.55,4,49,6.4,1,29,23,0,63,14,33,13,41.11,45,18,42.5,6.5,34,45,SIT
-15,5012,Mark Andrews,TE,BAL,Active,,PIT,Declan Doyle,Patrick Graham,50,,0,50,9.1,1,29,24,12,20,6,85,6,47.425,47,18.5,39.5,2.5,33.9,46,SIT
-15,10220,Will Mallory,TE,IND,Active,Questionable,TEN,Shane Steichen,Robert Saleh,53,12.8,1,48,4,1,48,12,15,29,3,52,60,48.84,76,25,48.5,-1.5,33.6,47,SIT
-15,5906,Dawson Knox,TE,BUF,Active,,CHI,Joe Brady,Dennis Allen,50,,0,50,,0,21,14,6,38,8,55,17,50.435,97,29.8,56.5,-3.1,33.4,48,SIT
-15,1339,Zach Ertz,TE,PHI,Active,,SEA,Sean Mannion,Mike Macdonald,50,,0,50,8.6,1,29,25,19,48,9,31,10,43.114999999999995,27,14,39.5,11.5,33,49,SIT
-15,8110,Jake Ferguson,TE,DAL,Active,Questionable,LAR,Brian Schottenheimer,Chris Shula,50,,0,50,,0,21,35,6,27,6,47,60,50.28,71,24,51.5,3.5,32.1,50,SIT
-15,8225,Daniel Bellinger,TE,TEN,Active,,IND,Brian Daboll,Lou Anarumo,46,0,1,46,0,1,29,15,3,39,5,49,13,44.915,69,23.5,48.5,1.5,31.3,51,SIT
-15,13307,Marlin Klein,TE,HOU,Active,Questionable,JAX,Nick Caley,Anthony Campanile,58,23.4,1,50,,0,21,29,7,22,6,54,51,42.135000000000005,67,23,42.5,-3.5,31.1,52,SIT
-15,11597,Theo Johnson,TE,NYG,Active,,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,25,18,7,40,2,58,30,38.185,64,22.2,41.5,-2.9,31,53,SIT
-15,4144,Jonnu Smith,TE,GB,Active,,MIA,Matt LaFleur,Jeff Hafley,50,,0,54,12.5,2,11,7,3,24,3,70,6,49.49,89,28,42.5,-13.5,29.3,54,SIT
-15,5022,Dallas Goedert,TE,PHI,Active,Questionable,SEA,Sean Mannion,Mike Macdonald,50,,0,50,,0,32,27,5,48,0,36,64,43.114999999999995,27,14,39.5,11.5,29.2,55,SIT
-15,13349,Eli Stowers,TE,PHI,Active,,SEA,Sean Mannion,Mike Macdonald,50,,0,50,,0,25,9,7,48,0,41,21,43.114999999999995,27,14,39.5,11.5,27,56,SIT
+15,4984,Josh Allen,QB,BUF,Active,,CHI,Joe Brady,Dennis Allen,50,,0,50,,0,79,88,100,45,96,74,6,55.02,100,29.8,56.5,-3.1,78.6,1,START
+15,6797,Justin Herbert,QB,LAC,Active,,Unknown,Unknown,Unknown,50,,0,50,,0,68,85,100,50,83,79,2,,,,,,75.9,2,START
+15,4892,Baker Mayfield,QB,TB,Active,,NO,Zac Robinson,Brandon Staley,47,13.83,2,48,9.58,2,92,89,40,72,100,87,6,43.88,76,24.5,42.5,-6.5,73.7,3,START
+15,12522,Cam Ward,QB,TEN,Active,,IND,Brian Daboll,Lou Anarumo,46,8.78,1,49,8.78,1,85,93,78,41,79,91,6,43.17,71,23.5,48.5,1.5,73.6,4,START
+15,8183,Brock Purdy,QB,SF,Active,,Unknown,Unknown,Unknown,50,,0,50,,0,72,92,59,50,88,86,2,,,,,,72.9,5,START
+15,6770,Joe Burrow,QB,CIN,Active,,CAR,Zac Taylor,Ejiro Evero,50,,0,52,18.28,1,79,62,65,77,83,85,6,42.39,99,29.5,55.5,-3.5,70.6,6,START
+15,9758,C.J. Stroud,QB,HOU,Active,,JAX,Nick Caley,Anthony Campanile,55,24.98,1,54,24.98,1,100,69,50,49,88,86,2,46.39,64,22,40.5,-3.5,69.7,7,START
+15,3294,Dak Prescott,QB,DAL,Active,,LAR,Brian Schottenheimer,Chris Shula,50,,0,50,,0,68,100,45,39,88,82,10,54.25,73,24,51.5,3.5,69.2,8,START
+15,11560,Caleb Williams,QB,CHI,Active,,BUF,Ben Johnson,Jim Leonhard,50,,0,50,,0,81,82,53,53,33,91,2,48.28,86,26.8,56.5,2.9,66.6,9,START
+15,1166,Kirk Cousins,QB,MIN,Active,,DET,Kevin O'Connell,Kelvin Sheppard,53,19.9,1,50,,0,87,59,60,54,71,80,10,47.96,76,24.5,44.5,-4.5,66,10,START
+15,3163,Jared Goff,QB,DET,Active,,MIN,Drew Petzing,Brian Flores,47,11.04,1,50,11.04,1,81,76,64,29,75,89,6,47.74,55,20,44.5,4.5,65.8,11,START
+15,4046,Patrick Mahomes,QB,KC,Active,,NE,Andy Reid,Zak Kuhr,50,,0,50,,0,84,55,68,35,71,81,6,53.48,73,24,37.5,-10.5,64.4,12,START
+15,9228,Bryce Young,QB,CAR,Active,,CIN,Brad Idzik,Al Golden,50,,0,50,,0,71,86,10,54,83,89,2,46.59,83,26,55.5,3.5,64.2,13,SIT
+15,6804,Jordan Love,QB,GB,Active,,MIA,Matt LaFleur,Jeff Hafley,50,,0,50,,0,70,88,20,49,58,85,2,51.78,92,28,42.5,-13.5,64,14,SIT
+15,9229,Anthony Richardson Sr.,QB,IND,Active,,TEN,Shane Steichen,Robert Saleh,51,17.76,1,50,,0,58,60,85,60,63,43,2,52.03,78,25,48.5,-1.5,63.5,15,SIT
+15,11563,Bo Nix,QB,DEN,Active,,LV,Davis Webb,Rob Leonard,49,13.5,1,51,13.5,1,80,61,44,62,54,79,2,49.7,84,26.2,45.5,-6.9,63.2,16,SIT
+15,3257,Jacoby Brissett,QB,BAL,Active,,PIT,Declan Doyle,Patrick Graham,50,,0,50,,0,71,70,39,20,58,87,10,53.57,48,18.5,39.5,2.5,57.5,17,SIT
+15,13269,Fernando Mendoza,QB,LV,Active,,DEN,Klint Kubiak,Vance Joseph,55,24.88,1,54,24.88,1,71,61,65,22,46,73,10,37.41,52,19.2,45.5,7.1,57.2,18,SIT
+15,829,Andy Dalton,QB,ATL,Active,,WAS,Tommy Rees,Daronte Jones,50,,0,50,,0,61,63,30,51,63,93,10,52.17,46,18,41.5,5.5,56.6,19,SIT
+15,12494,Kyle McCord,QB,MIA,Active,,GB,Bobby Slowik,Jonathan Gannon,50,,0,50,,0,82,55,32,52,58,84,6,47.34,30,14.5,42.5,13.5,56.5,20,SIT
+15,11565,J.J. McCarthy,QB,NYG,Active,,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,66,61,38,34,58,91,2,33.78,65,22.2,41.5,-2.9,56.4,21,SIT
+15,12524,Shedeur Sanders,QB,CLE,Active,,NYG,Todd Monken,Dennard Wilson,50,,0,58,35.46,1,50,51,61,78,42,38,6,48.09,52,19.2,41.5,3.1,55.1,22,SIT
+15,4943,Sam Darnold,QB,SEA,Active,,PHI,Brian Fleury,Vic Fangio,50,,0,50,,0,44,71,14,80,50,72,2,33.66,78,25,38.5,-11.5,55,23,SIT
+15,1373,Geno Smith,QB,NYJ,Active,,ARI,Frank Reich,Nick Rallis,50,,0,59,15.95,4,63,60,27,39,38,82,10,51.29,76,24.5,43.5,-5.5,54.8,24,SIT
+15,4972,Mason Rudolph,QB,PIT,Active,,BAL,Mike McCarthy,Jesse Minter,50,,0,50,,0,58,46,37,69,54,80,6,41.74,60,21,39.5,-2.5,54.3,25,SIT
+15,11557,Joe Milton,QB,PHI,Active,,SEA,Sean Mannion,Mike Macdonald,50,,0,50,,0,62,65,68,39,21,65,2,42.07,25,13.5,38.5,11.5,54.1,26,SIT
+15,11562,Spencer Rattler,QB,NO,Active,,TB,Kellen Moore,Todd Bowles,51,15.89,4,52,12.59,3,49,65,43,46,63,37,2,46.14,46,18,42.5,6.5,53.6,27,SIT
+15,11292,Tommy DeVito,QB,NE,Active,Questionable,KC,Josh McDaniels,Steve Spagnuolo,40,12.93,4,50,,0,65,59,53,23,50,75,32,41.39,25,13.5,37.5,10.5,51.2,28,SIT
+15,421,Matthew Stafford,QB,LA,Active,,DAL,Sean McVay,Christian Parker,50,,0,50,,0,60,32,25,59,42,84,10,39.53,90,27.5,51.5,-3.5,50.5,29,SIT
+15,11648,Kedon Slovis,QB,ARI,Active,,NYJ,Mike LaFleur,Aaron Glenn,53,21.38,1,50,,0,41,66,21,47,56,64,2,37.98,50,19,43.5,5.5,50.3,30,SIT
+15,11566,Jayden Daniels,QB,WAS,Active,,ATL,David Blough,Jeff Ulbrich,50,,0,50,,0,47,31,62,32,46,46,2,44.89,71,23.5,41.5,-5.5,48.6,31,SIT
+15,12500,Quinn Ewers,QB,JAX,Active,,HOU,Liam Coen,Matt Burke,58,29.34,1,50,,0,6,1,0,36,0,50,6,52.77,48,18.5,40.5,3.5,24.4,32,SIT
+15,7594,Chuba Hubbard,RB,CAR,Active,,CIN,Brad Idzik,Al Golden,50,,0,50,,0,92,97,97,30,100,75,2,48.46,83,26,55.5,3.5,79.6,1,START
+15,9221,Jahmyr Gibbs,RB,DET,Active,,MIN,Drew Petzing,Brian Flores,57,32.8,1,54,24.8,1,87,100,83,35,66,82,2,43.46,55,20,44.5,4.5,76.8,2,START
+15,7588,Javonte Williams,RB,DAL,Active,,LAR,Brian Schottenheimer,Chris Shula,50,,0,50,,0,80,65,74,46,53,71,2,46.31,73,24,51.5,3.5,71,3,START
+15,8138,James Cook III,RB,BUF,Active,,CHI,Joe Brady,Dennis Allen,50,,0,50,,0,77,61,68,69,53,77,2,45.85,100,29.8,56.5,-3.1,67.1,4,START
+15,6813,Jonathan Taylor,RB,IND,Active,,TEN,Shane Steichen,Robert Saleh,54,25.8,1,54,23.1,1,87,63,81,48,48,71,2,45.65,78,25,48.5,-1.5,67.1,5,START
+15,9753,Zach Charbonnet,RB,SEA,Active,Questionable,PHI,Brian Fleury,Vic Fangio,50,,0,50,,0,72,54,72,67,66,77,32,46.87,78,25,38.5,-11.5,66.7,6,START
+15,8151,Kenneth Walker III,RB,KC,Active,,NE,Andy Reid,Zak Kuhr,50,,0,50,,0,78,66,82,48,39,79,2,42.2,73,24,37.5,-10.5,65,7,START
+15,11584,Bucky Irving,RB,TB,Active,Out,NO,Zac Robinson,Brandon Staley,49,14.4,2,52,16.1,1,82,61,91,62,67,61,100,40.31,76,24.5,42.5,-6.5,64.4,8,OUT
+15,9509,Bijan Robinson,RB,ATL,Active,,WAS,Tommy Rees,Daronte Jones,50,,0,50,,0,77,56,98,31,34,76,2,39.3,46,18,41.5,5.5,63.9,9,START
+15,5967,Tony Pollard,RB,TEN,Active,,IND,Brian Daboll,Lou Anarumo,47,9.4,1,49,7.6,1,100,51,88,20,39,79,2,46.66,71,23.5,48.5,1.5,63.9,10,START
+15,4034,Christian McCaffrey,RB,SF,Active,,Unknown,Unknown,Unknown,50,,0,50,,0,71,58,71,50,47,87,6,,,,,,62.8,11,START
+15,11586,Blake Corum,RB,LA,Active,,DAL,Sean McVay,Christian Parker,50,,0,50,,0,78,54,75,39,45,71,2,45.91,90,27.5,51.5,-3.5,62.6,12,START
+15,7611,Rhamondre Stevenson,RB,NE,Active,Questionable,KC,Josh McDaniels,Steve Spagnuolo,67,22.43,4,50,,0,72,65,77,44,36,68,32,43.88,25,13.5,37.5,10.5,61.6,13,START
+15,8132,Tyler Allgeier,RB,ARI,Active,,NYJ,Mike LaFleur,Aaron Glenn,46,6.4,1,48,4.9,1,69,41,60,50,17,58,2,45.81,50,19,43.5,5.5,59.5,14,START
+15,12507,Omarion Hampton,RB,LAC,Active,,Unknown,Unknown,Unknown,50,,0,50,,0,66,38,71,50,42,75,6,,,,,,59.3,15,START
+15,12490,Bhayshul Tuten,RB,JAX,Active,,HOU,Liam Coen,Matt Burke,56,30.3,1,54,24.7,1,74,43,71,45,61,74,6,46.95,48,18.5,40.5,3.5,59,16,START
+15,13345,Jonah Coleman,RB,DEN,Active,,LV,Davis Webb,Rob Leonard,58,35.2,1,58,34.9,1,68,43,68,44,33,84,10,44.51,84,26.2,45.5,-6.9,58.2,17,START
+15,12533,Jacory Croskey-Merritt,RB,WAS,Active,,ATL,David Blough,Jeff Ulbrich,50,,0,49,7.7,1,56,42,58,77,50,89,6,47.16,71,23.5,41.5,-5.5,57.9,18,START
+15,11435,Emanuel Wilson,RB,SEA,Active,,PHI,Brian Fleury,Vic Fangio,50,,0,44,4.1,2,59,37,48,67,9,69,13,46.87,78,25,38.5,-11.5,56.6,19,START
+15,3198,Derrick Henry,RB,BAL,Active,,PIT,Declan Doyle,Patrick Graham,50,,0,57,20.95,2,66,39,72,43,53,79,6,41.28,48,18.5,39.5,2.5,55.9,20,START
+15,12527,Ashton Jeanty,RB,LV,Active,,DEN,Klint Kubiak,Vance Joseph,57,32.1,1,56,27.9,1,71,54,73,23,17,79,6,35.21,52,19.2,45.5,7.1,55.1,21,START
+15,7543,Travis Etienne Jr.,RB,NO,Active,,TB,Kellen Moore,Todd Bowles,43,13.43,4,48,6.1,1,59,40,61,53,48,89,2,36.08,46,18,42.5,6.5,53.3,22,START
+15,8408,Jordan Mason,RB,MIN,Active,,DET,Kevin O'Connell,Kelvin Sheppard,47,8.4,1,47,2,1,48,36,49,78,28,93,2,47.21,76,24.5,44.5,-4.5,53,23,START
+15,8155,Breece Hall,RB,NYJ,Active,,ARI,Frank Reich,Nick Rallis,50,,0,50,12.3,1,62,30,58,61,33,65,2,43.71,76,24.5,43.5,-5.5,52.8,24,START
+15,6790,D'Andre Swift,RB,CHI,Active,,BUF,Ben Johnson,Jim Leonhard,50,,0,50,,0,52,47,51,41,20,71,2,54.58,86,26.8,56.5,2.9,52.5,25,FLEX
+15,5850,Josh Jacobs,RB,GB,Active,,MIA,Matt LaFleur,Jeff Hafley,50,,0,50,,0,55,29,59,47,52,47,2,47.2,92,28,42.5,-13.5,52.5,26,FLEX
+15,8228,Jaylen Warren,RB,PIT,Active,,BAL,Mike McCarthy,Jesse Minter,50,,0,46,6.1,2,70,27,79,45,9,87,2,36.57,60,21,39.5,-2.5,52,27,FLEX
+15,12534,Kyle Monangai,RB,CHI,Active,,BUF,Ben Johnson,Jim Leonhard,50,,0,50,,0,53,40,54,41,31,71,17,54.58,86,26.8,56.5,2.9,52,28,FLEX
+15,4199,Aaron Jones Sr.,RB,MIN,Active,,DET,Kevin O'Connell,Kelvin Sheppard,47,8.4,1,48,6,1,46,41,46,78,20,86,17,47.21,76,24.5,44.5,-4.5,51.6,29,FLEX
+15,9224,Chase Brown,RB,CIN,Active,,CAR,Zac Taylor,Ejiro Evero,50,,0,54,23.2,1,52,35,51,66,9,61,2,41.64,99,29.5,55.5,-3.5,51.2,30,FLEX
+15,11576,Braelon Allen,RB,NYJ,Active,,ARI,Frank Reich,Nick Rallis,50,,0,48,4.4,1,59,26,56,61,17,91,13,43.71,76,24.5,43.5,-5.5,50.7,31,FLEX
+15,12495,Ollie Gordon II,RB,MIA,Active,Questionable,GB,Bobby Slowik,Jonathan Gannon,50,,0,50,,0,53,33,68,80,3,60,36,40.8,30,14.5,42.5,13.5,50.2,32,FLEX
+15,12474,Woody Marks,RB,HOU,Active,,JAX,Nick Caley,Anthony Campanile,53,22.1,1,50,10.1,1,52,25,55,21,31,88,6,37.88,64,22,40.5,-3.5,49.3,33,FLEX
+15,12481,Cam Skattebo,RB,NYG,Active,,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,54,21,58,37,25,87,6,42.59,65,22.2,41.5,-2.9,47.2,34,FLEX
+15,11649,Kendall Milton,RB,CIN,Active,,CAR,Zac Taylor,Ejiro Evero,50,,0,50,,0,50,20,20,66,50,50,5,41.64,99,29.5,55.5,-3.5,46.6,35,FLEX
+15,12512,Quinshon Judkins,RB,CLE,Active,Out,NYG,Todd Monken,Dennard Wilson,50,,0,49,9.4,1,51,35,57,69,27,71,100,43.03,52,19.2,41.5,3.1,46.4,36,OUT
+15,9757,Kendre Miller,RB,DAL,Active,,LAR,Brian Schottenheimer,Chris Shula,50,,0,50,,0,48,5,26,46,34,50,5,46.31,73,24,51.5,3.5,45.6,37,SIT
+15,12469,Dylan Sampson,RB,CLE,Active,,NYG,Todd Monken,Dennard Wilson,50,,0,50,11.8,1,34,32,32,69,6,66,6,43.03,52,19.2,41.5,3.1,45,38,SIT
+15,8122,Zonovan Knight,RB,ARI,Active,,NYJ,Mike LaFleur,Aaron Glenn,46,6.4,1,50,,0,20,20,20,50,50,50,13,45.81,50,19,43.5,5.5,44.9,39,SIT
+15,00-0037157,Bam Knight,RB,ARI,UNKNOWN,,NYJ,Mike LaFleur,Aaron Glenn,46,6.4,1,47,2.3,1,26,13,39,50,6,79,5,45.81,50,19,43.5,5.5,44.8,40,SIT
+15,12489,RJ Harvey,RB,DEN,Active,,LV,Davis Webb,Rob Leonard,58,35.2,1,50,,0,26,47,27,44,6,85,17,44.51,84,26.2,45.5,-6.9,44.2,41,SIT
+15,5995,Justice Hill,RB,BAL,Active,,PIT,Declan Doyle,Patrick Graham,50,,0,48,5.2,1,33,47,36,43,16,82,13,41.28,48,18.5,39.5,2.5,43.8,42,SIT
+15,12412,Terrell Jennings,RB,NE,Active,,KC,Josh McDaniels,Steve Spagnuolo,67,22.43,4,50,,0,50,20,20,44,50,50,5,43.88,25,13.5,37.5,10.5,43.7,43,SIT
+15,12472,Raheim Sanders,RB,CLE,Active,,NYG,Todd Monken,Dennard Wilson,50,,0,50,,0,32,24,25,69,9,29,17,43.03,52,19.2,41.5,3.1,43.2,44,SIT
+15,8205,Isiah Pacheco,RB,DET,Active,Out,MIN,Drew Petzing,Brian Flores,57,32.8,1,51,13.4,1,55,26,53,35,38,50,88,43.46,55,20,44.5,4.5,43,45,OUT
+15,11588,Jawhar Jordan,RB,HOU,Active,,JAX,Nick Caley,Anthony Campanile,53,22.1,1,50,12,1,38,28,39,21,9,72,5,37.88,64,22,40.5,-3.5,42.9,46,SIT
+15,4147,Samaje Perine,RB,CIN,Active,Questionable,CAR,Zac Taylor,Ejiro Evero,50,,0,48,4.4,1,32,17,35,66,25,65,47,41.64,99,29.5,55.5,-3.5,41.9,47,SIT
+15,13047,Jacardia Wright,RB,SEA,Active,Out,PHI,Brian Fleury,Vic Fangio,50,,0,50,,0,50,20,20,67,50,50,100,46.87,78,25,38.5,-11.5,41.5,48,OUT
+15,11643,Jaylen Wright,RB,MIA,Active,,GB,Bobby Slowik,Jonathan Gannon,50,,0,50,,0,25,18,28,80,5,47,13,40.8,30,14.5,42.5,13.5,41.3,49,SIT
+15,8150,Kyren Williams,RB,LA,Active,,DAL,Sean McVay,Christian Parker,50,,0,50,,0,33,23,36,39,22,48,13,45.91,90,27.5,51.5,-3.5,41.1,50,SIT
+15,12504,Kaleb Johnson,RB,GB,Active,,MIA,Matt LaFleur,Jeff Hafley,50,,0,50,,0,29,10,47,47,22,63,34,47.2,92,28,42.5,-13.5,40.2,51,SIT
+15,4663,Austin Ekeler,RB,WAS,Active,,ATL,David Blough,Jeff Ulbrich,50,,0,53,21,1,24,21,24,77,11,72,17,47.16,71,23.5,41.5,-5.5,40.1,52,SIT
+15,10219,Chris Rodriguez Jr.,RB,JAX,Active,,HOU,Liam Coen,Matt Burke,56,30.3,1,48,5.5,1,30,30,38,45,23,50,21,46.95,48,18.5,40.5,3.5,40,53,SIT
+15,8194,Jashaun Corbin,RB,DAL,Active,,LAR,Brian Schottenheimer,Chris Shula,50,,0,50,,0,19,10,17,46,3,81,5,46.31,73,24,51.5,3.5,39.9,54,SIT
+15,13424,Seth McGowan,RB,IND,Active,,TEN,Shane Steichen,Robert Saleh,54,25.8,1,47,2.7,1,26,27,29,48,14,58,21,45.65,78,25,48.5,-1.5,39.3,55,SIT
+15,13337,Emmett Johnson,RB,KC,Active,,NE,Andy Reid,Zak Kuhr,50,,0,50,,0,30,26,38,48,19,29,21,42.2,73,24,37.5,-10.5,39.2,56,SIT
+15,4866,Saquon Barkley,RB,PHI,Active,,SEA,Sean Mannion,Mike Macdonald,50,,0,52,18.5,1,34,31,52,21,9,54,2,44.16,25,13.5,38.5,11.5,38.4,57,SIT
+15,11655,Tyrone Tracy Jr.,RB,NYG,Active,,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,24,30,26,37,16,62,13,42.59,65,22.2,41.5,-2.9,37.8,58,SIT
+15,12491,Corey Kiner,RB,NE,Active,,KC,Josh McDaniels,Steve Spagnuolo,67,22.43,4,50,,0,21,6,21,44,2,79,17,43.88,25,13.5,37.5,10.5,36.6,59,SIT
+15,6806,J.K. Dobbins,RB,JAX,Active,,HOU,Liam Coen,Matt Burke,56,30.3,1,48,6.9,1,17,32,25,45,12,50,13,46.95,48,18.5,40.5,3.5,36,60,SIT
+15,11370,Chris Brooks,RB,GB,Active,,MIA,Matt LaFleur,Jeff Hafley,50,,0,50,,0,16,16,17,47,3,81,13,47.2,92,28,42.5,-13.5,35.7,61,SIT
+15,11583,Jonathon Brooks,RB,CAR,Active,,CIN,Brad Idzik,Al Golden,50,,0,50,,0,23,20,24,30,9,56,13,48.46,83,26,55.5,3.5,35.6,62,SIT
+15,6130,Devin Singletary,RB,NYG,Active,,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,26,15,31,37,19,52,21,42.59,65,22.2,41.5,-2.9,35.3,63,SIT
+15,8143,Jerome Ford,RB,ARI,Active,,NYJ,Mike LaFleur,Aaron Glenn,46,6.4,1,50,,0,10,3,8,50,6,50,5,45.81,50,19,43.5,5.5,35.1,64,SIT
+15,9227,Israel Abanikanda,RB,DAL,Active,,LAR,Brian Schottenheimer,Chris Shula,50,,0,50,,0,10,6,10,46,0,50,5,46.31,73,24,51.5,3.5,35,65,SIT
+15,13405,Kaytron Allen,RB,MIA,Active,,GB,Bobby Slowik,Jonathan Gannon,50,,0,50,,0,25,11,27,80,2,28,29,40.8,30,14.5,42.5,13.5,35,66,SIT
+15,12787,Josh Williams,RB,TB,Active,,NO,Zac Robinson,Brandon Staley,49,14.4,2,46,1.1,1,3,8,2,62,0,35,17,40.31,76,24.5,42.5,-6.5,34.8,67,SIT
+15,6918,Salvon Ahmed,RB,CHI,Active,,BUF,Ben Johnson,Jim Leonhard,50,,0,50,,0,18,15,17,41,5,72,21,54.58,86,26.8,56.5,2.9,34.7,68,SIT
+15,00-0036567,Elijah Mitchell,RB,PHI,UNKNOWN,,SEA,Sean Mannion,Mike Macdonald,50,,0,50,,0,36,20,35,21,4,69,5,44.16,25,13.5,38.5,11.5,34.5,69,SIT
+15,6039,Ty Johnson,RB,BUF,Active,,CHI,Joe Brady,Dennis Allen,50,,0,50,,0,9,7,10,69,19,58,13,45.85,100,29.8,56.5,-3.1,34.5,70,SIT
+15,8181,Connor Heyward,RB,LV,Active,,DEN,Klint Kubiak,Vance Joseph,57,32.1,1,50,,0,20,20,20,23,50,50,21,35.21,52,19.2,45.5,7.1,34.3,71,SIT
+15,11579,Audric Estime,RB,NO,Active,,TB,Kellen Moore,Todd Bowles,43,13.43,4,46,1.1,1,33,14,31,53,9,42,13,36.08,46,18,42.5,6.5,34.1,72,SIT
+15,7021,Rico Dowdle,RB,PIT,Active,,BAL,Mike McCarthy,Jesse Minter,50,,0,50,,0,28,13,31,45,5,48,13,36.57,60,21,39.5,-2.5,34.1,73,SIT
+15,9506,Sean Tucker,RB,TB,Active,,NO,Zac Robinson,Brandon Staley,49,14.4,2,49,9.55,2,6,4,7,62,0,35,2,40.31,76,24.5,42.5,-6.5,34,74,SIT
+15,13305,Mike Washington Jr.,RB,LV,Active,,DEN,Klint Kubiak,Vance Joseph,57,32.1,1,47,4.2,1,31,12,35,23,5,78,21,35.21,52,19.2,45.5,7.1,33.8,75,SIT
+15,2359,Ameer Abdullah,RB,JAX,Active,,HOU,Liam Coen,Matt Burke,56,30.3,1,46,0,1,28,17,33,45,11,32,38,46.95,48,18.5,40.5,3.5,33.7,76,SIT
+15,12738,Phil Mafah,RB,NYG,Active,,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,21,6,29,37,25,50,9,42.59,65,22.2,41.5,-2.9,33.5,77,SIT
+15,11199,Emari Demercado,RB,HOU,Active,,JAX,Nick Caley,Anthony Campanile,53,22.1,1,50,,0,18,7,19,21,3,32,13,37.88,64,22,40.5,-3.5,33.4,78,SIT
+15,11581,MarShawn Lloyd,RB,GB,Active,,MIA,Matt LaFleur,Jeff Hafley,50,,0,50,,0,15,12,20,47,2,55,21,47.2,92,28,42.5,-13.5,33.4,79,SIT
+15,00-0036893,Najee Harris,RB,NYG,UNKNOWN,,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,22,6,24,37,16,62,5,42.59,65,22.2,41.5,-2.9,33,80,SIT
+15,9220,Evan Hull,RB,ARI,Active,,NYJ,Mike LaFleur,Aaron Glenn,46,6.4,1,50,,0,9,2,8,50,2,34,21,45.81,50,19,43.5,5.5,32.9,81,SIT
+15,11729,Sione Vaki,RB,DET,Active,Out,MIN,Drew Petzing,Brian Flores,57,32.8,1,49,8,1,32,16,29,35,11,73,96,43.46,55,20,44.5,4.5,32.9,82,OUT
+15,13603,Gregory Desrosiers,RB,LAC,Active,,Unknown,Unknown,Unknown,50,,0,50,,0,20,20,20,50,0,50,29,,,,,,32.5,83,SIT
+15,7607,Michael Carter,RB,TEN,Active,,IND,Brian Daboll,Lou Anarumo,47,9.4,1,46,7,2,16,7,16,20,16,90,5,46.66,71,23.5,48.5,1.5,31.5,84,SIT
+15,11186,Carlos Washington Jr.,RB,MIA,Active,,GB,Bobby Slowik,Jonathan Gannon,50,,0,50,,0,3,5,4,80,0,88,5,40.8,30,14.5,42.5,13.5,31.4,85,SIT
+15,00-0038738,Hunter Luepke,RB,DAL,UNKNOWN,,LAR,Brian Schottenheimer,Chris Shula,50,,0,50,,0,2,2,2,46,0,34,5,46.31,73,24,51.5,3.5,31.1,86,SIT
+15,8136,Rachaad White,RB,WAS,Active,,ATL,David Blough,Jeff Ulbrich,50,,0,44,3.1,2,14,6,13,77,2,36,21,47.16,71,23.5,41.5,-5.5,31,87,SIT
+15,13414,Kaelon Black,RB,SF,Active,,Unknown,Unknown,Unknown,50,,0,50,,0,20,18,20,50,6,54,21,,,,,,30.4,88,SIT
+15,11573,Frank Gore Jr.,RB,BUF,Active,,CHI,Joe Brady,Dennis Allen,50,,0,50,,0,3,1,5,69,0,50,5,45.85,100,29.8,56.5,-3.1,30.1,89,SIT
+15,7608,Khalil Herbert,RB,ATL,Active,,WAS,Tommy Rees,Daronte Jones,50,,0,50,,0,8,9,6,31,0,38,13,39.3,46,18,41.5,5.5,30.1,90,SIT
+15,13433,Riley Nowakowski,RB,PIT,Active,,BAL,Mike McCarthy,Jesse Minter,50,,0,50,,0,20,20,20,45,50,50,29,36.57,60,21,39.5,-2.5,29.7,91,SIT
+15,11575,Ray Davis,RB,BUF,Active,,CHI,Joe Brady,Dennis Allen,50,,0,50,,0,7,1,6,69,2,32,21,45.85,100,29.8,56.5,-3.1,29.4,92,SIT
+15,11280,Brady Russell,RB,SEA,Active,,PHI,Brian Fleury,Vic Fangio,50,,0,50,,0,0,0,0,67,0,53,30,46.87,78,25,38.5,-11.5,29.3,93,SIT
+15,8195,Ronnie Rivers,RB,LA,Active,,DAL,Sean McVay,Christian Parker,50,,0,50,,0,17,8,11,39,0,29,21,45.91,90,27.5,51.5,-3.5,29.3,94,SIT
+15,9511,Keaton Mitchell,RB,LAC,Active,,Unknown,Unknown,Unknown,50,,0,50,,0,10,3,12,50,6,33,13,,,,,,29.2,95,SIT
+15,12543,Tahj Brooks,RB,CIN,Active,,CAR,Zac Taylor,Ejiro Evero,50,,0,50,,0,6,2,10,66,0,28,25,41.64,99,29.5,55.5,-3.5,28.8,96,SIT
+15,13418,Robert Henry Jr.,RB,WAS,Active,,ATL,David Blough,Jeff Ulbrich,50,,0,50,,0,7,1,6,77,0,50,38,47.16,71,23.5,41.5,-5.5,28.2,97,SIT
+15,12471,DJ Giddens,RB,IND,Active,,TEN,Shane Steichen,Robert Saleh,54,25.8,1,50,,0,8,5,8,48,0,51,25,45.65,78,25,48.5,-1.5,28.1,98,SIT
+15,11647,Kimani Vidal,RB,LAC,Active,Out,Unknown,Unknown,Unknown,50,,0,50,,0,25,18,27,50,3,55,100,,,,,,28.1,99,OUT
+15,11644,Cody Schrader,RB,DEN,Active,,LV,Davis Webb,Rob Leonard,58,35.2,1,46,0.3,1,9,3,10,44,0,31,5,44.51,84,26.2,45.5,-6.9,28,100,SIT
+15,6931,DeeJay Dallas,RB,MIN,Active,,DET,Kevin O'Connell,Kelvin Sheppard,47,8.4,1,46,0.4,1,2,4,2,78,2,41,21,47.21,76,24.5,44.5,-4.5,27.9,101,SIT
+15,13403,Jam Miller,RB,ATL,Active,,WAS,Tommy Rees,Daronte Jones,50,,0,50,,0,9,5,7,31,3,62,29,39.3,46,18,41.5,5.5,27.9,102,SIT
+15,10235,Roschon Johnson,RB,CHI,Active,,BUF,Ben Johnson,Jim Leonhard,50,,0,50,,0,7,4,6,41,12,28,30,54.58,86,26.8,56.5,2.9,27.5,103,SIT
+15,8208,Tyler Badie,RB,DEN,Active,,LV,Davis Webb,Rob Leonard,58,35.2,1,50,,0,10,4,8,44,0,29,21,44.51,84,26.2,45.5,-6.9,27.5,104,SIT
+15,13339,Davon Booth,RB,IND,Active,,TEN,Shane Steichen,Robert Saleh,54,25.8,1,50,,0,3,5,4,48,0,50,13,45.65,78,25,48.5,-1.5,27.3,105,SIT
+15,13516,Max Bredeson,RB,MIN,Active,,DET,Kevin O'Connell,Kelvin Sheppard,47,8.4,1,50,,0,2,0,3,78,2,46,38,47.21,76,24.5,44.5,-4.5,27.1,106,SIT
+15,11577,Will Shipley,RB,PHI,Active,,SEA,Sean Mannion,Mike Macdonald,50,,0,50,,0,21,8,29,21,6,33,13,44.16,25,13.5,38.5,11.5,27.1,107,SIT
+15,14026,DJ Herman,RB,MIA,Active,,GB,Bobby Slowik,Jonathan Gannon,50,,0,50,,0,3,4,3,80,0,32,38,40.8,30,14.5,42.5,13.5,26.8,108,SIT
+15,9225,Tank Bigsby,RB,PHI,Active,,SEA,Sean Mannion,Mike Macdonald,50,,0,46,-0.2,1,21,8,24,21,17,29,21,44.16,25,13.5,38.5,11.5,26.6,109,SIT
+15,4035,Alvin Kamara,RB,NO,Active,,TB,Kellen Moore,Todd Bowles,43,13.43,4,53,13.05,4,6,5,5,53,11,65,25,36.08,46,18,42.5,6.5,26.1,110,SIT
+15,12356,Jabari Small,RB,DET,Active,,MIN,Drew Petzing,Brian Flores,57,32.8,1,50,,0,0,0,0,35,0,50,5,43.46,55,20,44.5,4.5,26,111,SIT
+15,00-0033376,Patrick Ricard,RB,NYG,UNKNOWN,,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,3,3,4,37,5,58,5,42.59,65,22.2,41.5,-2.9,25.8,112,SIT
+15,11571,Isaiah Davis,RB,NYJ,Active,,ARI,Frank Reich,Nick Rallis,50,,0,47,2,1,0,0,0,61,0,54,21,43.71,76,24.5,43.5,-5.5,25.6,113,SIT
+15,12969,Lan Larison,RB,NE,Active,,KC,Josh McDaniels,Steve Spagnuolo,67,22.43,4,50,,0,5,1,5,44,3,34,25,43.88,25,13.5,37.5,10.5,25.5,114,SIT
+15,7720,Kene Nwangwu,RB,NYJ,Active,,ARI,Frank Reich,Nick Rallis,50,,0,50,,0,0,0,0,61,0,53,30,43.71,76,24.5,43.5,-5.5,25.4,115,SIT
+15,00-0033854,Dare Ogunbowale,RB,HOU,UNKNOWN,,JAX,Nick Caley,Anthony Campanile,53,22.1,1,46,0,1,3,4,3,21,0,31,5,37.88,64,22,40.5,-3.5,25.2,116,SIT
+15,12897,Nate Carter,RB,KC,Active,,NE,Andy Reid,Zak Kuhr,50,,0,50,,0,3,1,4,48,0,31,9,42.2,73,24,37.5,-10.5,24.9,117,SIT
+15,11237,Jacob Saylors,RB,DET,Active,,MIN,Drew Petzing,Brian Flores,57,32.8,1,46,0,1,2,2,2,35,2,28,30,43.46,55,20,44.5,4.5,24.7,118,SIT
+15,12544,LeQuint Allen Jr.,RB,JAX,Active,,HOU,Liam Coen,Matt Burke,56,30.3,1,46,0.1,1,6,6,6,45,0,46,34,46.95,48,18.5,40.5,3.5,24.7,119,SIT
+15,12531,Trevor Etienne,RB,CAR,Active,,CIN,Brad Idzik,Al Golden,50,,0,50,,0,2,0,2,30,12,39,25,48.46,83,26,55.5,3.5,24.6,120,SIT
+15,6828,A.J. Dillon,RB,PHI,Active,,SEA,Sean Mannion,Mike Macdonald,50,,0,50,,0,15,8,8,21,2,50,5,44.16,25,13.5,38.5,11.5,24.4,121,SIT
+15,8139,Zamir White,RB,NO,Active,,TB,Kellen Moore,Todd Bowles,43,13.43,4,50,,0,3,2,3,53,0,50,5,36.08,46,18,42.5,6.5,23.8,122,SIT
+15,12516,Kalel Mullings,RB,TEN,Active,,IND,Brian Daboll,Lou Anarumo,47,9.4,1,50,,0,3,1,6,20,0,50,9,46.66,71,23.5,48.5,1.5,23.7,123,SIT
+15,13288,Nicholas Singleton,RB,TEN,Active,,IND,Brian Daboll,Lou Anarumo,47,9.4,1,50,,0,3,2,3,20,5,56,21,46.66,71,23.5,48.5,1.5,23.7,124,SIT
+15,12939,Anthony Tyus III,RB,CAR,Active,,CIN,Brad Idzik,Al Golden,50,,0,50,,0,0,0,0,30,0,52,34,48.46,83,26,55.5,3.5,23.3,125,SIT
+15,00-0038614,Scott Matlock,RB,LAC,UNKNOWN,,Unknown,Unknown,Unknown,50,,0,50,,0,0,0,0,50,0,57,5,,,,,,23.2,126,SIT
+15,7204,Reggie Gilliam,RB,NE,Active,Questionable,KC,Josh McDaniels,Steve Spagnuolo,67,22.43,4,43,2.4,2,3,3,4,44,0,32,60,43.88,25,13.5,37.5,10.5,23.1,127,SIT
+15,12928,Amar Johnson,RB,LAC,Active,,Unknown,Unknown,Unknown,50,,0,50,,0,0,0,0,50,0,56,9,,,,,,22.9,128,SIT
+15,13419,Jaydn Ott,RB,KC,Active,Questionable,NE,Andy Reid,Zak Kuhr,50,,0,50,,0,6,1,5,48,0,23,59,42.2,73,24,37.5,-10.5,22.9,129,SIT
+15,13423,Eli Heidenreich,RB,PIT,Active,,BAL,Mike McCarthy,Jesse Minter,50,,0,50,,0,0,0,0,45,0,52,38,36.57,60,21,39.5,-2.5,22.8,130,SIT
+15,11570,Rasheen Ali,RB,BAL,Active,,PIT,Declan Doyle,Patrick Graham,50,,0,50,,0,0,0,0,43,0,54,21,41.28,48,18.5,39.5,2.5,22.2,131,SIT
+15,9510,Lew Nichols,RB,PIT,Active,,BAL,Mike McCarthy,Jesse Minter,50,,0,50,,0,2,0,2,45,3,28,30,36.57,60,21,39.5,-2.5,21.9,132,SIT
+15,8254,Julius Chestnut,RB,TEN,Active,,IND,Brian Daboll,Lou Anarumo,47,9.4,1,46,0,1,0,0,0,20,0,54,21,46.66,71,23.5,48.5,1.5,21.7,133,SIT
+15,11582,Carson Steele,RB,PHI,Active,,SEA,Sean Mannion,Mike Macdonald,50,,0,50,,0,3,2,2,21,0,37,5,44.16,25,13.5,38.5,11.5,19.8,134,SIT
+15,11574,Dylan Laube,RB,LV,Active,,DEN,Klint Kubiak,Vance Joseph,57,32.1,1,46,0,1,2,2,2,23,0,28,30,35.21,52,19.2,45.5,7.1,19.7,135,SIT
+15,12467,Jordan James,RB,SF,Active,,Unknown,Unknown,Unknown,50,,0,50,,0,0,0,0,50,0,52,34,,,,,,18.4,136,SIT
+15,6794,Justin Jefferson,WR,MIN,Active,,DET,Kevin O'Connell,Kelvin Sheppard,49,27,1,53,14.3,1,100,85,44,59,12,75,2,47.96,76,24.5,44.5,-4.5,66.2,1,START
+15,6786,CeeDee Lamb,WR,DAL,Active,,LAR,Brian Schottenheimer,Chris Shula,50,,0,50,,0,67,85,35,50,23,89,2,54.25,73,24,51.5,3.5,61,2,START
+15,8112,Drake London,WR,ATL,Active,,WAS,Tommy Rees,Daronte Jones,50,,0,50,,0,72,79,35,65,19,86,2,52.17,46,18,41.5,5.5,59.4,3,START
+15,13279,Carnell Tate,WR,TEN,Active,,IND,Brian Daboll,Lou Anarumo,48,25.5,1,55,19,1,63,91,30,54,8,87,10,43.17,71,23.5,48.5,1.5,58.7,4,START
+15,7564,Ja'Marr Chase,WR,CIN,Active,,CAR,Zac Taylor,Ejiro Evero,50,,0,54,17.5,1,78,56,36,80,12,50,2,42.39,99,29.5,55.5,-3.5,58.2,5,START
+15,9488,Jaxon Smith-Njigba,WR,SEA,Active,,PHI,Brian Fleury,Vic Fangio,50,,0,50,,0,43,88,35,76,5,61,2,33.66,78,25,38.5,-11.5,56,6,START
+15,9997,Zay Flowers,WR,BAL,Active,,PIT,Declan Doyle,Patrick Graham,50,,0,57,22.1,1,67,71,37,49,8,91,2,53.57,48,18.5,39.5,2.5,55.9,7,START
+15,5947,Jakobi Meyers,WR,JAX,Active,,HOU,Liam Coen,Matt Burke,47,23.7,1,53,13.3,1,76,63,40,34,31,77,17,52.77,48,18.5,40.5,3.5,55.1,8,START
+15,7547,Amon-Ra St. Brown,WR,DET,Active,,MIN,Drew Petzing,Brian Flores,50,29.6,1,52,12.6,1,70,70,34,33,19,83,2,47.74,55,20,44.5,4.5,54.8,9,START
+15,11620,Rome Odunze,WR,CHI,Active,,BUF,Ben Johnson,Jim Leonhard,50,,0,50,,0,48,80,24,51,8,79,2,48.28,86,26.8,56.5,2.9,54.4,10,START
+15,9487,Parker Washington,WR,JAX,Active,,HOU,Liam Coen,Matt Burke,47,23.7,1,51,10.4,1,72,72,31,34,16,75,2,52.77,48,18.5,40.5,3.5,54.1,11,START
+15,8167,Christian Watson,WR,GB,Active,,MIA,Matt LaFleur,Jeff Hafley,50,,0,50,,0,48,64,23,67,8,77,13,51.78,92,28,42.5,-13.5,52.8,12,START
+15,8134,Khalil Shakir,WR,BUF,Active,,CHI,Joe Brady,Dennis Allen,50,,0,50,,0,50,57,28,53,11,74,13,55.02,100,29.8,56.5,-3.1,52.1,13,START
+15,12501,Matthew Golden,WR,GB,Active,,MIA,Matt LaFleur,Jeff Hafley,50,,0,50,,0,43,67,22,67,6,67,6,51.78,92,28,42.5,-13.5,52,14,START
+15,12492,Pat Bryant,WR,DEN,Active,,LV,Davis Webb,Rob Leonard,46,21,1,49,6.2,1,46,69,22,56,14,73,6,49.7,84,26.2,45.5,-6.9,51.9,15,START
+15,12526,Tetairoa McMillan,WR,CAR,Active,,CIN,Brad Idzik,Al Golden,50,,0,50,,0,48,62,23,49,20,83,6,46.59,83,26,55.5,3.5,51.5,16,START
+15,12718,Konata Mumpfield,WR,LA,Active,,DAL,Sean McVay,Christian Parker,50,,0,50,,0,35,32,21,76,0,83,6,39.53,90,27.5,51.5,-3.5,50.1,17,START
+15,8137,George Pickens,WR,DAL,Active,,LAR,Brian Schottenheimer,Chris Shula,50,,0,50,,0,54,49,28,50,23,65,13,54.25,73,24,51.5,3.5,49.5,18,START
+15,8144,Chris Olave,WR,NO,Active,,TB,Kellen Moore,Todd Bowles,30,22.65,4,46,6.78,4,63,59,31,56,5,70,2,46.14,46,18,42.5,6.5,49,19,START
+15,5872,Deebo Samuel Sr.,WR,SF,Active,Questionable,Unknown,Unknown,Unknown,50,,0,50,,0,61,46,34,50,9,68,47,,,,,,48.8,20,START
+15,12514,Emeka Egbuka,WR,TB,Active,,NO,Zac Robinson,Brandon Staley,49,27.85,2,46,5,2,48,48,21,64,12,75,6,43.88,76,24.5,42.5,-6.5,47.8,21,START
+15,7569,Nico Collins,WR,HOU,Active,,JAX,Nick Caley,Anthony Campanile,58,44.6,1,51,10.9,1,52,43,19,68,8,80,2,46.39,64,22,40.5,-3.5,47.8,22,START
+15,11646,Jalen Coker,WR,CAR,Active,,CIN,Brad Idzik,Al Golden,50,,0,50,,0,46,56,23,49,9,61,13,46.59,83,26,55.5,3.5,47.7,23,START
+15,7525,DeVonta Smith,WR,PHI,Active,,SEA,Sean Mannion,Mike Macdonald,50,,0,50,,0,57,70,31,40,5,49,2,42.07,25,13.5,38.5,11.5,47.4,24,START
+15,4983,DJ Moore,WR,BUF,Active,,CHI,Joe Brady,Dennis Allen,50,,0,44,2.25,2,43,39,25,53,17,62,2,55.02,100,29.8,56.5,-3.1,47.2,25,FLEX
+15,13298,KC Concepcion Jr.,WR,CLE,Active,,NYG,Todd Monken,Dennard Wilson,50,,0,50,,0,48,54,24,57,8,74,10,48.09,52,19.2,41.5,3.1,47,26,FLEX
+15,6801,Tee Higgins,WR,CIN,Active,,CAR,Zac Taylor,Ejiro Evero,50,,0,52,12,1,33,38,15,80,17,74,13,42.39,99,29.5,55.5,-3.5,46.2,27,FLEX
+15,13670,Harrison Wallace III,WR,ARI,Active,,NYJ,Mike LaFleur,Aaron Glenn,55,39.6,1,50,,0,48,44,28,43,5,64,10,37.98,50,19,43.5,5.5,46.1,28,FLEX
+15,8148,Jameson Williams,WR,DET,Active,,MIN,Drew Petzing,Brian Flores,50,29.6,1,54,17,1,52,58,24,33,12,51,13,47.74,55,20,44.5,4.5,45.8,29,FLEX
+15,11635,Ladd McConkey,WR,LAC,Active,,Unknown,Unknown,Unknown,50,,0,50,,0,48,49,27,50,9,76,2,,,,,,45.8,30,FLEX
+15,13276,Omar Cooper Jr.,WR,NYJ,Active,,ARI,Frank Reich,Nick Rallis,50,,0,50,,0,46,49,22,52,6,56,29,51.29,76,24.5,43.5,-5.5,45.1,31,FLEX
+15,5846,DK Metcalf,WR,PIT,Active,,BAL,Mike McCarthy,Jesse Minter,50,,0,49,6.5,1,37,41,26,72,0,87,2,41.74,60,21,39.5,-2.5,44.8,32,FLEX
+15,8146,Garrett Wilson,WR,NYJ,Active,,ARI,Frank Reich,Nick Rallis,50,,0,50,9.1,1,39,36,24,52,8,81,2,51.29,76,24.5,43.5,-5.5,44.4,33,FLEX
+15,13317,Ted Hurst III,WR,TB,Active,,NO,Zac Robinson,Brandon Staley,49,27.85,2,50,,0,39,46,15,64,17,55,21,43.88,76,24.5,42.5,-6.5,44.2,34,FLEX
+15,7526,Jaylen Waddle,WR,DEN,Active,,LV,Davis Webb,Rob Leonard,46,21,1,50,9.1,1,41,37,19,56,3,85,13,49.7,84,26.2,45.5,-6.9,44.1,35,FLEX
+15,12519,Luther Burden III,WR,CHI,Active,,BUF,Ben Johnson,Jim Leonhard,50,,0,50,,0,41,36,21,51,3,79,17,48.28,86,26.8,56.5,2.9,43.6,36,FLEX
+15,6957,James Proche II,WR,TEN,Active,,IND,Brian Daboll,Lou Anarumo,48,25.5,1,50,,0,50,20,20,54,50,50,9,43.17,71,23.5,48.5,1.5,43.4,37,SIT
+15,11628,Marvin Harrison Jr.,WR,HOU,Active,,JAX,Nick Caley,Anthony Campanile,58,44.6,1,49,6.4,1,39,40,14,68,3,75,13,46.39,64,22,40.5,-3.5,43.3,38,SIT
+15,11632,Malik Nabers,WR,NYG,Active,,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,46,36,25,43,8,76,2,33.78,65,22.2,41.5,-2.9,42.6,39,SIT
+15,10218,Xavier Hutchinson,WR,HOU,Active,,JAX,Nick Caley,Anthony Campanile,58,44.6,1,47,3,1,43,37,16,68,6,56,21,46.39,64,22,40.5,-3.5,42.4,40,SIT
+15,2449,Stefon Diggs,WR,WAS,Active,,ATL,David Blough,Jeff Ulbrich,50,,0,65,13.1,4,37,34,24,38,6,78,10,44.89,71,23.5,41.5,-5.5,42,41,SIT
+15,11834,Devaughn Vele,WR,NO,Active,,TB,Kellen Moore,Todd Bowles,30,22.65,4,46,4.5,2,37,36,19,56,28,75,13,46.14,46,18,42.5,6.5,40.8,42,SIT
+15,7562,Tutu Atwell,WR,LA,Active,,DAL,Sean McVay,Christian Parker,50,,0,50,,0,17,17,9,76,0,51,21,39.53,90,27.5,51.5,-3.5,40.7,43,SIT
+15,13296,Caleb Douglas,WR,MIA,Active,,GB,Bobby Slowik,Jonathan Gannon,50,,0,50,,0,41,37,20,47,16,76,10,47.34,30,14.5,42.5,13.5,40.6,44,SIT
+15,13270,CJ Daniels,WR,LA,Active,,DAL,Sean McVay,Christian Parker,50,,0,50,,0,15,7,9,76,15,64,21,39.53,90,27.5,51.5,-3.5,40.4,45,SIT
+15,11625,Adonai Mitchell,WR,NYJ,Active,,ARI,Frank Reich,Nick Rallis,50,,0,50,,0,28,33,17,52,5,70,13,51.29,76,24.5,43.5,-5.5,40,46,SIT
+15,6783,Jerry Jeudy,WR,CLE,Active,,NYG,Todd Monken,Dennard Wilson,50,,0,54,16.6,1,30,39,15,57,14,57,21,48.09,52,19.2,41.5,3.1,39.7,47,SIT
+15,4037,Chris Godwin Jr.,WR,TB,Active,,NO,Zac Robinson,Brandon Staley,49,27.85,2,51,10.5,1,35,25,16,64,8,69,25,43.88,76,24.5,42.5,-6.5,39.6,48,SIT
+15,9500,Josh Downs,WR,KC,Active,,NE,Andy Reid,Zak Kuhr,50,,0,50,,0,41,27,18,42,9,53,13,53.48,73,24,37.5,-10.5,39.5,49,SIT
+15,3634,Kalif Raymond,WR,CHI,Active,,BUF,Ben Johnson,Jim Leonhard,50,,0,50,,0,37,28,20,51,0,53,25,48.28,86,26.8,56.5,2.9,39.4,50,SIT
+15,10229,Rashee Rice,WR,KC,Active,,NE,Andy Reid,Zak Kuhr,50,,0,50,,0,35,22,16,42,11,77,2,53.48,73,24,37.5,-10.5,39.3,51,SIT
+15,9756,Jordan Addison,WR,MIN,Active,,DET,Kevin O'Connell,Kelvin Sheppard,49,27,1,51,9.6,1,30,25,13,59,8,76,13,47.96,76,24.5,44.5,-4.5,39.2,52,SIT
+15,11168,Xavier Smith,WR,LA,Active,,DAL,Sean McVay,Christian Parker,50,,0,50,,0,15,7,8,76,5,66,30,39.53,90,27.5,51.5,-3.5,39.1,53,SIT
+15,11762,Anthony Gould,WR,IND,Active,,TEN,Shane Steichen,Robert Saleh,54,35.8,1,46,0,1,22,30,12,61,6,72,13,52.03,78,25,48.5,-1.5,39,54,SIT
+15,13301,Antonio Williams,WR,WAS,Active,Questionable,ATL,David Blough,Jeff Ulbrich,50,,0,50,,0,37,48,18,38,5,42,59,44.89,71,23.5,41.5,-5.5,38.9,55,SIT
+15,13285,Malachi Fields,WR,NYG,Active,,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,41,34,23,43,3,53,21,33.78,65,22.2,41.5,-2.9,38.8,56,SIT
+15,9502,Tank Dell,WR,HOU,Active,,JAX,Nick Caley,Anthony Campanile,58,44.6,1,50,,0,33,27,13,68,2,70,30,46.39,64,22,40.5,-3.5,38.8,57,SIT
+15,12482,Savion Williams,WR,GB,Active,,MIA,Matt LaFleur,Jeff Hafley,50,,0,50,,0,33,18,19,67,0,52,25,51.78,92,28,42.5,-13.5,38.7,58,SIT
+15,10213,Tre Tucker,WR,LV,Active,,DEN,Klint Kubiak,Vance Joseph,52,32.4,1,49,7,1,41,36,20,39,0,55,2,37.41,52,19.2,45.5,7.1,38.5,59,SIT
+15,12499,Elic Ayomanor,WR,TEN,Active,,IND,Brian Daboll,Lou Anarumo,48,25.5,1,47,1.3,1,24,35,11,54,6,80,17,43.17,71,23.5,48.5,1.5,38.3,60,SIT
+15,13394,Josh Cameron,WR,JAX,Active,,HOU,Liam Coen,Matt Burke,47,23.7,1,46,0,1,39,29,21,34,14,79,29,52.77,48,18.5,40.5,3.5,38.1,61,SIT
+15,11783,Ryan Flournoy,WR,DAL,Active,,LAR,Brian Schottenheimer,Chris Shula,50,,0,50,,0,28,34,12,50,9,42,21,54.25,73,24,51.5,3.5,37.9,62,SIT
+15,10226,Andrei Iosivas,WR,CIN,Active,,CAR,Zac Taylor,Ejiro Evero,50,,0,48,3.9,1,22,19,11,80,8,51,21,42.39,99,29.5,55.5,-3.5,37.8,63,SIT
+15,9504,Kayshon Boutte,WR,HOU,Active,,JAX,Nick Caley,Anthony Campanile,58,44.6,1,48,3.6,1,17,48,8,68,2,37,30,46.39,64,22,40.5,-3.5,37.8,64,SIT
+15,7812,Simi Fehoko,WR,ARI,Active,,NYJ,Mike LaFleur,Aaron Glenn,55,39.6,1,50,,0,35,22,20,43,5,49,21,37.98,50,19,43.5,5.5,37.7,65,SIT
+15,13297,Reggie Virgil,WR,ARI,Active,,NYJ,Mike LaFleur,Aaron Glenn,55,39.6,1,50,,0,24,34,13,43,8,49,21,37.98,50,19,43.5,5.5,37.6,66,SIT
+15,1479,Keenan Allen,WR,SF,Active,,Unknown,Unknown,Unknown,50,,0,50,,0,28,38,14,50,5,47,29,,,,,,37.4,67,SIT
+15,13311,Chris Bell,WR,MIA,Active,,GB,Bobby Slowik,Jonathan Gannon,50,,0,50,,0,41,26,20,47,0,73,21,47.34,30,14.5,42.5,13.5,36.5,68,SIT
+15,9754,Quentin Johnston,WR,LAC,Active,,Unknown,Unknown,Unknown,50,,0,50,,0,33,38,19,50,2,47,13,,,,,,36.5,69,SIT
+15,12530,Travis Hunter,WR,JAX,Active,,HOU,Liam Coen,Matt Burke,47,23.7,1,50,,0,20,20,20,34,50,50,6,52.77,48,18.5,40.5,3.5,36.2,70,SIT
+15,4039,Cooper Kupp,WR,SEA,Active,,PHI,Brian Fleury,Vic Fangio,50,,0,56,20,1,15,28,11,76,8,39,21,33.66,78,25,38.5,-11.5,35.9,71,SIT
+15,13294,Makai Lemon,WR,PHI,Active,,SEA,Sean Mannion,Mike Macdonald,50,,0,50,,0,33,36,18,40,3,74,21,42.07,25,13.5,38.5,11.5,35.9,72,SIT
+15,8204,Bo Melton,WR,GB,Active,,MIA,Matt LaFleur,Jeff Hafley,50,,0,50,,0,17,18,11,67,6,50,30,51.78,92,28,42.5,-13.5,35.4,73,SIT
+15,5045,Courtland Sutton,WR,DEN,Active,,LV,Davis Webb,Rob Leonard,46,21,1,46,0,1,35,6,15,56,17,46,25,49.7,84,26.2,45.5,-6.9,35.3,74,SIT
+15,3155,Laquon Treadwell,WR,IND,Active,,TEN,Shane Steichen,Robert Saleh,54,35.8,1,48,4.1,1,24,15,13,61,5,38,6,52.03,78,25,48.5,-1.5,35.2,75,SIT
+15,13281,Jordyn Tyson,WR,NO,Active,,TB,Kellen Moore,Todd Bowles,30,22.65,4,50,,0,30,29,14,56,6,66,29,46.14,46,18,42.5,6.5,35,76,SIT
+15,13274,Germie Bernard,WR,PIT,Active,,BAL,Mike McCarthy,Jesse Minter,50,,0,50,,0,20,16,14,72,8,64,21,41.74,60,21,39.5,-2.5,34.7,77,SIT
+15,8917,KaVontae Turpin,WR,DAL,Active,Questionable,LAR,Brian Schottenheimer,Chris Shula,50,,0,50,,0,24,29,11,50,0,61,64,54.25,73,24,51.5,3.5,34.5,78,SIT
+15,6386,Alex Bachman,WR,LA,Active,,DAL,Sean McVay,Christian Parker,50,,0,50,,0,0,0,0,76,0,56,9,39.53,90,27.5,51.5,-3.5,34.4,79,SIT
+15,8119,Jahan Dotson,WR,ATL,Active,,WAS,Tommy Rees,Daronte Jones,50,,0,50,,0,26,17,11,65,6,57,13,52.17,46,18,41.5,5.5,34.3,80,SIT
+15,13075,Myles Price,WR,MIN,Active,,DET,Kevin O'Connell,Kelvin Sheppard,49,27,1,46,0,1,20,25,9,59,5,44,34,47.96,76,24.5,44.5,-4.5,34,81,SIT
+15,13293,Ja'Kobi Lane,WR,BAL,Active,,PIT,Declan Doyle,Patrick Graham,50,,0,50,,0,33,24,12,49,8,31,29,53.57,48,18.5,39.5,2.5,33.9,82,SIT
+15,7571,Rashod Bateman,WR,BAL,Active,,PIT,Declan Doyle,Patrick Graham,50,,0,49,7,1,26,26,11,49,2,45,13,53.57,48,18.5,39.5,2.5,33.9,83,SIT
+15,13477,Colbie Young,WR,CIN,Active,,CAR,Zac Taylor,Ejiro Evero,50,,0,50,,0,11,14,5,80,9,50,38,42.39,99,29.5,55.5,-3.5,33.8,84,SIT
+15,00-0038839,Mitchell Tinsley,WR,CIN,UNKNOWN,,CAR,Zac Taylor,Ejiro Evero,50,,0,50,,0,9,4,4,80,8,62,5,42.39,99,29.5,55.5,-3.5,33.4,85,SIT
+15,13011,Brennan Presley,WR,LA,Active,,DAL,Sean McVay,Christian Parker,50,,0,50,,0,0,0,0,76,0,52,34,39.53,90,27.5,51.5,-3.5,33.1,86,SIT
+15,12483,Jack Bech,WR,LV,Active,Questionable,DEN,Klint Kubiak,Vance Joseph,52,32.4,1,57,22.8,1,26,38,12,39,6,27,47,37.41,52,19.2,45.5,7.1,33.1,87,SIT
+15,00-0036259,Jauan Jennings,WR,MIN,UNKNOWN,,DET,Kevin O'Connell,Kelvin Sheppard,49,27,1,47,3.1,1,20,12,8,59,2,54,5,47.96,76,24.5,44.5,-4.5,33,88,SIT
+15,11637,Keon Coleman,WR,BUF,Active,,CHI,Joe Brady,Dennis Allen,50,,0,50,,0,20,7,9,53,0,50,21,55.02,100,29.8,56.5,-3.1,33,89,SIT
+15,6427,Ashton Dulin,WR,IND,Active,,TEN,Shane Steichen,Robert Saleh,54,35.8,1,50,,0,17,11,10,61,6,46,21,52.03,78,25,48.5,-1.5,32.9,90,SIT
+15,00-0036988,Josh Palmer,WR,BUF,INACTIVE,,CHI,Joe Brady,Dennis Allen,50,,0,50,,0,15,7,8,53,5,44,5,55.02,100,29.8,56.5,-3.1,32.9,91,SIT
+15,4177,Mack Hollins,WR,NE,Active,,KC,Josh McDaniels,Steve Spagnuolo,54,30.1,4,33,2.73,3,37,30,21,20,5,63,21,41.39,25,13.5,37.5,10.5,32.8,92,SIT
+15,3200,Sterling Shepard,WR,NYJ,Active,,ARI,Frank Reich,Nick Rallis,50,,0,42,1.45,2,9,21,6,52,17,50,13,51.29,76,24.5,43.5,-5.5,32.8,93,SIT
+15,13411,Zavion Thomas,WR,CHI,Active,,BUF,Ben Johnson,Jim Leonhard,50,,0,50,,0,15,27,9,51,0,33,38,48.28,86,26.8,56.5,2.9,32.8,94,SIT
+15,13264,Dohnte Meyers,WR,CIN,Active,,CAR,Zac Taylor,Ejiro Evero,50,,0,50,,0,11,8,5,80,0,66,38,42.39,99,29.5,55.5,-3.5,32.7,95,SIT
+15,6927,Quez Watkins,WR,IND,Active,,TEN,Shane Steichen,Robert Saleh,54,35.8,1,50,,0,13,18,7,61,0,47,30,52.03,78,25,48.5,-1.5,32.4,96,SIT
+15,13338,Kevin Coleman Jr.,WR,MIA,Active,,GB,Bobby Slowik,Jonathan Gannon,50,,0,50,,0,30,19,15,47,6,58,29,47.34,30,14.5,42.5,13.5,32.2,97,SIT
+15,2216,Mike Evans,WR,SF,Active,Out,Unknown,Unknown,Unknown,50,,0,50,,0,37,22,18,50,16,56,85,,,,,,31.9,98,OUT
+15,8676,Rashid Shaheed,WR,SEA,Active,,PHI,Brian Fleury,Vic Fangio,50,,0,46,0,1,13,9,13,76,6,47,21,33.66,78,25,38.5,-11.5,31.9,99,SIT
+15,12497,Tory Horton,WR,SEA,Active,,PHI,Brian Fleury,Vic Fangio,50,,0,50,,0,20,12,9,76,6,30,34,33.66,78,25,38.5,-11.5,31.8,100,SIT
+15,13413,Cyrus Allen,WR,KC,Active,,NE,Andy Reid,Zak Kuhr,50,,0,50,,0,17,21,8,42,3,51,38,53.48,73,24,37.5,-10.5,31.7,101,SIT
+15,13320,Zachariah Branch,WR,ATL,Active,,WAS,Tommy Rees,Daronte Jones,50,,0,50,,0,26,11,12,65,8,34,29,52.17,46,18,41.5,5.5,31.6,102,SIT
+15,3286,Demarcus Robinson,WR,SF,Active,,Unknown,Unknown,Unknown,50,,0,50,,0,17,17,12,50,8,60,34,,,,,,31.3,103,SIT
+15,5938,Lil'Jordan Humphrey,WR,DEN,Active,,LV,Davis Webb,Rob Leonard,46,21,1,50,,0,9,6,6,56,0,76,5,49.7,84,26.2,45.5,-6.9,31.3,104,SIT
+15,11630,Roman Wilson,WR,PIT,Active,,BAL,Mike McCarthy,Jesse Minter,50,,0,52,11.5,1,7,14,5,72,3,82,30,41.74,60,21,39.5,-2.5,31.3,105,SIT
+15,4981,Calvin Ridley,WR,TEN,Active,,IND,Brian Daboll,Lou Anarumo,48,25.5,1,46,0,1,17,24,9,54,3,27,34,43.17,71,23.5,48.5,1.5,31.1,106,SIT
+15,11624,Xavier Worthy,WR,KC,Active,,NE,Andy Reid,Zak Kuhr,50,,0,50,,0,20,10,9,42,2,57,21,53.48,73,24,37.5,-10.5,31.1,107,SIT
+15,9501,DeMario Douglas,WR,NE,Active,Questionable,KC,Josh McDaniels,Steve Spagnuolo,54,30.1,4,49,6.3,1,33,29,20,20,0,62,51,41.39,25,13.5,37.5,10.5,31,108,SIT
+15,8180,Jalen Nailor,WR,LV,Active,,DEN,Klint Kubiak,Vance Joseph,52,32.4,1,47,2.6,1,28,6,13,39,11,76,21,37.41,52,19.2,45.5,7.1,31,109,SIT
+15,11618,Jalen McMillan,WR,TB,Active,,NO,Zac Robinson,Brandon Staley,49,27.85,2,50,,0,15,13,7,64,2,43,30,43.88,76,24.5,42.5,-6.5,30.9,110,SIT
+15,8147,John Metchie III,WR,CAR,Active,,CIN,Brad Idzik,Al Golden,50,,0,50,,0,13,9,6,49,3,67,21,46.59,83,26,55.5,3.5,30.9,111,SIT
+15,6819,Michael Pittman Jr.,WR,PIT,Active,,BAL,Mike McCarthy,Jesse Minter,50,,0,55,18.8,1,11,10,9,72,0,58,21,41.74,60,21,39.5,-2.5,30.8,112,SIT
+15,7521,Chris Blair,WR,ATL,Active,,WAS,Tommy Rees,Daronte Jones,50,,0,50,,0,20,9,8,65,8,49,30,52.17,46,18,41.5,5.5,30.5,113,SIT
+15,11608,Isaiah Williams,WR,NYJ,Active,,ARI,Frank Reich,Nick Rallis,50,,0,50,,0,22,9,10,52,2,28,30,51.29,76,24.5,43.5,-5.5,30.4,114,SIT
+15,12485,Tez Johnson,WR,TB,Active,,NO,Zac Robinson,Brandon Staley,49,27.85,2,50,9.3,1,20,7,7,64,0,44,34,43.88,76,24.5,42.5,-6.5,30.3,115,SIT
+15,11377,Tyrell Shavers,WR,BUF,Active,,CHI,Joe Brady,Dennis Allen,50,,0,50,,0,9,12,4,53,3,28,30,55.02,100,29.8,56.5,-3.1,30.3,116,SIT
+15,7496,Nick Westbrook-Ikhine,WR,IND,Active,,TEN,Shane Steichen,Robert Saleh,54,35.8,1,50,,0,7,0,4,61,0,76,5,52.03,78,25,48.5,-1.5,30.2,117,SIT
+15,8121,Romeo Doubs,WR,NE,Active,,KC,Josh McDaniels,Steve Spagnuolo,54,30.1,4,51,11.2,1,22,29,11,20,5,49,2,41.39,25,13.5,37.5,10.5,30.2,118,SIT
+15,8135,Treylon Burks,WR,WAS,Active,,ATL,David Blough,Jeff Ulbrich,50,,0,46,0,1,13,15,8,38,2,52,13,44.89,71,23.5,41.5,-5.5,29.6,119,SIT
+15,7865,Brandon Smith,WR,PIT,Active,,BAL,Mike McCarthy,Jesse Minter,50,,0,50,,0,11,9,6,72,0,37,5,41.74,60,21,39.5,-2.5,29.5,120,SIT
+15,11627,Troy Franklin,WR,DEN,Active,,LV,Davis Webb,Rob Leonard,46,21,1,46,0,1,11,10,6,56,0,46,30,49.7,84,26.2,45.5,-6.9,29.5,121,SIT
+15,13402,Skyler Bell,WR,BUF,Active,,CHI,Joe Brady,Dennis Allen,50,,0,50,,0,9,0,6,53,4,54,38,55.02,100,29.8,56.5,-3.1,29.4,122,SIT
+15,12496,Tai Felton,WR,MIN,Active,,DET,Kevin O'Connell,Kelvin Sheppard,49,27,1,46,0,1,13,11,6,59,3,28,25,47.96,76,24.5,44.5,-4.5,29.3,123,SIT
+15,12848,Josh Kelly,WR,HOU,Active,,JAX,Nick Caley,Anthony Campanile,58,44.6,1,50,,0,7,6,3,68,0,50,9,46.39,64,22,40.5,-3.5,29.2,124,SIT
+15,8756,Brandon Johnson,WR,PIT,Active,,BAL,Mike McCarthy,Jesse Minter,50,,0,50,,0,7,7,5,72,0,50,5,41.74,60,21,39.5,-2.5,29.1,125,SIT
+15,13346,Denzel Boston,WR,CLE,Active,Questionable,NYG,Todd Monken,Dennard Wilson,50,,0,50,,0,11,10,5,57,9,79,51,48.09,52,19.2,41.5,3.1,29.1,126,SIT
+15,13333,Deion Burks,WR,IND,Active,,TEN,Shane Steichen,Robert Saleh,54,35.8,1,49,6.8,1,11,6,6,61,0,41,38,52.03,78,25,48.5,-1.5,28.9,127,SIT
+15,9494,Marvin Mims Jr.,WR,DEN,Active,,LV,Davis Webb,Rob Leonard,46,21,1,49,5.7,1,13,7,7,56,2,28,30,49.7,84,26.2,45.5,-6.9,28.8,128,SIT
+15,12829,Coleman Owen,WR,GB,Active,,MIA,Matt LaFleur,Jeff Hafley,50,,0,50,,0,2,4,1,67,0,31,9,51.78,92,28,42.5,-13.5,28.6,129,SIT
+15,3269,Chris Moore,WR,BAL,Active,,PIT,Declan Doyle,Patrick Graham,50,,0,49,7.25,2,11,11,6,49,9,41,13,53.57,48,18.5,39.5,2.5,28.5,130,SIT
+15,13541,Lewis Bond,WR,HOU,Active,,JAX,Nick Caley,Anthony Campanile,58,44.6,1,50,,0,7,0,4,68,0,50,13,46.39,64,22,40.5,-3.5,28.3,131,SIT
+15,5154,Trent Sherfield,WR,BUF,Active,,CHI,Joe Brady,Dennis Allen,50,,0,50,,0,0,0,0,53,0,50,9,55.02,100,29.8,56.5,-3.1,27.9,132,SIT
+15,13179,Ja'seem Reed,WR,CAR,Active,,CIN,Brad Idzik,Al Golden,50,,0,50,,0,7,0,3,49,6,50,9,46.59,83,26,55.5,3.5,27.8,133,SIT
+15,8117,Jalen Tolbert,WR,MIA,Active,,GB,Bobby Slowik,Jonathan Gannon,50,,0,50,,0,20,14,9,47,8,34,30,47.34,30,14.5,42.5,13.5,27.8,134,SIT
+15,5374,Justin Watson,WR,KC,Active,,NE,Andy Reid,Zak Kuhr,50,,0,50,,0,7,6,3,42,0,50,9,53.48,73,24,37.5,-10.5,27.6,135,SIT
+15,00-0035662,Marquise Brown,WR,PHI,UNKNOWN,,SEA,Sean Mannion,Mike Macdonald,50,,0,54,15.3,1,17,13,8,40,0,58,5,42.07,25,13.5,38.5,11.5,27.6,136,SIT
+15,12535,Isaac TeSlaa,WR,DET,Active,,MIN,Drew Petzing,Brian Flores,50,29.6,1,53,13.9,1,7,14,3,33,6,66,25,47.74,55,20,44.5,4.5,27.5,137,SIT
+15,8253,Deven Thompkins,WR,LV,Active,,DEN,Klint Kubiak,Vance Joseph,52,32.4,1,46,0,1,10,11,4,39,0,70,5,37.41,52,19.2,45.5,7.1,27.4,138,SIT
+15,7595,Tylan Wallace,WR,CLE,Active,,NYG,Todd Monken,Dennard Wilson,50,,0,50,,0,15,10,6,57,0,28,30,48.09,52,19.2,41.5,3.1,27.4,139,SIT
+15,13200,Max Hurleman,WR,PIT,Active,,BAL,Mike McCarthy,Jesse Minter,50,,0,50,,0,7,9,4,72,3,27,34,41.74,60,21,39.5,-2.5,27.1,140,SIT
+15,5970,Greg Dortch,WR,BUF,Active,,CHI,Joe Brady,Dennis Allen,50,,0,50,7.6,1,2,1,1,53,2,34,30,55.02,100,29.8,56.5,-3.1,27,141,SIT
+15,13325,Jordan Hudson,WR,DAL,Active,,LAR,Brian Schottenheimer,Chris Shula,50,,0,50,,0,7,0,3,50,0,50,13,54.25,73,24,51.5,3.5,27,142,SIT
+15,11631,Brian Thomas Jr.,WR,JAX,Active,,HOU,Liam Coen,Matt Burke,47,23.7,1,46,0,1,20,4,10,34,3,56,30,52.77,48,18.5,40.5,3.5,26.9,143,SIT
+15,13770,J. Michael Sturdivant,WR,GB,Active,,MIA,Matt LaFleur,Jeff Hafley,50,,0,50,,0,2,0,1,67,0,37,38,51.78,92,28,42.5,-13.5,26.9,144,SIT
+15,13199,Montorie Foster Jr.,WR,SEA,Active,,PHI,Brian Fleury,Vic Fangio,50,,0,50,,0,0,0,0,76,0,50,9,33.66,78,25,38.5,-11.5,26.9,145,SIT
+15,12509,Tre' Harris,WR,LAC,Active,Out,Unknown,Unknown,Unknown,50,,0,50,,0,28,23,16,50,2,37,100,,,,,,26.9,146,OUT
+15,13760,Jaden Bradley,WR,WAS,Active,,ATL,David Blough,Jeff Ulbrich,50,,0,50,,0,7,8,3,38,0,50,13,44.89,71,23.5,41.5,-5.5,26.7,147,SIT
+15,12889,Beaux Collins,WR,ATL,Active,,WAS,Tommy Rees,Daronte Jones,50,,0,50,,0,9,2,4,65,4,51,34,52.17,46,18,41.5,5.5,26.6,148,SIT
+15,6154,David Sills V,WR,TB,Active,,NO,Zac Robinson,Brandon Staley,49,27.85,2,47,5.85,2,0,0,0,64,0,56,9,43.88,76,24.5,42.5,-6.5,26.5,149,SIT
+15,11911,Jeshaun Jones,WR,MIN,Active,,DET,Kevin O'Connell,Kelvin Sheppard,49,27,1,50,,0,4,7,2,59,0,31,30,47.96,76,24.5,44.5,-4.5,26.5,150,SIT
+15,8755,Kaden Davis,WR,CHI,Active,,BUF,Ben Johnson,Jim Leonhard,50,,0,50,,0,0,0,0,51,0,50,5,48.28,86,26.8,56.5,2.9,26.5,151,SIT
+15,6271,Olamide Zaccheaus,WR,ATL,Active,,WAS,Tommy Rees,Daronte Jones,50,,0,50,,0,11,4,5,65,5,28,30,52.17,46,18,41.5,5.5,26.5,152,SIT
+15,6853,Van Jefferson,WR,WAS,Active,,ATL,David Blough,Jeff Ulbrich,50,,0,51,9.5,1,13,6,8,38,3,33,34,44.89,71,23.5,41.5,-5.5,26.4,153,SIT
+15,10225,Jonathan Mingo,WR,DAL,Active,,LAR,Brian Schottenheimer,Chris Shula,50,,0,50,,0,9,4,4,50,0,28,30,54.25,73,24,51.5,3.5,26.3,154,SIT
+15,13981,Kolbe Katsis,WR,DEN,Active,,LV,Davis Webb,Rob Leonard,46,21,1,50,,0,0,0,0,56,0,50,13,49.7,84,26.2,45.5,-6.9,26.3,155,SIT
+15,8168,Skyy Moore,WR,GB,Active,Questionable,MIA,Matt LaFleur,Jeff Hafley,50,,0,50,,0,2,3,1,67,3,23,60,51.78,92,28,42.5,-13.5,26,156,SIT
+15,4351,Tim Patrick,WR,NYJ,Active,,ARI,Frank Reich,Nick Rallis,50,,0,42,0.9,2,9,5,5,52,0,27,38,51.29,76,24.5,43.5,-5.5,26,157,SIT
+15,7596,Elijah Moore,WR,PHI,Active,,SEA,Sean Mannion,Mike Macdonald,50,,0,53,9.1,3,17,13,10,40,0,34,21,42.07,25,13.5,38.5,11.5,25.9,158,SIT
+15,8861,Irvin Charles,WR,SEA,Active,,PHI,Brian Fleury,Vic Fangio,50,,0,46,0,1,0,0,0,76,0,53,30,33.66,78,25,38.5,-11.5,25.9,159,SIT
+15,12925,Jamaal Pritchett,WR,NYJ,Active,,ARI,Frank Reich,Nick Rallis,50,,0,50,,0,0,0,0,52,0,50,9,51.29,76,24.5,43.5,-5.5,25.9,160,SIT
+15,12634,Jordan Watkins,WR,SF,Active,,Unknown,Unknown,Unknown,50,,0,50,,0,11,12,6,50,5,27,34,,,,,,25.9,161,SIT
+15,4274,David Moore,WR,CAR,Active,,CIN,Brad Idzik,Al Golden,50,,0,50,,0,2,0,1,49,0,41,9,46.59,83,26,55.5,3.5,25.8,162,SIT
+15,11617,Malachi Corley,WR,CLE,Active,,NYG,Todd Monken,Dennard Wilson,50,,0,42,0.8,2,9,10,4,57,0,28,30,48.09,52,19.2,41.5,3.1,25.7,163,SIT
+15,7090,Darnell Mooney,WR,NYG,Active,Out,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,17,18,9,43,2,25,96,33.78,65,22.2,41.5,-2.9,25.5,164,OUT
+15,11157,Brycen Tremayne,WR,CAR,Active,,CIN,Brad Idzik,Al Golden,50,,0,50,,0,4,0,2,49,0,42,30,46.59,83,26,55.5,3.5,25.4,165,SIT
+15,11629,Devontez Walker,WR,BAL,Active,Out,PIT,Declan Doyle,Patrick Graham,50,,0,50,,0,13,16,7,49,0,39,100,53.57,48,18.5,39.5,2.5,25.3,166,OUT
+15,7066,K.J. Osborn,WR,TEN,Active,,IND,Brian Daboll,Lou Anarumo,48,25.5,1,45,3.2,2,0,0,0,54,0,57,5,43.17,71,23.5,48.5,1.5,25.3,167,SIT
+15,8200,Kevin Austin Jr.,WR,NO,Active,,TB,Kellen Moore,Todd Bowles,30,22.65,4,47,2.3,1,7,6,3,56,0,50,5,46.14,46,18,42.5,6.5,25.2,168,SIT
+15,7039,Cody White,WR,MIN,Active,,DET,Kevin O'Connell,Kelvin Sheppard,49,27,1,50,,0,2,0,1,59,0,38,30,47.96,76,24.5,44.5,-4.5,25.1,169,SIT
+15,11994,Kameron Johnson,WR,TB,Active,,NO,Zac Robinson,Brandon Staley,49,27.85,2,41,0,2,0,0,0,64,0,53,30,43.88,76,24.5,42.5,-6.5,25.1,170,SIT
+15,13079,Jahdae Walker,WR,CHI,Active,,BUF,Ben Johnson,Jim Leonhard,50,,0,50,,0,2,0,1,51,0,37,34,48.28,86,26.8,56.5,2.9,25,171,SIT
+15,13726,Camden Brown,WR,DAL,Active,,LAR,Brian Schottenheimer,Chris Shula,50,,0,50,,0,4,3,2,50,0,31,38,54.25,73,24,51.5,3.5,24.9,172,SIT
+15,11320,Nikko Remigio,WR,HOU,Active,,JAX,Nick Caley,Anthony Campanile,58,44.6,1,46,0,1,2,1,1,68,0,28,30,46.39,64,22,40.5,-3.5,24.9,173,SIT
+15,13554,CJ Williams,WR,JAX,Active,,HOU,Liam Coen,Matt Burke,47,23.7,1,50,,0,7,4,3,34,3,64,38,52.77,48,18.5,40.5,3.5,24.8,174,SIT
+15,13825,Malik McClain,WR,NYJ,Active,,ARI,Frank Reich,Nick Rallis,50,,0,50,,0,0,0,0,52,0,52,38,51.29,76,24.5,43.5,-5.5,24.8,175,SIT
+15,12860,Theo Wease Jr.,WR,LAC,Active,,Unknown,Unknown,Unknown,50,,0,50,,0,11,8,6,50,6,50,9,,,,,,24.8,176,SIT
+15,13150,Darius Cooper,WR,PHI,Active,Out,SEA,Sean Mannion,Mike Macdonald,50,,0,50,,0,22,19,12,40,0,38,100,42.07,25,13.5,38.5,11.5,24.7,177,OUT
+15,13268,Elijah Sarratt,WR,BAL,Active,,PIT,Declan Doyle,Patrick Graham,50,,0,50,,0,7,4,3,49,0,26,38,53.57,48,18.5,39.5,2.5,24.7,178,SIT
+15,13491,Kaden Wetjen,WR,PIT,Active,,BAL,Mike McCarthy,Jesse Minter,50,,0,50,,0,0,0,0,72,0,52,38,41.74,60,21,39.5,-2.5,24.7,179,SIT
+15,12971,Ke'Shawn Williams,WR,ARI,Active,,NYJ,Mike LaFleur,Aaron Glenn,55,39.6,1,50,,0,0,0,0,43,0,50,34,37.98,50,19,43.5,5.5,24.6,180,SIT
+15,5773,KhaDarel Hodge,WR,SF,Active,,Unknown,Unknown,Unknown,50,,0,50,,0,4,7,3,50,0,38,9,,,,,,24.5,181,SIT
+15,12542,Efton Chism III,WR,NE,Active,,KC,Josh McDaniels,Steve Spagnuolo,54,30.1,4,50,,0,15,19,7,20,6,29,34,41.39,25,13.5,37.5,10.5,24.3,182,SIT
+15,12863,Andrew Armstrong,WR,KC,Active,,NE,Andy Reid,Zak Kuhr,50,,0,50,,0,2,3,1,42,0,27,34,53.48,73,24,37.5,-10.5,23.7,183,SIT
+15,13963,Nick DeGennaro,WR,WAS,Active,,ATL,David Blough,Jeff Ulbrich,50,,0,50,,0,0,0,0,38,0,50,13,44.89,71,23.5,41.5,-5.5,23.7,184,SIT
+15,00-0038728,Jared Wayne,WR,MIA,UNKNOWN,,GB,Bobby Slowik,Jonathan Gannon,50,,0,50,,0,9,0,0,47,0,50,5,47.34,30,14.5,42.5,13.5,23.5,185,SIT
+15,12503,Isaiah Bond,WR,CLE,Active,,NYG,Todd Monken,Dennard Wilson,50,,0,46,0,1,0,0,0,57,0,52,34,48.09,52,19.2,41.5,3.1,23.2,186,SIT
+15,12888,Dalen Cambre,WR,NYG,Active,,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,0,0,0,43,0,50,9,33.78,65,22.2,41.5,-2.9,23.1,187,SIT
+15,9497,Jalin Hyatt,WR,NYG,Active,,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,7,2,3,43,0,29,30,33.78,65,22.2,41.5,-2.9,23,188,SIT
+15,2197,Brandin Cooks,WR,SF,Active,Out,Unknown,Unknown,Unknown,50,,0,50,,0,15,11,8,50,5,66,100,,,,,,22.8,189,OUT
+15,13101,Gage Larvadain,WR,BAL,Active,,PIT,Declan Doyle,Patrick Graham,50,,0,46,0,1,0,0,0,49,0,52,34,53.57,48,18.5,39.5,2.5,22.6,190,SIT
+15,6798,Jalen Reagor,WR,MIA,Active,,GB,Bobby Slowik,Jonathan Gannon,50,,0,48,3.4,1,7,2,3,47,0,28,30,47.34,30,14.5,42.5,13.5,21.7,191,SIT
+15,7587,Dyami Brown,WR,WAS,Active,Out,ATL,David Blough,Jeff Ulbrich,50,,0,46,0,1,9,7,5,38,0,20,100,44.89,71,23.5,41.5,-5.5,21.6,192,OUT
+15,11506,Jalen Cropper,WR,NO,Active,Questionable,TB,Kellen Moore,Todd Bowles,30,22.65,4,50,,0,0,0,0,56,0,52,35,46.14,46,18,42.5,6.5,21.6,193,SIT
+15,8414,Britain Covey,WR,PHI,Active,,SEA,Sean Mannion,Mike Macdonald,50,,0,50,,0,7,5,4,40,3,28,30,42.07,25,13.5,38.5,11.5,21.4,194,SIT
+15,13329,Malik Benson,WR,LV,Active,,DEN,Klint Kubiak,Vance Joseph,52,32.4,1,50,,0,2,0,1,39,6,37,38,37.41,52,19.2,45.5,7.1,21.3,195,SIT
+15,12547,Kyle Williams,WR,NE,Active,,KC,Josh McDaniels,Steve Spagnuolo,54,30.1,4,50,,0,7,0,4,20,3,75,34,41.39,25,13.5,37.5,10.5,21.2,196,SIT
+15,13420,Bryce Lance,WR,NO,Active,,TB,Kellen Moore,Todd Bowles,30,22.65,4,50,,0,2,0,1,56,0,37,38,46.14,46,18,42.5,6.5,21.1,197,SIT
+15,8250,Tay Martin,WR,DET,Active,,MIN,Drew Petzing,Brian Flores,50,29.6,1,46,0,1,2,2,1,33,0,28,30,47.74,55,20,44.5,4.5,21.1,198,SIT
+15,8527,Dareke Young,WR,LV,Active,,DEN,Klint Kubiak,Vance Joseph,52,32.4,1,41,0,2,2,0,1,39,0,38,30,37.41,52,19.2,45.5,7.1,20.6,199,SIT
+15,12670,KeAndre Lambert-Smith,WR,LAC,Active,,Unknown,Unknown,Unknown,50,,0,50,,0,9,4,5,50,2,27,34,,,,,,20.4,200,SIT
+15,2750,DeAndre Carter,WR,DET,Active,Questionable,MIN,Drew Petzing,Brian Flores,50,29.6,1,46,0,1,0,0,0,33,0,47,68,47.74,55,20,44.5,4.5,19.6,201,SIT
+15,10234,Derius Davis,WR,LAC,Active,,Unknown,Unknown,Unknown,50,,0,50,,0,4,3,2,50,0,32,21,,,,,,19.5,202,SIT
+15,13533,Barion Brown,WR,NO,Active,Out,TB,Kellen Moore,Todd Bowles,30,22.65,4,50,,0,7,0,4,56,0,23,100,46.14,46,18,42.5,6.5,18.9,203,OUT
+15,10228,Charlie Jones,WR,NYG,Active,Out,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,0,0,0,43,0,43,100,33.78,65,22.2,41.5,-2.9,18.9,204,OUT
+15,11616,Jacob Cowing,WR,SF,Active,Out,Unknown,Unknown,Unknown,50,,0,50,,0,0,0,0,50,0,43,100,,,,,,14.6,205,OUT
+15,8076,Michael Bandy,WR,DEN,Active,,LV,Davis Webb,Rob Leonard,46,21,1,50,,0,50,20,20,56,50,50,5,49.7,84,26.2,45.5,-6.9,45,206,SIT
+15,11474,Dylan Drummond,WR,ATL,Active,,WAS,Tommy Rees,Daronte Jones,50,,0,50,,0,50,20,20,65,50,50,5,52.17,46,18,41.5,5.5,43.6,207,SIT
+15,8013,Tim Jones,WR,JAX,Active,,HOU,Liam Coen,Matt Burke,47,23.7,1,50,,0,50,20,20,34,50,50,5,52.77,48,18.5,40.5,3.5,40.9,208,SIT
+15,12520,Xavier Restrepo,WR,TEN,Active,,IND,Brian Daboll,Lou Anarumo,48,25.5,1,50,,0,30,23,16,54,5,49,25,43.17,71,23.5,48.5,1.5,35.8,209,SIT
+15,11306,Xavier Gipson,WR,NYG,Active,,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,11,19,6,43,0,48,30,33.78,65,22.2,41.5,-2.9,28.2,210,SIT
+15,7746,Austin Trammell,WR,JAX,Active,,HOU,Liam Coen,Matt Burke,47,23.7,1,49,5.3,1,0,0,0,34,0,57,5,52.77,48,18.5,40.5,3.5,22.8,211,SIT
+15,12732,Dominic Lovett,WR,DET,Active,,MIN,Drew Petzing,Brian Flores,50,29.6,1,50,,0,0,0,0,33,0,50,9,47.74,55,20,44.5,4.5,22.5,212,SIT
+15,8130,Trey McBride,TE,ARI,Active,,NYJ,Mike LaFleur,Aaron Glenn,56,20,1,49,5.5,1,100,100,33,42,8,74,2,41.894999999999996,50,19,43.5,5.5,66.7,1,START
+15,8131,Isaiah Likely,TE,NYG,Active,,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,89,100,27,40,17,56,2,38.185,65,22.2,41.5,-2.9,61.4,2,START
+15,1466,Travis Kelce,TE,KC,Active,,NE,Andy Reid,Zak Kuhr,50,,0,50,,0,86,92,25,37,16,67,10,47.84,73,24,37.5,-10.5,60.3,3,START
+15,8111,Cade Otton,TE,TB,Active,,NO,Zac Robinson,Brandon Staley,54,10.95,2,48,6.45,2,75,98,18,48,12,75,2,42.095,76,24.5,42.5,-6.5,60.1,4,START
+15,12506,Harold Fannin Jr.,TE,CLE,Active,,NYG,Todd Monken,Dennard Wilson,50,,0,58,25.4,1,86,85,30,47,6,81,6,45.56,52,19.2,41.5,3.1,59.4,5,START
+15,4217,George Kittle,TE,SF,Active,,Unknown,Unknown,Unknown,50,,0,50,,0,61,78,18,50,22,82,10,,,,,,57.5,6,START
+15,7694,Tommy Tremble,TE,CAR,Active,,CIN,Brad Idzik,Al Golden,50,,0,50,,0,50,96,15,47,5,49,2,47.525000000000006,83,26,55.5,3.5,54.2,7,START
+15,5844,T.J. Hockenson,TE,MIN,Active,Questionable,DET,Kevin O'Connell,Kelvin Sheppard,56,19.2,1,54,15.8,1,64,73,18,45,14,71,32,47.585,76,24.5,44.5,-4.5,53,8,START
+15,3271,Tyler Higbee,TE,LA,Active,,DAL,Sean McVay,Christian Parker,50,,0,50,,0,54,33,18,26,11,62,10,42.72,90,27.5,51.5,-3.5,48.5,9,START
+15,12518,Tyler Warren,TE,IND,Active,,TEN,Shane Steichen,Robert Saleh,53,12.8,1,49,6,1,71,46,25,29,3,67,6,48.84,78,25,48.5,-1.5,48.2,10,START
+15,10236,Dalton Kincaid,TE,BUF,Active,,CHI,Joe Brady,Dennis Allen,50,,0,50,,0,50,54,16,38,6,62,2,50.435,100,29.8,56.5,-3.1,47.8,11,START
+15,6865,Colby Parkinson,TE,LA,Active,,DAL,Sean McVay,Christian Parker,50,,0,50,,0,43,41,15,26,5,64,13,42.72,90,27.5,51.5,-3.5,47.4,12,START
+15,11604,Brock Bowers,TE,LV,Active,,DEN,Klint Kubiak,Vance Joseph,51,10.3,1,62,12.45,4,64,63,19,22,12,51,2,36.31,52,19.2,45.5,7.1,47,13,SIT
+15,8210,Chig Okonkwo,TE,WAS,Active,,ATL,David Blough,Jeff Ulbrich,50,,0,48,4.6,1,68,27,27,56,2,82,2,46.025,71,23.5,41.5,-5.5,46.6,14,SIT
+15,7600,Pat Freiermuth,TE,PIT,Active,,BAL,Mike McCarthy,Jesse Minter,50,,0,48,6.8,2,39,53,15,80,14,53,2,39.155,60,21,39.5,-2.5,45.9,15,SIT
+15,10859,Sam LaPorta,TE,DET,Active,,MIN,Drew Petzing,Brian Flores,50,8.2,1,49,6.5,1,57,45,17,47,5,69,2,45.6,55,20,44.5,4.5,44.8,16,SIT
+15,7553,Kyle Pitts Sr.,TE,ATL,Active,,WAS,Tommy Rees,Daronte Jones,50,,0,50,,0,64,41,19,36,3,86,2,45.735,46,18,41.5,5.5,44.6,17,SIT
+15,11603,AJ Barner,TE,SEA,Active,,PHI,Brian Fleury,Vic Fangio,50,,0,50,,0,46,44,19,29,19,54,2,40.265,78,25,38.5,-11.5,43.3,18,SIT
+15,12502,Gunnar Helm,TE,TEN,Active,,IND,Brian Daboll,Lou Anarumo,46,0,1,50,8,2,54,51,14,39,3,35,6,44.915,71,23.5,48.5,1.5,43.2,19,SIT
+15,12498,Mason Taylor,TE,NYJ,Active,,ARI,Frank Reich,Nick Rallis,50,,0,50,,0,36,49,13,48,0,75,6,47.5,76,24.5,43.5,-5.5,43.2,20,SIT
+15,8172,Greg Dulcich,TE,MIA,Active,,GB,Bobby Slowik,Jonathan Gannon,50,,0,50,,0,54,52,14,34,8,57,2,44.07,30,14.5,42.5,13.5,42,21,SIT
+15,3214,Hunter Henry,TE,NE,Active,,KC,Josh McDaniels,Steve Spagnuolo,45,6.1,4,55,19.6,1,46,54,17,38,5,73,6,42.635000000000005,25,13.5,37.5,10.5,41.8,22,SIT
+15,9482,Michael Mayer,TE,LV,Active,,DEN,Klint Kubiak,Vance Joseph,51,10.3,1,47,1.4,1,54,53,22,22,2,53,13,36.31,52,19.2,45.5,7.1,41.8,23,SIT
+15,13273,Josh Cuevas,TE,BAL,Active,,PIT,Declan Doyle,Patrick Graham,50,,0,50,,0,36,68,10,20,8,59,21,47.425,48,18.5,39.5,2.5,41.3,24,SIT
+15,7002,Juwan Johnson,TE,NO,Active,,TB,Kellen Moore,Todd Bowles,68,13.55,4,54,9.97,4,39,42,12,63,3,32,6,41.11,46,18,42.5,6.5,40.3,25,SIT
+15,5001,Dalton Schultz,TE,HOU,Active,,JAX,Nick Caley,Anthony Campanile,58,23.4,1,50,7.3,1,50,36,11,22,9,56,6,42.135000000000005,64,22,40.5,-3.5,39.5,26,SIT
+15,2505,Darren Waller,TE,CAR,Active,Doubtful,CIN,Brad Idzik,Al Golden,50,,0,49,7,1,32,50,10,47,9,65,89,47.525000000000006,83,26,55.5,3.5,39.4,27,SIT
+15,13421,Eli Raridon,TE,NE,Active,,KC,Josh McDaniels,Steve Spagnuolo,45,6.1,4,50,,0,25,64,10,38,8,54,21,42.635000000000005,25,13.5,37.5,10.5,37.9,28,SIT
+15,4993,Mike Gesicki,TE,CIN,Active,,CAR,Zac Taylor,Ejiro Evero,50,,0,46,0.1,1,25,25,9,51,8,54,6,42.015,99,29.5,55.5,-3.5,37.3,29,SIT
+15,7828,Noah Gray,TE,KC,Active,,NE,Andy Reid,Zak Kuhr,50,,0,50,,0,29,31,8,37,2,84,13,47.84,73,24,37.5,-10.5,37.3,30,SIT
+15,12517,Colston Loveland,TE,CHI,Active,Out,BUF,Ben Johnson,Jim Leonhard,50,,0,50,,0,36,38,11,61,3,35,100,51.43,86,26.8,56.5,2.9,37.1,31,OUT
+15,9479,Darnell Washington,TE,PIT,Active,,BAL,Mike McCarthy,Jesse Minter,50,,0,47,2.5,1,25,23,7,80,5,75,13,39.155,60,21,39.5,-2.5,36.8,32,SIT
+15,13322,Sam Roush,TE,CHI,Active,,BUF,Ben Johnson,Jim Leonhard,50,,0,50,,0,29,22,8,61,0,44,10,51.43,86,26.8,56.5,2.9,36.7,33,SIT
+15,11596,Ben Sinnott,TE,WAS,Active,,ATL,David Blough,Jeff Ulbrich,50,,0,46,0,1,21,41,7,56,5,31,13,46.025,71,23.5,41.5,-5.5,36.5,34,SIT
+15,13330,Kenyon Sadiq,TE,NYJ,Active,,ARI,Frank Reich,Nick Rallis,50,,0,50,,0,25,26,10,48,5,73,21,47.5,76,24.5,43.5,-5.5,36.5,35,SIT
+15,13308,Bauer Sharp,TE,TB,Active,,NO,Zac Robinson,Brandon Staley,54,10.95,2,50,,0,29,27,7,48,3,64,21,42.095,76,24.5,42.5,-6.5,36.1,36,SIT
+15,4033,David Njoku,TE,LAC,Active,,Unknown,Unknown,Unknown,50,,0,50,,0,36,30,12,50,12,52,6,,,,,,35.9,37,SIT
+15,12473,Mitchell Evans,TE,CAR,Active,,CIN,Brad Idzik,Al Golden,50,,0,50,,0,25,28,8,47,5,47,17,47.525000000000006,83,26,55.5,3.5,35.8,38,SIT
+15,6869,Adam Trautman,TE,DEN,Active,,LV,Davis Webb,Rob Leonard,57,21.8,1,49,7.1,1,21,23,6,57,5,51,13,47.105000000000004,84,26.2,45.5,-6.9,35.6,39,SIT
+15,9480,Brenton Strange,TE,JAX,Active,,HOU,Liam Coen,Matt Burke,55,18.2,1,50,9.4,1,32,26,9,48,8,43,2,49.86,48,18.5,40.5,3.5,35.5,40,SIT
+15,4066,Evan Engram,TE,DEN,Active,,LV,Davis Webb,Rob Leonard,57,21.8,1,52,13.4,1,18,23,5,57,5,49,6,47.105000000000004,84,26.2,45.5,-6.9,35.4,41,SIT
+15,5857,Noah Fant,TE,NO,Active,,TB,Kellen Moore,Todd Bowles,68,13.55,4,49,6.4,1,29,23,10,63,14,33,13,41.11,46,18,42.5,6.5,35.3,42,SIT
+15,00-0040879,Matthew Hibner,TE,BAL,UNKNOWN,,PIT,Declan Doyle,Patrick Graham,50,,0,50,,0,29,35,10,20,2,77,5,47.425,48,18.5,39.5,2.5,35.1,43,SIT
+15,13282,Jack Endries,TE,CIN,Active,,CAR,Zac Taylor,Ejiro Evero,50,,0,50,,0,21,22,9,51,5,48,29,42.015,99,29.5,55.5,-3.5,34.8,44,SIT
+15,11593,Brevyn Spann-Ford,TE,DAL,Active,,LAR,Brian Schottenheimer,Chris Shula,50,,0,50,,0,25,29,8,27,8,56,13,50.28,73,24,51.5,3.5,34.7,45,SIT
+15,5906,Dawson Knox,TE,BUF,Active,,CHI,Joe Brady,Dennis Allen,50,,0,50,,0,21,14,7,38,8,55,17,50.435,100,29.8,56.5,-3.1,33.7,46,SIT
+15,5012,Mark Andrews,TE,BAL,Active,,PIT,Declan Doyle,Patrick Graham,50,,0,50,9.1,1,29,24,10,20,6,85,6,47.425,48,18.5,39.5,2.5,33.7,47,SIT
+15,8110,Jake Ferguson,TE,DAL,Active,Questionable,LAR,Brian Schottenheimer,Chris Shula,50,,0,50,,0,21,35,5,27,6,51,32,50.28,73,24,51.5,3.5,33.6,48,SIT
+15,8225,Daniel Bellinger,TE,TEN,Active,,IND,Brian Daboll,Lou Anarumo,46,0,1,46,0,1,29,15,9,39,5,49,13,44.915,71,23.5,48.5,1.5,32.2,49,SIT
+15,11597,Theo Johnson,TE,NYG,Active,,CLE,Matt Nagy,Mike Rutenberg,50,,0,50,,0,25,18,6,40,2,60,13,38.185,65,22.2,41.5,-2.9,31.7,50,SIT
+15,10220,Will Mallory,TE,IND,Active,Out,TEN,Shane Steichen,Robert Saleh,53,12.8,1,48,4,1,48,12,15,29,3,46,100,48.84,78,25,48.5,-1.5,31.7,51,OUT
+15,1339,Zach Ertz,TE,PHI,Active,,SEA,Sean Mannion,Mike Macdonald,50,,0,50,8.6,1,29,25,9,48,9,29,21,43.114999999999995,25,13.5,38.5,11.5,31,52,SIT
+15,4144,Jonnu Smith,TE,GB,Active,,MIA,Matt LaFleur,Jeff Hafley,50,,0,54,12.5,2,11,7,3,24,3,70,6,49.49,92,28,42.5,-13.5,29.6,53,SIT
+15,13307,Marlin Klein,TE,HOU,Active,Out,JAX,Nick Caley,Anthony Campanile,58,23.4,1,50,,0,21,29,5,22,6,46,100,42.135000000000005,64,22,40.5,-3.5,28.1,54,OUT
+15,5022,Dallas Goedert,TE,PHI,Active,Out,SEA,Sean Mannion,Mike Macdonald,50,,0,50,,0,32,27,10,48,0,30,100,43.114999999999995,25,13.5,38.5,11.5,27.8,55,OUT
+15,13349,Eli Stowers,TE,PHI,Active,,SEA,Sean Mannion,Mike Macdonald,50,,0,50,,0,25,9,9,48,0,43,10,43.114999999999995,25,13.5,38.5,11.5,27.7,56,SIT
