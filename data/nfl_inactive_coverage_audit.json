@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-18T18:12:44.033783+00:00",
+  "generated_at_utc": "2026-12-18T22:08:36.039159+00:00",
   "window_days": 8,
   "summary": {
     "verified": 0,
     "unverified": 0,
     "missing_near_kickoff": 0,
-    "pending": 19
+    "pending": 20
   },
   "games": [
     {
@@ -156,6 +156,14 @@
       "game_id": "2026_16_LA_SEA",
       "week": 16,
       "kickoff_utc": "2026-12-26T01:15:00+00:00",
+      "status": "pending",
+      "official_inactives_verified": false,
+      "source_url": null
+    },
+    {
+      "game_id": "2026_16_CIN_IND",
+      "week": 16,
+      "kickoff_utc": "2026-12-26T21:30:00+00:00",
       "status": "pending",
       "official_inactives_verified": false,
       "source_url": null
