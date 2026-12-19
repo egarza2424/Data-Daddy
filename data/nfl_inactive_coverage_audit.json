@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-19T20:24:49.181868+00:00",
+  "generated_at_utc": "2026-12-19T23:20:19.110594+00:00",
   "window_days": 8,
   "summary": {
     "verified": 0,
     "unverified": 0,
-    "missing_near_kickoff": 1,
-    "pending": 26
+    "missing_near_kickoff": 2,
+    "pending": 27
   },
   "games": [
     {
@@ -20,7 +20,7 @@
       "game_id": "2026_15_CHI_BUF",
       "week": 15,
       "kickoff_utc": "2026-12-20T01:20:00+00:00",
-      "status": "pending",
+      "status": "missing_near_kickoff",
       "official_inactives_verified": false,
       "source_url": null
     },
@@ -220,6 +220,22 @@
       "game_id": "2026_16_CAR_PIT",
       "week": 16,
       "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "status": "pending",
+      "official_inactives_verified": false,
+      "source_url": null
+    },
+    {
+      "game_id": "2026_16_TEN_LV",
+      "week": 16,
+      "kickoff_utc": "2026-12-27T21:05:00+00:00",
+      "status": "pending",
+      "official_inactives_verified": false,
+      "source_url": null
+    },
+    {
+      "game_id": "2026_16_SF_KC",
+      "week": 16,
+      "kickoff_utc": "2026-12-27T21:25:00+00:00",
       "status": "pending",
       "official_inactives_verified": false,
       "source_url": null
