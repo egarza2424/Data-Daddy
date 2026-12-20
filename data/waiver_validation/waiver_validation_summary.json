@@ -1,19 +1,19 @@
 {
-  "snapshot_files": 10,
-  "recommendation_rows": 100,
-  "recorded_game_rows": 81,
-  "missing_or_unavailable_rows": 19,
+  "snapshot_files": 11,
+  "recommendation_rows": 110,
+  "recorded_game_rows": 82,
+  "missing_or_unavailable_rows": 28,
   "conflicting_stat_records": 0,
-  "verified_pregame_rows": 98,
+  "verified_pregame_rows": 108,
   "post_kickoff_rows": 0,
   "timing_unavailable_rows": 2,
-  "predictive_accuracy_eligible_rows": 81,
-  "eligible_average_ppr": 7.64,
+  "predictive_accuracy_eligible_rows": 82,
+  "eligible_average_ppr": 7.7,
   "eligible_average_ppr_by_position": {
     "QB": 15.01,
     "RB": 5.67,
     "TE": 5.04,
-    "WR": 9.05
+    "WR": 9.15
   },
   "eligible_spearman_rank_correlation": -0.038,
   "eligible_spearman_by_week": {
@@ -25,7 +25,8 @@
     "2026_week_11": -0.267,
     "2026_week_12": -0.5,
     "2026_week_13": -0.476,
-    "2026_week_14": 0.018
+    "2026_week_14": 0.018,
+    "2026_week_15": null
   },
   "eligible_top_five_recommendations": 42,
   "eligible_top_five_hits": 10,
