@@ -1,18 +1,18 @@
 {
-  "generated_at_utc": "2026-12-20T14:22:10.001605+00:00",
+  "generated_at_utc": "2026-12-20T18:42:15.680825+00:00",
   "window_days": 8,
   "summary": {
     "verified": 0,
     "unverified": 0,
-    "missing_near_kickoff": 0,
-    "pending": 28
+    "missing_near_kickoff": 11,
+    "pending": 17
   },
   "games": [
     {
       "game_id": "2026_15_CIN_CAR",
       "week": 15,
       "kickoff_utc": "2026-12-20T18:00:00+00:00",
-      "status": "pending",
+      "status": "missing_near_kickoff",
       "official_inactives_verified": false,
       "source_url": null
     },
@@ -20,7 +20,7 @@
       "game_id": "2026_15_MIA_GB",
       "week": 15,
       "kickoff_utc": "2026-12-20T18:00:00+00:00",
-      "status": "pending",
+      "status": "missing_near_kickoff",
       "official_inactives_verified": false,
       "source_url": null
     },
@@ -28,7 +28,7 @@
       "game_id": "2026_15_JAX_HOU",
       "week": 15,
       "kickoff_utc": "2026-12-20T18:00:00+00:00",
-      "status": "pending",
+      "status": "missing_near_kickoff",
       "official_inactives_verified": false,
       "source_url": null
     },
@@ -36,7 +36,7 @@
       "game_id": "2026_15_CLE_NYG",
       "week": 15,
       "kickoff_utc": "2026-12-20T18:00:00+00:00",
-      "status": "pending",
+      "status": "missing_near_kickoff",
       "official_inactives_verified": false,
       "source_url": null
     },
@@ -44,7 +44,7 @@
       "game_id": "2026_15_BAL_PIT",
       "week": 15,
       "kickoff_utc": "2026-12-20T18:00:00+00:00",
-      "status": "pending",
+      "status": "missing_near_kickoff",
       "official_inactives_verified": false,
       "source_url": null
     },
@@ -52,7 +52,7 @@
       "game_id": "2026_15_NO_TB",
       "week": 15,
       "kickoff_utc": "2026-12-20T18:00:00+00:00",
-      "status": "pending",
+      "status": "missing_near_kickoff",
       "official_inactives_verified": false,
       "source_url": null
     },
@@ -60,7 +60,7 @@
       "game_id": "2026_15_IND_TEN",
       "week": 15,
       "kickoff_utc": "2026-12-20T18:00:00+00:00",
-      "status": "pending",
+      "status": "missing_near_kickoff",
       "official_inactives_verified": false,
       "source_url": null
     },
@@ -68,7 +68,7 @@
       "game_id": "2026_15_ATL_WAS",
       "week": 15,
       "kickoff_utc": "2026-12-20T18:00:00+00:00",
-      "status": "pending",
+      "status": "missing_near_kickoff",
       "official_inactives_verified": false,
       "source_url": null
     },
@@ -76,7 +76,7 @@
       "game_id": "2026_15_NYJ_ARI",
       "week": 15,
       "kickoff_utc": "2026-12-20T21:05:00+00:00",
-      "status": "pending",
+      "status": "missing_near_kickoff",
       "official_inactives_verified": false,
       "source_url": null
     },
@@ -84,7 +84,7 @@
       "game_id": "2026_15_DAL_LA",
       "week": 15,
       "kickoff_utc": "2026-12-20T21:25:00+00:00",
-      "status": "pending",
+      "status": "missing_near_kickoff",
       "official_inactives_verified": false,
       "source_url": null
     },
@@ -92,7 +92,7 @@
       "game_id": "2026_15_DEN_LV",
       "week": 15,
       "kickoff_utc": "2026-12-20T21:25:00+00:00",
-      "status": "pending",
+      "status": "missing_near_kickoff",
       "official_inactives_verified": false,
       "source_url": null
     },
