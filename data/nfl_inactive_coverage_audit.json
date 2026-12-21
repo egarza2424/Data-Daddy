@@ -1,21 +1,13 @@
 {
-  "generated_at_utc": "2026-12-21T07:15:06.367630+00:00",
+  "generated_at_utc": "2026-12-21T16:57:46.385894+00:00",
   "window_days": 8,
   "summary": {
     "verified": 0,
     "unverified": 0,
-    "missing_near_kickoff": 1,
+    "missing_near_kickoff": 0,
     "pending": 17
   },
   "games": [
-    {
-      "game_id": "2026_15_DET_MIN",
-      "week": 15,
-      "kickoff_utc": "2026-12-21T01:20:00+00:00",
-      "status": "missing_near_kickoff",
-      "official_inactives_verified": false,
-      "source_url": null
-    },
     {
       "game_id": "2026_15_NE_KC",
       "week": 15,
