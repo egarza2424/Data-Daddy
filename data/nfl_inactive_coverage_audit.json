@@ -1,37 +1,13 @@
 {
-  "generated_at_utc": "2026-12-21T01:07:37.733016+00:00",
+  "generated_at_utc": "2026-12-21T07:15:06.367630+00:00",
   "window_days": 8,
   "summary": {
     "verified": 0,
     "unverified": 0,
-    "missing_near_kickoff": 4,
-    "pending": 16
+    "missing_near_kickoff": 1,
+    "pending": 17
   },
   "games": [
-    {
-      "game_id": "2026_15_NYJ_ARI",
-      "week": 15,
-      "kickoff_utc": "2026-12-20T21:05:00+00:00",
-      "status": "missing_near_kickoff",
-      "official_inactives_verified": false,
-      "source_url": null
-    },
-    {
-      "game_id": "2026_15_DAL_LA",
-      "week": 15,
-      "kickoff_utc": "2026-12-20T21:25:00+00:00",
-      "status": "missing_near_kickoff",
-      "official_inactives_verified": false,
-      "source_url": null
-    },
-    {
-      "game_id": "2026_15_DEN_LV",
-      "week": 15,
-      "kickoff_utc": "2026-12-20T21:25:00+00:00",
-      "status": "missing_near_kickoff",
-      "official_inactives_verified": false,
-      "source_url": null
-    },
     {
       "game_id": "2026_15_DET_MIN",
       "week": 15,
@@ -164,6 +140,14 @@
       "game_id": "2026_16_JAX_DAL",
       "week": 16,
       "kickoff_utc": "2026-12-28T01:20:00+00:00",
+      "status": "pending",
+      "official_inactives_verified": false,
+      "source_url": null
+    },
+    {
+      "game_id": "2026_16_NYG_DET",
+      "week": 16,
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
       "status": "pending",
       "official_inactives_verified": false,
       "source_url": null
