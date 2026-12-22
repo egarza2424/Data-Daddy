@@ -1,0 +1,80 @@
+{
+  "week": 15,
+  "status": "recovered_from_pregame_editorial_review",
+  "minimum_gap": 8,
+  "dst_qualifiers": 0,
+  "rankings": [
+    {
+      "name": "Braelon Allen",
+      "position": "RB",
+      "rank": 1,
+      "dd": 22,
+      "espn": 31,
+      "gap": 9
+    },
+    {
+      "name": "Kyle Monangai",
+      "position": "RB",
+      "rank": 2,
+      "dd": 25,
+      "espn": 34,
+      "gap": 9
+    },
+    {
+      "name": "Justice Hill",
+      "position": "RB",
+      "rank": 3,
+      "dd": 30,
+      "espn": 41,
+      "gap": 11
+    },
+    {
+      "name": "Konata Mumpfield",
+      "position": "WR",
+      "rank": 4,
+      "dd": 28,
+      "espn": 37,
+      "gap": 9
+    },
+    {
+      "name": "Josh Downs",
+      "position": "WR",
+      "rank": 5,
+      "dd": 31,
+      "espn": 39,
+      "gap": 8
+    },
+    {
+      "name": "Ted Hurst III",
+      "position": "WR",
+      "rank": 6,
+      "dd": 34,
+      "espn": 45,
+      "gap": 11
+    },
+    {
+      "name": "Tommy Tremble",
+      "position": "TE",
+      "rank": 7,
+      "dd": 12,
+      "espn": 24,
+      "gap": 12
+    },
+    {
+      "name": "C.J. Stroud",
+      "position": "QB",
+      "rank": 8,
+      "dd": 7,
+      "espn": 16,
+      "gap": 9
+    },
+    {
+      "name": "Kirk Cousins",
+      "position": "QB",
+      "rank": 9,
+      "dd": 11,
+      "espn": 21,
+      "gap": 10
+    }
+  ]
+}
