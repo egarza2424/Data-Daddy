@@ -65,7 +65,7 @@
   function renderCompletedAuditChart(audit) {
     const chart = document.getElementById("trackerAccuracyChart");
     if (!chart) return;
-    const groups = [["QB",24],["RB",36],["WR",36],["TE",12],["TE",24],["DST",12]];
+    const groups = [["QB",24],["RB",36],["WR",36],["TE",24],["DST",12]];
     const rows = groups.map(([p,n])=>audit.metrics.find(r=>r.position===p&&r.cutoff===n));
     chart.setAttribute("aria-label", "Week "+audit.week+" ranking accuracy: "+rows.map(r=>r.position+" top "+r.cutoff+" "+r.editorial.rate.toFixed(1)+" percent").join(", "));
     chart.innerHTML = '<p class="tracker-chart-week">Week '+esc(audit.week)+' · Completed ranking review</p>'+
@@ -79,7 +79,7 @@
   }
   function renderCompletedAudit(audit,category,position,note,list) {
     const selected = r=>position==="ALL"||r.position===position;
-    const top = {QB:24,RB:36,WR:36,TE:12,DST:12};
+    const top = {QB:24,RB:36,WR:36,TE:24,DST:12};
     const posName = p=>p==="DST"?"D/ST":p;
     const pts = (r,v)=>Number(v).toFixed(2)+" "+(r.position==="DST"?"fantasy points":"PPR");
     const label = r=>r.name+" · "+posName(r.position);
