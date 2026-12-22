@@ -2092,10 +2092,40 @@ async function loadWaiverWire() {
   // Week 14 approved editorial waiver order.
   const editorial14 = [["Sione Vaki","RB","DET","2","TEN","Role depends on Gibbs availability"],["Justice Hill","RB","BAL","32","TB"],["Keenan Allen","WR","SF","46","LAR"],["RJ Harvey","RB","DEN","","NYJ"],["Harrison Wallace III","WR","ARI","0","BYE","Playoff stash"],["Pat Bryant","WR","DEN","6","NYJ"],["Shedeur Sanders","QB","CLE","","ATL","Confirm starting status"],["Cam Ward","QB","TEN","41","DET"],["Anthony Richardson Sr.","QB","IND","","PHI","Confirm starting status"],["Konata Mumpfield","WR","LAR"],["Xavier Restrepo","WR","TEN","0","DET"],["Fernando Mendoza","QB","LV","","LAC"],["Audric Estimé","RB","NO","","CAR"],["Samaje Perine","RB","CIN","33","KC"],["Caleb Douglas","WR","MIA","37","CHI"],["Dylan Sampson","RB","CLE","","ATL"],["Brenton Strange","TE","JAX","","PIT","Monitor availability"],["Devaughn Vele","WR","NO","","CAR"],["DeMario Douglas","WR","NE","40","MIN"],["Kaelon Black","RB","SF","","LAR"],["Michael Mayer","TE","LV","","LAC"],["Ameer Abdullah","RB","JAX","","PIT","Role dependent"]];
   const editorial15 = [["Pat Bryant","WR","DEN",42.76,"@ LV","",56],["Anthony Richardson Sr.","QB","IND",null,"@ TEN","Monitor starting status",60],["Justice Hill","RB","BAL",42.97,"@ PIT","PLAYOFF STASH — If Baltimore falls out of playoff contention and shuts down its starting RB, Hill could see increased workload.",43],["Raheim Sanders","RB","CLE",4.43,"@ NYG","Monitor Judkins availability",69],["Harrison Wallace III","WR","ARI",6.2,"NYJ","",43],["Ted Hurst III","WR","TB",3.4,"NO","Monitor Godwin availability",64],["Jaylen Wright","RB","MIA",28.12,"@ GB","Monitor Gordon availability",80],["Konata Mumpfield","WR","LAR",22.19,"DAL","Monitor Adams availability",76],["Shedeur Sanders","QB","CLE",27.4,"@ NYG","Monitor starting status",78],["Cam Ward","QB","TEN",53.52,"IND","",41],["Kaelon Black","RB","SF",30.39,"@ LAC","PLAYOFF STASH — Could gain carries if San Francisco rests Christian McCaffrey to preserve him for the NFL playoffs.",67],["J.K. Dobbins","RB","JAX",null,"@ HOU","Backfield competition",45],["Emanuel Wilson","RB","SEA",30.05,"@ PHI","Monitor workload",67],["Baker Mayfield","QB","TB",28.67,"NO","",72],["Cade Otton","TE","TB",27.92,"NO","",48],["Isiah Pacheco","RB","DET",26.1,"@ MIN","Monitor Gibbs and Vaki availability",35],["Buccaneers","DST","TB",null,"NO","",null],["Jets","DST","NYJ",null,"@ ARI","",null],["Packers","DST","GB",null,"MIA","",null],["Saints","DST","NO",null,"@ TB","",null]];
-  const waiverWeek = Number(snapshotWeek) === 14 ? 14 : 15;
-  const editorial = waiverWeek === 14 ? editorial14 : editorial15;
+  // Waiver approvals are independent of weekly player ranking/projection approval.
+  const requestedWaiverWeek = Number(snapshotWeek || document.documentElement.dataset.targetWeek);
+  const waiverWeek = Number.isInteger(requestedWaiverWeek) && requestedWaiverWeek >= 16 ? requestedWaiverWeek : Number(snapshotWeek) === 14 ? 14 : 15;
+  let editorial = waiverWeek === 14 ? editorial14 : editorial15;
   if (weekBadge) weekBadge.textContent = "WEEK " + waiverWeek;
   container.replaceChildren();
+  if (waiverWeek >= 16) {
+    try {
+      const path = "./data/waiver_snapshots/waiver_2026_week_" + String(waiverWeek).padStart(2, "0") + "_editorial_review.json";
+      const response = await fetch(path, {cache:"no-store"});
+      if (!response.ok) throw new Error("No approved waiver list");
+      const approved = await response.json();
+      const picks = approved.players;
+      if (approved.season !== 2026 || approved.week !== waiverWeek || approved.approval_status !== "approved" ||
+          approved.ownership_cutoff !== 60 || approved.ownership_cutoff_inclusive !== true ||
+          !Array.isArray(picks) || !picks.length || picks.length > 20 ||
+          new Set(picks.map(p=>p.name)).size !== picks.length ||
+          !picks.every((p,i)=>p.rank===i+1 && typeof p.name==="string" &&
+              ["RB","WR","QB","TE","DST"].includes(p.position) && typeof p.team==="string" &&
+              typeof p.opponent==="string" && Number.isFinite(p.espn_rostered) &&
+              p.espn_rostered>=0 && p.espn_rostered<=60 &&
+              Number.isFinite(p.espn_rostered_exact) && p.espn_rostered_exact>=0 && p.espn_rostered_exact<=60 &&
+              (p.position==="DST" ? p.matchup_score===null :
+                Number.isFinite(p.matchup_score) && p.matchup_score>=20 && p.matchup_score<=80))) {
+        throw new Error("Invalid or unapproved waiver list");
+      }
+      editorial = picks.map(p=>[p.name,p.position,p.team,p.espn_rostered,p.opponent,p.note,p.matchup_score]);
+    } catch (error) {
+      const pending = document.createElement("p");
+      pending.textContent = "Week " + waiverWeek + " waiver recommendations will appear after editorial approval.";
+      container.appendChild(pending);
+      return;
+    }
+  }
   for (const [label, pos] of [["TOP "+editorial.length+" OVERALL",null],...["RB","WR","QB","TE","DST"].filter(p=>editorial.some(x=>x[1]===p)).map(p=>["TOP "+editorial.filter(x=>x[1]===p).length+" "+({RB:"RUNNING BACKS",WR:"WIDE RECEIVERS",QB:"QUARTERBACKS",TE:"TIGHT ENDS",DST:"DEFENSES"})[p],p])]) {
     const section = document.createElement("section");
     section.className = "waiver-editorial-section";
@@ -2109,7 +2139,7 @@ async function loadWaiverWire() {
       header.textContent = "#" + (i+1) + " " + name + " (" + position + " • " + team + ")";
       row.appendChild(header);
       const detail = document.createElement("p");
-      detail.textContent = "ESPN rostered: " + (ownership !== null && ownership !== undefined && ownership !== "" ? ownership + "%" : "Unavailable") + " • Opponent: " + (opponent || "Pending") + (waiverWeek===15 ? " • Matchup score: "+(matchup==null?"Unavailable":matchup+"/80") : "") + (note ? " • " + note : "");
+      detail.textContent = "ESPN rostered: " + (ownership !== null && ownership !== undefined && ownership !== "" ? ownership + "%" : "Unavailable") + " • Opponent: " + (opponent || "Pending") + (waiverWeek>=15 ? " • Matchup score: "+(matchup==null?"Unavailable":matchup+"/80") : "") + (note ? " • " + note : "");
       row.appendChild(detail);
       section.appendChild(row);
     });
@@ -2154,7 +2184,7 @@ async function loadWaiverWire() {
       return (
         player.ownership_eligible === true &&
         Number.isFinite(Number(player.average_rostered)) &&
-        Number(player.average_rostered) < 65 &&
+        Number(player.average_rostered) <= 60 &&
         player.injury_screening !== "flagged_unavailable"
       );
     });

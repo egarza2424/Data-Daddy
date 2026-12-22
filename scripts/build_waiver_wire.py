@@ -15,7 +15,7 @@ OWNERSHIP_SOURCE = Path('waiver_wire_ownership.json')
 OUTPUT = Path('waiver_wire_candidates.json')
 SNAPSHOT_DIR = Path('data/waiver_snapshots')
 
-OWNERSHIP_CUTOFF = 65
+OWNERSHIP_CUTOFF = 60
 VALID_PLATFORMS = ('espn', 'yahoo', 'sleeper')
 ESPN_URL = ('https://lm-api-reads.fantasy.espn.com/apis/v3/'
             'games/ffl/seasons/2026/players?scoringPeriodId=0&view=kona_player_info')
@@ -692,7 +692,7 @@ def ownership_summary(record):
             'yahoo_rostered': verified.get('yahoo', {}).get('percent'),
             'sleeper_rostered': verified.get('sleeper', {}).get('percent'),
             'average_rostered': round(average, 2),
-            'ownership_eligible': average < OWNERSHIP_CUTOFF,
+            'ownership_eligible': average <= OWNERSHIP_CUTOFF,
             'ownership_sources': verified, 'ownership_source_count': len(verified)}
 
 
@@ -1128,6 +1128,7 @@ def main():
         'target_week': data['target_week'],
         'status': 'preliminary_ownership_filtered_not_injury_verified',
         'ownership_cutoff': OWNERSHIP_CUTOFF,
+        'ownership_cutoff_inclusive': True,
         'ownership_rule': 'available_verified_average',
         'ownership_minimum_sources': 1,
         'ranking_method': 'within_position_percentiles_fixed_missing_denominator',
@@ -1177,9 +1178,9 @@ def main():
 
     print(f'Full opportunity candidate pool: {len(candidates)}')
 
-    print(f'Players with verified ownership below {OWNERSHIP_CUTOFF}%: {len(eligible)}')
+    print(f'Players with verified ownership at or below {OWNERSHIP_CUTOFF}%: {len(eligible)}')
     print(f'Players with unverified ownership: {len(unverified)}')
-    print(f'Players at or above {OWNERSHIP_CUTOFF}%: {len(above_cutoff)}')
+    print(f'Players above {OWNERSHIP_CUTOFF}%: {len(above_cutoff)}')
     print(f'Eligible review candidates exported: {len(review_pool)}')
     print('Top 50 position counts: ' + ', '.join(
         f'{pos}={sum(c["position"] == pos for c in review_pool)}'
