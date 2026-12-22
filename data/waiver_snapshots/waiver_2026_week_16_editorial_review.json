@@ -30,21 +30,6 @@
     },
     {
       "rank": 2,
-      "name": "Harrison Wallace III",
-      "position": "WR",
-      "team": "ARI",
-      "opponent": "@ NO",
-      "espn_rostered": 13.2,
-      "espn_rostered_exact": 13.2,
-      "espn_player_id": 4699354,
-      "player_id": "00-0041368",
-      "matchup_score": 56,
-      "espn_injury_status": "ACTIVE",
-      "note": "STARTER/FLEX CANDIDATE — 20 targets in his last two games. Monitor Arizona's quarterback change.",
-      "injury_or_role_source": "https://www.fantasypros.com/2026/12/fantasy-football-waiver-wire-rankings-pickups-week-16-2026/amp/"
-    },
-    {
-      "rank": 3,
       "name": "Emanuel Wilson",
       "position": "RB",
       "team": "SEA",
@@ -59,7 +44,7 @@
       "injury_or_role_source": "https://www.fantasypros.com/nfl/news/628245/zach-charbonnet-concussion-uncertain-week-16.php"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "name": "Justice Hill",
       "position": "RB",
       "team": "BAL",
@@ -74,7 +59,7 @@
       "injury_or_role_source": "https://fantasy-www.nfl.com/news/2026-nfl-fantasy-football-waiver-wire-week-16-wr-harrison-wallace-iii-headlines-top-15-targets"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "name": "Keenan Allen",
       "position": "WR",
       "team": "SF",
@@ -87,6 +72,21 @@
       "espn_injury_status": "ACTIVE",
       "note": "INJURY WATCH — Could gain targets if Mike Evans (Achilles) or Deebo Samuel Sr. (shoulder) are unavailable. Monitor their practice reports.",
       "injury_or_role_source": "https://www.49ers.com/news/after-further-review-shanahan-gives-evans-and-samuel-sr-injury-updates-talks-week-15-win"
+    },
+    {
+      "rank": 5,
+      "name": "Harrison Wallace III",
+      "position": "WR",
+      "team": "ARI",
+      "opponent": "@ NO",
+      "espn_rostered": 13.2,
+      "espn_rostered_exact": 13.2,
+      "espn_player_id": 4699354,
+      "player_id": "00-0041368",
+      "matchup_score": 56,
+      "espn_injury_status": "ACTIVE",
+      "note": "STARTER/FLEX CANDIDATE — 20 targets in his last two games. Monitor Arizona's quarterback change.",
+      "injury_or_role_source": "https://www.fantasypros.com/2026/12/fantasy-football-waiver-wire-rankings-pickups-week-16-2026/amp/"
     },
     {
       "rank": 6,
@@ -317,10 +317,10 @@
   "lists": {
     "overall": [
       "Brian Robinson Jr.",
-      "Harrison Wallace III",
       "Emanuel Wilson",
       "Justice Hill",
       "Keenan Allen",
+      "Harrison Wallace III",
       "Elic Ayomanor",
       "Tommy Tremble",
       "Anthony Richardson Sr.",
@@ -348,8 +348,8 @@
       "Dylan Sampson"
     ],
     "WR": [
-      "Harrison Wallace III",
       "Keenan Allen",
+      "Harrison Wallace III",
       "Elic Ayomanor",
       "Quentin Johnston",
       "Konata Mumpfield"
