@@ -1734,13 +1734,24 @@ function renderWeeklySleepers() {
       "sleepersWeekBadge"
     );
 
-  // Editorial sleepers have their own published week, independent of stale matchup feeds.
+  // Sleeper releases are week-specific and independent of ranking/projection release.
+  // Never fall back to a prior week's picks on the current public board.
   const sleeperCalendarWeek = Math.max(1, Math.min(18, Math.floor((Date.now() - Date.UTC(2026,8,8,4))/(7*86400000))+1));
-  const latestPublishedSleeperWeek = 14;
-  const requestedSleeperWeek = snapshotWeek ? Number(snapshotWeek) : Math.min(Math.max(Number(document.documentElement.dataset.targetWeek)||0, sleeperCalendarWeek), latestPublishedSleeperWeek);
-  if (requestedSleeperWeek === 14) { renderWeek14PublishedSleepers(grid, weekBadge); return; }
-  if (requestedSleeperWeek === 13) {
-    renderWeek13PublishedSleepers(grid, weekBadge);
+  const requestedSleeperWeek = snapshotWeek ? Number(snapshotWeek) : Math.max(Number(document.documentElement.dataset.targetWeek)||0, sleeperCalendarWeek);
+  // Register a new renderer only after the corresponding week's sleepers are explicitly approved.
+  const approvedSleeperRenderers = {13:renderWeek13PublishedSleepers,14:renderWeek14PublishedSleepers};
+  const renderApprovedSleepers = approvedSleeperRenderers[requestedSleeperWeek];
+  if (renderApprovedSleepers) {
+    renderApprovedSleepers(grid, weekBadge);
+    return;
+  }
+  if (requestedSleeperWeek >= 15 || !Number.isFinite(requestedSleeperWeek)) {
+    if (weekBadge) weekBadge.textContent = Number.isFinite(requestedSleeperWeek) ? `WEEK ${requestedSleeperWeek} • UPDATING` : "UPDATING";
+    const pending = document.createElement("div");
+    pending.className = "sleepers-loading";
+    pending.setAttribute("role", "status");
+    pending.textContent = "Weekly sleepers are being prepared and will appear after approval.";
+    grid.replaceChildren(pending);
     return;
   }
   if (!snapshotWeek && Number(document.documentElement.dataset.targetWeek) === 10 &&
