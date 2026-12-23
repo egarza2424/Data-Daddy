@@ -5643,7 +5643,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": null,
           "model_score": 60.5,
           "projected_ppr": 16.15,
-          "warning": "",
+          "warning": "Bucky Irving (ankle/personal) missed Wednesday practice; retain lead-back projection pending final availability.",
           "matchup_score": 63,
           "source_projections": {
             "rotowire": 12.3,
@@ -5703,30 +5703,6 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
         },
         {
           "rank": 12,
-          "name": "Samaje Perine",
-          "position": "RB",
-          "player_id": "4147",
-          "team": "CIN",
-          "opponent": "@ IND",
-          "original_ppr": 6.21,
-          "original_ppr_source": "Read-only Model F calculation using 2026 Week 16 signal snapshot and unchanged 2025-trained coefficients; not frozen model export",
-          "original_model_score": 35.8,
-          "original_position_rank": 71,
-          "original_projected_position_rank": null,
-          "model_score": 58.9,
-          "projected_ppr": 15.4,
-          "warning": "Limited with hip issue; projected workload conditional on Chase Brown's ankle status.",
-          "matchup_score": 25,
-          "source_projections": {
-            "rotowire": 10.4,
-            "fourforfour": null,
-            "roster_report": 4.6,
-            "fantasypros": null
-          },
-          "source_average": 10.4
-        },
-        {
-          "rank": 13,
           "name": "Brian Robinson Jr.",
           "position": "RB",
           "player_id": "8154",
@@ -5737,9 +5713,9 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 35.1,
           "original_position_rank": 73,
           "original_projected_position_rank": null,
-          "model_score": 58,
+          "model_score": 58.9,
           "projected_ppr": 14.7,
-          "warning": "",
+          "warning": "Bijan Robinson missed Wednesday practice (knee); retain current projection while availability is uncertain. RB10–12 if Bijan is ruled out.",
           "matchup_score": 50,
           "source_projections": {
             "rotowire": 5.8,
@@ -5750,7 +5726,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "source_average": 5.8
         },
         {
-          "rank": 14,
+          "rank": 13,
           "name": "Josh Jacobs",
           "position": "RB",
           "player_id": "5850",
@@ -5761,7 +5737,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 57.6,
           "original_position_rank": 16,
           "original_projected_position_rank": null,
-          "model_score": 57.6,
+          "model_score": 58,
           "projected_ppr": 14.55,
           "warning": "Limited Tuesday (finger/illness); monitor final status.",
           "matchup_score": 38,
@@ -5774,7 +5750,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "source_average": 15.8
         },
         {
-          "rank": 15,
+          "rank": 14,
           "name": "D'Andre Swift",
           "position": "RB",
           "player_id": "6790",
@@ -5785,7 +5761,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 51.5,
           "original_position_rank": 24,
           "original_projected_position_rank": null,
-          "model_score": 57.3,
+          "model_score": 57.6,
           "projected_ppr": 14.45,
           "warning": "",
           "matchup_score": 44,
@@ -5798,7 +5774,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "source_average": 15.3
         },
         {
-          "rank": 16,
+          "rank": 15,
           "name": "Travis Etienne Jr.",
           "position": "RB",
           "player_id": "7543",
@@ -5809,7 +5785,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 57.3,
           "original_position_rank": 18,
           "original_projected_position_rank": null,
-          "model_score": 56.1,
+          "model_score": 57.3,
           "projected_ppr": 14.25,
           "warning": "",
           "matchup_score": 61,
@@ -5822,7 +5798,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "source_average": 13.4
         },
         {
-          "rank": 17,
+          "rank": 16,
           "name": "Emanuel Wilson",
           "position": "RB",
           "player_id": "11435",
@@ -5833,9 +5809,9 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 52.9,
           "original_position_rank": 22,
           "original_projected_position_rank": null,
-          "model_score": 54.3,
+          "model_score": 56.1,
           "projected_ppr": 13.65,
-          "warning": "",
+          "warning": "Zach Charbonnet was a Tuesday estimated nonparticipant (concussion); RB13–15 if Charbonnet is ruled out, reduced role if cleared.",
           "matchup_score": 47,
           "source_projections": {
             "rotowire": 7.7,
@@ -5846,7 +5822,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "source_average": 7.7
         },
         {
-          "rank": 18,
+          "rank": 17,
           "name": "Omarion Hampton",
           "position": "RB",
           "player_id": "12507",
@@ -5857,7 +5833,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 58.9,
           "original_position_rank": 13,
           "original_projected_position_rank": null,
-          "model_score": 53.7,
+          "model_score": 54.3,
           "projected_ppr": 13.35,
           "warning": "",
           "matchup_score": 69,
@@ -5870,7 +5846,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "source_average": 13.7
         },
         {
-          "rank": 19,
+          "rank": 18,
           "name": "Javonte Williams",
           "position": "RB",
           "player_id": "7588",
@@ -5881,7 +5857,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 66.1,
           "original_position_rank": 4,
           "original_projected_position_rank": null,
-          "model_score": 52.9,
+          "model_score": 53.7,
           "projected_ppr": 13.15,
           "warning": "",
           "matchup_score": 21,
@@ -5892,6 +5868,30 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
             "fantasypros": null
           },
           "source_average": 16.05
+        },
+        {
+          "rank": 19,
+          "name": "Samaje Perine",
+          "position": "RB",
+          "player_id": "4147",
+          "team": "CIN",
+          "opponent": "@ IND",
+          "original_ppr": 6.21,
+          "original_ppr_source": "Read-only Model F calculation using 2026 Week 16 signal snapshot and unchanged 2025-trained coefficients; not frozen model export",
+          "original_model_score": 35.8,
+          "original_position_rank": 71,
+          "original_projected_position_rank": null,
+          "model_score": 52.9,
+          "projected_ppr": 12.5,
+          "warning": "Limited Tuesday (hip); Chase Brown (ankle) was in uniform Wednesday. Reduced projection reflects uncertain expanded workload; RB10–12 if Brown is ruled out and Perine is healthy.",
+          "matchup_score": 25,
+          "source_projections": {
+            "rotowire": 10.4,
+            "fourforfour": null,
+            "roster_report": 4.6,
+            "fantasypros": null
+          },
+          "source_average": 10.4
         },
         {
           "rank": 20,
@@ -6075,7 +6075,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": null,
           "model_score": 46.9,
           "projected_ppr": 10.4,
-          "warning": "Missed Week 15 in concussion protocol; Week 16 clearance unconfirmed. Projection conditional on playing.",
+          "warning": "Missed Week 15 in concussion protocol; expected to return to practice Wednesday, but not yet confirmed cleared. Projection assumes active.",
           "matchup_score": 36,
           "source_projections": {
             "rotowire": 9.6,
@@ -6083,7 +6083,8 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
             "roster_report": 5.3,
             "fantasypros": null
           },
-          "source_average": 9.6
+          "source_average": 9.6,
+          "injury_status": "Pending"
         },
         {
           "rank": 28,
@@ -6243,7 +6244,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": null,
           "model_score": 43.8,
           "projected_ppr": 9.45,
-          "warning": "",
+          "warning": "Saquon Barkley and Will Shipley did not participate Tuesday; RB20–24 if both are ruled out, pending final report.",
           "matchup_score": 47,
           "source_projections": {
             "rotowire": null,
@@ -6267,7 +6268,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": null,
           "model_score": 43.4,
           "projected_ppr": 8.95,
-          "warning": "",
+          "warning": "Aaron Jones Sr. limited Tuesday (knee); RB18–22 if Jones is ruled out.",
           "matchup_score": 38,
           "source_projections": {
             "rotowire": 8.7,
@@ -6483,7 +6484,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": null,
           "model_score": 35.1,
           "projected_ppr": 5.9,
-          "warning": "Questionable in fantasy feed; current Week 16 availability unverified. Projection conditional on playing.",
+          "warning": "Did not participate Tuesday; Week 16 availability pending final injury report.",
           "matchup_score": 47,
           "source_projections": {
             "rotowire": null,
@@ -6491,7 +6492,8 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
             "roster_report": 2.47,
             "fantasypros": null
           },
-          "source_average": 2.47
+          "source_average": 2.47,
+          "injury_status": "Pending"
         },
         {
           "rank": 45,
@@ -6701,7 +6703,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": null,
           "model_score": 54.7,
           "projected_ppr": 16.2,
-          "warning": "",
+          "warning": "Hold current projection; monitor Trevor Lawrence concussion clearance and resulting pass volume.",
           "matchup_score": 53,
           "source_projections": {
             "rotowire": 16.4,
@@ -6821,7 +6823,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": null,
           "model_score": 52.8,
           "projected_ppr": 15.1,
-          "warning": "",
+          "warning": "Christian Watson limited Tuesday (quad); WR6–8 if Watson is ruled out.",
           "matchup_score": 63,
           "source_projections": {
             "rotowire": 16.6,
@@ -6893,7 +6895,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": null,
           "model_score": 51.8,
           "projected_ppr": 14.9,
-          "warning": "",
+          "warning": "Amon-Ra St. Brown's ribs injury is unresolved; WR7–10 if St. Brown is ruled out.",
           "matchup_score": 49,
           "source_projections": {
             "rotowire": 14.1,
@@ -7061,7 +7063,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": null,
           "model_score": 48.4,
           "projected_ppr": 12.8,
-          "warning": "Questionable in fantasy feed; current Week 16 availability unverified. Projection conditional on playing.",
+          "warning": "Limited in early Week 16 practice report; monitor final designation.",
           "matchup_score": 20,
           "source_projections": {
             "rotowire": 14.5,
@@ -7069,7 +7071,8 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
             "roster_report": 12.37,
             "fantasypros": null
           },
-          "source_average": 14.5
+          "source_average": 14.5,
+          "injury_status": "Pending"
         },
         {
           "rank": 21,
@@ -7109,7 +7112,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": null,
           "model_score": 47.6,
           "projected_ppr": 12.5,
-          "warning": "",
+          "warning": "Carnell Tate did not practice Wednesday (ankle); WR16–20 if Tate is ruled out.",
           "matchup_score": 66,
           "source_projections": {
             "rotowire": 11.2,
@@ -7157,7 +7160,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": null,
           "model_score": 47,
           "projected_ppr": 12.35,
-          "warning": "",
+          "warning": "Hold current projection; monitor Trevor Lawrence concussion clearance and resulting pass volume.",
           "matchup_score": 53,
           "source_projections": {
             "rotowire": 11.4,
@@ -7289,30 +7292,6 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
         },
         {
           "rank": 30,
-          "name": "Stefon Diggs",
-          "position": "WR",
-          "player_id": "2449",
-          "team": "WAS",
-          "opponent": "@ MIN",
-          "original_ppr": 9.85,
-          "original_ppr_source": "Read-only Model F calculation using 2026 Week 16 signal snapshot and unchanged 2025-trained coefficients; not frozen model export",
-          "original_model_score": 35.8,
-          "original_position_rank": 70,
-          "original_projected_position_rank": null,
-          "model_score": 44.6,
-          "projected_ppr": 10.55,
-          "warning": "Questionable in fantasy feed; current Week 16 availability unverified. Projection conditional on playing.",
-          "matchup_score": 30,
-          "source_projections": {
-            "rotowire": 11.1,
-            "fourforfour": null,
-            "roster_report": 6.91,
-            "fantasypros": null
-          },
-          "source_average": 11.1
-        },
-        {
-          "rank": 31,
           "name": "Jalen Coker",
           "position": "WR",
           "player_id": "11646",
@@ -7323,7 +7302,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 38.2,
           "original_position_rank": 57,
           "original_projected_position_rank": null,
-          "model_score": 44.3,
+          "model_score": 44.6,
           "projected_ppr": 10.4,
           "warning": "",
           "matchup_score": 42,
@@ -7336,7 +7315,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "source_average": 11.1
         },
         {
-          "rank": 32,
+          "rank": 31,
           "name": "Caleb Douglas",
           "position": "WR",
           "player_id": "13296",
@@ -7347,7 +7326,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 34.4,
           "original_position_rank": 77,
           "original_projected_position_rank": null,
-          "model_score": 43.1,
+          "model_score": 44.3,
           "projected_ppr": 10.35,
           "warning": "",
           "matchup_score": 40,
@@ -7360,7 +7339,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "source_average": 11.1
         },
         {
-          "rank": 33,
+          "rank": 32,
           "name": "Jordan Addison",
           "position": "WR",
           "player_id": "9756",
@@ -7371,7 +7350,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 45.9,
           "original_position_rank": 29,
           "original_projected_position_rank": null,
-          "model_score": 41.9,
+          "model_score": 43.1,
           "projected_ppr": 10.3,
           "warning": "",
           "matchup_score": 69,
@@ -7384,7 +7363,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "source_average": 10.4
         },
         {
-          "rank": 34,
+          "rank": 33,
           "name": "DK Metcalf",
           "position": "WR",
           "player_id": "5846",
@@ -7395,7 +7374,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 47,
           "original_position_rank": 26,
           "original_projected_position_rank": null,
-          "model_score": 41.1,
+          "model_score": 41.9,
           "projected_ppr": 10.1,
           "warning": "",
           "matchup_score": 80,
@@ -7408,7 +7387,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "source_average": 10.4
         },
         {
-          "rank": 35,
+          "rank": 34,
           "name": "Emeka Egbuka",
           "position": "WR",
           "player_id": "12514",
@@ -7419,7 +7398,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 39.4,
           "original_position_rank": 48,
           "original_projected_position_rank": null,
-          "model_score": 41,
+          "model_score": 41.1,
           "projected_ppr": 10.05,
           "warning": "",
           "matchup_score": 46,
@@ -7432,7 +7411,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "source_average": 10.6
         },
         {
-          "rank": 36,
+          "rank": 35,
           "name": "Antonio Williams",
           "position": "WR",
           "player_id": "13301",
@@ -7443,9 +7422,9 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 39.1,
           "original_position_rank": 50,
           "original_projected_position_rank": null,
-          "model_score": 39.5,
+          "model_score": 41,
           "projected_ppr": 10,
-          "warning": "Questionable in fantasy feed; current Week 16 availability unverified. Projection conditional on playing.",
+          "warning": "Limited Tuesday (knee); monitor for increased receiving role if Stefon Diggs is ruled out.",
           "matchup_score": 30,
           "source_projections": {
             "rotowire": 8.9,
@@ -7456,7 +7435,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "source_average": 8.9
         },
         {
-          "rank": 37,
+          "rank": 36,
           "name": "Jaylen Waddle",
           "position": "WR",
           "player_id": "7526",
@@ -7467,7 +7446,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 44.6,
           "original_position_rank": 34,
           "original_projected_position_rank": null,
-          "model_score": 39.4,
+          "model_score": 39.5,
           "projected_ppr": 9.9,
           "warning": "",
           "matchup_score": 67,
@@ -7480,7 +7459,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "source_average": 10.3
         },
         {
-          "rank": 38,
+          "rank": 37,
           "name": "Jordyn Tyson",
           "position": "WR",
           "player_id": "13281",
@@ -7491,7 +7470,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 37.3,
           "original_position_rank": 58,
           "original_projected_position_rank": null,
-          "model_score": 39.3,
+          "model_score": 39.4,
           "projected_ppr": 9.85,
           "warning": "",
           "matchup_score": 39,
@@ -7502,6 +7481,31 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
             "fantasypros": null
           },
           "source_average": 8.5
+        },
+        {
+          "rank": 38,
+          "name": "Stefon Diggs",
+          "position": "WR",
+          "player_id": "2449",
+          "team": "WAS",
+          "opponent": "@ MIN",
+          "original_ppr": 9.85,
+          "original_ppr_source": "Read-only Model F calculation using 2026 Week 16 signal snapshot and unchanged 2025-trained coefficients; not frozen model export",
+          "original_model_score": 35.8,
+          "original_position_rank": 70,
+          "original_projected_position_rank": null,
+          "model_score": 39.3,
+          "projected_ppr": 9.7,
+          "warning": "Did not practice Tuesday (knee/foot); projected role and availability uncertain. Reduced projection pending updated practice and game status.",
+          "matchup_score": 30,
+          "source_projections": {
+            "rotowire": 11.1,
+            "fourforfour": null,
+            "roster_report": 6.91,
+            "fantasypros": null
+          },
+          "source_average": 11.1,
+          "injury_status": "Pending"
         },
         {
           "rank": 39,
@@ -7807,7 +7811,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": null,
           "model_score": 61,
           "projected_ppr": 13.3,
-          "warning": "",
+          "warning": "Potential target-share upside if Amon-Ra St. Brown is ruled out; hold current projection until confirmed.",
           "matchup_score": 61,
           "source_projections": {
             "rotowire": 10.2,
@@ -7927,7 +7931,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": null,
           "model_score": 57.2,
           "projected_ppr": 11.8,
-          "warning": "Questionable in fantasy feed; current Week 16 availability unverified. Projection conditional on playing.",
+          "warning": "Not listed on Indianapolis Tuesday injury report; monitor subsequent official reports.",
           "matchup_score": 79,
           "source_projections": {
             "rotowire": 11.5,
@@ -7935,7 +7939,8 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
             "roster_report": 8.59,
             "fantasypros": null
           },
-          "source_average": 11.45
+          "source_average": 11.45,
+          "injury_status": ""
         },
         {
           "rank": 9,
@@ -7951,7 +7956,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": null,
           "model_score": 57,
           "projected_ppr": 11.4,
-          "warning": "",
+          "warning": "Limited Wednesday (foot); monitor final game status.",
           "matchup_score": 71,
           "source_projections": {
             "rotowire": 8.9,
@@ -8349,30 +8354,6 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
         },
         {
           "rank": 2,
-          "name": "Trevor Lawrence",
-          "position": "QB",
-          "player_id": "7523",
-          "team": "JAX",
-          "opponent": "@ DAL",
-          "original_ppr": 16.68,
-          "original_ppr_source": "Read-only Model F calculation using 2026 Week 16 signal snapshot and unchanged 2025-trained coefficients; not frozen model export",
-          "original_model_score": 60.9,
-          "original_position_rank": 16,
-          "original_projected_position_rank": null,
-          "model_score": 74.4,
-          "projected_ppr": 22.7,
-          "warning": "Concussion protocol; team optimistic about return, but clearance not confirmed. Projection conditional on playing.",
-          "matchup_score": 46,
-          "source_projections": {
-            "rotowire": null,
-            "fourforfour": 19.8,
-            "roster_report": null,
-            "fantasypros": null
-          },
-          "source_average": 19.8
-        },
-        {
-          "rank": 3,
           "name": "Joe Burrow",
           "position": "QB",
           "player_id": "6770",
@@ -8383,9 +8364,9 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 60.2,
           "original_position_rank": 17,
           "original_projected_position_rank": null,
-          "model_score": 70.8,
+          "model_score": 74.4,
           "projected_ppr": 21.5,
-          "warning": "Limited practice expected (soreness); coach expects availability. Monitor final status.",
+          "warning": "Limited Tuesday (ribs); coach expects availability. Monitor final status.",
           "matchup_score": 36,
           "source_projections": {
             "rotowire": null,
@@ -8396,7 +8377,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "source_average": 20.545
         },
         {
-          "rank": 4,
+          "rank": 3,
           "name": "Caleb Williams",
           "position": "QB",
           "player_id": "11560",
@@ -8407,7 +8388,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 65.3,
           "original_position_rank": 9,
           "original_projected_position_rank": null,
-          "model_score": 70.6,
+          "model_score": 70.8,
           "projected_ppr": 20.95,
           "warning": "",
           "matchup_score": 58,
@@ -8420,7 +8401,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "source_average": 21.405
         },
         {
-          "rank": 5,
+          "rank": 4,
           "name": "Jared Goff",
           "position": "QB",
           "player_id": "3163",
@@ -8431,7 +8412,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 61.5,
           "original_position_rank": 15,
           "original_projected_position_rank": null,
-          "model_score": 70.5,
+          "model_score": 70.6,
           "projected_ppr": 20.85,
           "warning": "",
           "matchup_score": 63,
@@ -8444,7 +8425,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "source_average": 16.560000000000002
         },
         {
-          "rank": 6,
+          "rank": 5,
           "name": "Brock Purdy",
           "position": "QB",
           "player_id": "8183",
@@ -8455,7 +8436,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 70.6,
           "original_position_rank": 4,
           "original_projected_position_rank": null,
-          "model_score": 69.5,
+          "model_score": 70.5,
           "projected_ppr": 20.25,
           "warning": "",
           "matchup_score": 36,
@@ -8466,6 +8447,31 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
             "fantasypros": null
           },
           "source_average": 22.060000000000002
+        },
+        {
+          "rank": 6,
+          "name": "Trevor Lawrence",
+          "position": "QB",
+          "player_id": "7523",
+          "team": "JAX",
+          "opponent": "@ DAL",
+          "original_ppr": 16.68,
+          "original_ppr_source": "Read-only Model F calculation using 2026 Week 16 signal snapshot and unchanged 2025-trained coefficients; not frozen model export",
+          "original_model_score": 60.9,
+          "original_position_rank": 16,
+          "original_projected_position_rank": null,
+          "model_score": 69.5,
+          "projected_ppr": 20.15,
+          "warning": "Concussion protocol; coach optimistic about increased practice work, but clearance unconfirmed. Reduced projection conditional on playing.",
+          "matchup_score": 46,
+          "source_projections": {
+            "rotowire": null,
+            "fourforfour": 19.8,
+            "roster_report": null,
+            "fantasypros": null
+          },
+          "source_average": 19.8,
+          "injury_status": "Pending"
         },
         {
           "rank": 7,
@@ -8529,7 +8535,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": null,
           "model_score": 65.3,
           "projected_ppr": 19.7,
-          "warning": "",
+          "warning": "Monitor Carnell Tate (ankle); hold projection pending confirmed receiver availability.",
           "matchup_score": 72,
           "source_projections": {
             "rotowire": null,
@@ -8781,6 +8787,31 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
         },
         {
           "rank": 20,
+          "name": "Jayden Daniels",
+          "position": "QB",
+          "player_id": "11566",
+          "team": "WAS",
+          "opponent": "@ MIN",
+          "original_ppr": 8.02,
+          "original_ppr_source": "Read-only Model F calculation using 2026 Week 16 signal snapshot and unchanged 2025-trained coefficients; not frozen model export",
+          "original_model_score": 43.8,
+          "original_position_rank": 29,
+          "original_projected_position_rank": null,
+          "model_score": 55.7,
+          "projected_ppr": 13.2,
+          "warning": "Full participant Tuesday; prior fantasy-feed questionable designation not treated as current official game status. Difficult matchup limits upside.",
+          "matchup_score": 20,
+          "source_projections": {
+            "rotowire": null,
+            "fourforfour": null,
+            "roster_report": 13.26,
+            "fantasypros": null
+          },
+          "source_average": 13.26,
+          "injury_status": ""
+        },
+        {
+          "rank": 21,
           "name": "Baker Mayfield",
           "position": "QB",
           "player_id": "4892",
@@ -8791,7 +8822,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 63.6,
           "original_position_rank": 14,
           "original_projected_position_rank": null,
-          "model_score": 55.7,
+          "model_score": 54.8,
           "projected_ppr": 13.15,
           "warning": "",
           "matchup_score": 41,
@@ -8804,7 +8835,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "source_average": 14.73
         },
         {
-          "rank": 21,
+          "rank": 22,
           "name": "J.J. McCarthy",
           "position": "QB",
           "player_id": "11565",
@@ -8815,7 +8846,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_model_score": 55.7,
           "original_position_rank": 22,
           "original_projected_position_rank": null,
-          "model_score": 54.8,
+          "model_score": 51.1,
           "projected_ppr": 12.85,
           "warning": "",
           "matchup_score": 51,
@@ -8826,30 +8857,6 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
             "fantasypros": null
           },
           "source_average": 11.44
-        },
-        {
-          "rank": 22,
-          "name": "Jayden Daniels",
-          "position": "QB",
-          "player_id": "11566",
-          "team": "WAS",
-          "opponent": "@ MIN",
-          "original_ppr": 8.02,
-          "original_ppr_source": "Read-only Model F calculation using 2026 Week 16 signal snapshot and unchanged 2025-trained coefficients; not frozen model export",
-          "original_model_score": 43.8,
-          "original_position_rank": 29,
-          "original_projected_position_rank": null,
-          "model_score": 51.1,
-          "projected_ppr": 12.75,
-          "warning": "Questionable in fantasy feed; current Week 16 availability unverified. Projection conditional on playing.",
-          "matchup_score": 20,
-          "source_projections": {
-            "rotowire": null,
-            "fourforfour": null,
-            "roster_report": 13.26,
-            "fantasypros": null
-          },
-          "source_average": 13.26
         },
         {
           "rank": 23,
@@ -8956,7 +8963,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": null,
           "model_score": null,
           "projected_ppr": 8.4,
-          "warning": "Editorial fantasy-point estimate; D/ST model output unavailable.",
+          "warning": "Editorial fantasy-point estimate; D/ST model output unavailable. Monitor defensive personnel availability.",
           "matchup_score": null,
           "source_projections": {
             "rotowire": 8.7,
@@ -8998,7 +9005,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "original_projected_position_rank": null,
           "model_score": null,
           "projected_ppr": 8.3,
-          "warning": "Editorial fantasy-point estimate; D/ST model output unavailable.",
+          "warning": "Editorial fantasy-point estimate; D/ST model output unavailable. Drake Maye ruled out, creating potential upside.",
           "matchup_score": null,
           "source_projections": {
             "rotowire": 9,
@@ -9405,6 +9412,396 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
             "fantasypros": null
           }
         }
+      ]
+    },
+    "injury_review": {
+      "date": "2026-12-23",
+      "method": "Approved editorial injury adjustments; rank and PPR order aligned; original signals, original scores and frozen snapshots untouched. Conditional boosts not applied until confirmed.",
+      "changes": [
+        {
+          "name": "Sean Tucker",
+          "position": "RB",
+          "old_rank": 9,
+          "rank": 9,
+          "old_ppr": 16.15,
+          "ppr": 16.15,
+          "warning": "Bucky Irving (ankle/personal) missed Wednesday practice; retain lead-back projection pending final availability."
+        },
+        {
+          "name": "Brian Robinson Jr.",
+          "position": "RB",
+          "old_rank": 13,
+          "rank": 12,
+          "old_ppr": 14.7,
+          "ppr": 14.7,
+          "warning": "Bijan Robinson missed Wednesday practice (knee); retain current projection while availability is uncertain. RB10–12 if Bijan is ruled out."
+        },
+        {
+          "name": "Josh Jacobs",
+          "position": "RB",
+          "old_rank": 14,
+          "rank": 13,
+          "old_ppr": 14.55,
+          "ppr": 14.55,
+          "warning": "Limited Tuesday (finger/illness); monitor final status."
+        },
+        {
+          "name": "D'Andre Swift",
+          "position": "RB",
+          "old_rank": 15,
+          "rank": 14,
+          "old_ppr": 14.45,
+          "ppr": 14.45,
+          "warning": ""
+        },
+        {
+          "name": "Travis Etienne Jr.",
+          "position": "RB",
+          "old_rank": 16,
+          "rank": 15,
+          "old_ppr": 14.25,
+          "ppr": 14.25,
+          "warning": ""
+        },
+        {
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "old_rank": 17,
+          "rank": 16,
+          "old_ppr": 13.65,
+          "ppr": 13.65,
+          "warning": "Zach Charbonnet was a Tuesday estimated nonparticipant (concussion); RB13–15 if Charbonnet is ruled out, reduced role if cleared."
+        },
+        {
+          "name": "Omarion Hampton",
+          "position": "RB",
+          "old_rank": 18,
+          "rank": 17,
+          "old_ppr": 13.35,
+          "ppr": 13.35,
+          "warning": ""
+        },
+        {
+          "name": "Javonte Williams",
+          "position": "RB",
+          "old_rank": 19,
+          "rank": 18,
+          "old_ppr": 13.15,
+          "ppr": 13.15,
+          "warning": ""
+        },
+        {
+          "name": "Samaje Perine",
+          "position": "RB",
+          "old_rank": 12,
+          "rank": 19,
+          "old_ppr": 15.4,
+          "ppr": 12.5,
+          "warning": "Limited Tuesday (hip); Chase Brown (ankle) was in uniform Wednesday. Reduced projection reflects uncertain expanded workload; RB10–12 if Brown is ruled out and Perine is healthy."
+        },
+        {
+          "name": "Quinshon Judkins",
+          "position": "RB",
+          "old_rank": 27,
+          "rank": 27,
+          "old_ppr": 10.4,
+          "ppr": 10.4,
+          "warning": "Missed Week 15 in concussion protocol; expected to return to practice Wednesday, but not yet confirmed cleared. Projection assumes active."
+        },
+        {
+          "name": "Tank Bigsby",
+          "position": "RB",
+          "old_rank": 34,
+          "rank": 34,
+          "old_ppr": 9.45,
+          "ppr": 9.45,
+          "warning": "Saquon Barkley and Will Shipley did not participate Tuesday; RB20–24 if both are ruled out, pending final report."
+        },
+        {
+          "name": "Jordan Mason",
+          "position": "RB",
+          "old_rank": 35,
+          "rank": 35,
+          "old_ppr": 8.95,
+          "ppr": 8.95,
+          "warning": "Aaron Jones Sr. limited Tuesday (knee); RB18–22 if Jones is ruled out."
+        },
+        {
+          "name": "Will Shipley",
+          "position": "RB",
+          "old_rank": 44,
+          "rank": 44,
+          "old_ppr": 5.9,
+          "ppr": 5.9,
+          "warning": "Did not participate Tuesday; Week 16 availability pending final injury report."
+        },
+        {
+          "name": "Parker Washington",
+          "position": "WR",
+          "old_rank": 5,
+          "rank": 5,
+          "old_ppr": 16.2,
+          "ppr": 16.2,
+          "warning": "Hold current projection; monitor Trevor Lawrence concussion clearance and resulting pass volume."
+        },
+        {
+          "name": "Matthew Golden",
+          "position": "WR",
+          "old_rank": 10,
+          "rank": 10,
+          "old_ppr": 15.1,
+          "ppr": 15.1,
+          "warning": "Christian Watson limited Tuesday (quad); WR6–8 if Watson is ruled out."
+        },
+        {
+          "name": "Jameson Williams",
+          "position": "WR",
+          "old_rank": 13,
+          "rank": 13,
+          "old_ppr": 14.9,
+          "ppr": 14.9,
+          "warning": "Amon-Ra St. Brown's ribs injury is unresolved; WR7–10 if St. Brown is ruled out."
+        },
+        {
+          "name": "DeVonta Smith",
+          "position": "WR",
+          "old_rank": 20,
+          "rank": 20,
+          "old_ppr": 12.8,
+          "ppr": 12.8,
+          "warning": "Limited in early Week 16 practice report; monitor final designation."
+        },
+        {
+          "name": "Elic Ayomanor",
+          "position": "WR",
+          "old_rank": 22,
+          "rank": 22,
+          "old_ppr": 12.5,
+          "ppr": 12.5,
+          "warning": "Carnell Tate did not practice Wednesday (ankle); WR16–20 if Tate is ruled out."
+        },
+        {
+          "name": "Jakobi Meyers",
+          "position": "WR",
+          "old_rank": 24,
+          "rank": 24,
+          "old_ppr": 12.35,
+          "ppr": 12.35,
+          "warning": "Hold current projection; monitor Trevor Lawrence concussion clearance and resulting pass volume."
+        },
+        {
+          "name": "Jalen Coker",
+          "position": "WR",
+          "old_rank": 31,
+          "rank": 30,
+          "old_ppr": 10.4,
+          "ppr": 10.4,
+          "warning": ""
+        },
+        {
+          "name": "Caleb Douglas",
+          "position": "WR",
+          "old_rank": 32,
+          "rank": 31,
+          "old_ppr": 10.35,
+          "ppr": 10.35,
+          "warning": ""
+        },
+        {
+          "name": "Jordan Addison",
+          "position": "WR",
+          "old_rank": 33,
+          "rank": 32,
+          "old_ppr": 10.3,
+          "ppr": 10.3,
+          "warning": ""
+        },
+        {
+          "name": "DK Metcalf",
+          "position": "WR",
+          "old_rank": 34,
+          "rank": 33,
+          "old_ppr": 10.1,
+          "ppr": 10.1,
+          "warning": ""
+        },
+        {
+          "name": "Emeka Egbuka",
+          "position": "WR",
+          "old_rank": 35,
+          "rank": 34,
+          "old_ppr": 10.05,
+          "ppr": 10.05,
+          "warning": ""
+        },
+        {
+          "name": "Antonio Williams",
+          "position": "WR",
+          "old_rank": 36,
+          "rank": 35,
+          "old_ppr": 10,
+          "ppr": 10,
+          "warning": "Limited Tuesday (knee); monitor for increased receiving role if Stefon Diggs is ruled out."
+        },
+        {
+          "name": "Jaylen Waddle",
+          "position": "WR",
+          "old_rank": 37,
+          "rank": 36,
+          "old_ppr": 9.9,
+          "ppr": 9.9,
+          "warning": ""
+        },
+        {
+          "name": "Jordyn Tyson",
+          "position": "WR",
+          "old_rank": 38,
+          "rank": 37,
+          "old_ppr": 9.85,
+          "ppr": 9.85,
+          "warning": ""
+        },
+        {
+          "name": "Stefon Diggs",
+          "position": "WR",
+          "old_rank": 30,
+          "rank": 38,
+          "old_ppr": 10.55,
+          "ppr": 9.7,
+          "warning": "Did not practice Tuesday (knee/foot); projected role and availability uncertain. Reduced projection pending updated practice and game status."
+        },
+        {
+          "name": "Sam LaPorta",
+          "position": "TE",
+          "old_rank": 3,
+          "rank": 3,
+          "old_ppr": 13.3,
+          "ppr": 13.3,
+          "warning": "Potential target-share upside if Amon-Ra St. Brown is ruled out; hold current projection until confirmed."
+        },
+        {
+          "name": "Tyler Warren",
+          "position": "TE",
+          "old_rank": 8,
+          "rank": 8,
+          "old_ppr": 11.8,
+          "ppr": 11.8,
+          "warning": "Not listed on Indianapolis Tuesday injury report; monitor subsequent official reports."
+        },
+        {
+          "name": "Kyle Pitts Sr.",
+          "position": "TE",
+          "old_rank": 9,
+          "rank": 9,
+          "old_ppr": 11.4,
+          "ppr": 11.4,
+          "warning": "Limited Wednesday (foot); monitor final game status."
+        },
+        {
+          "name": "Joe Burrow",
+          "position": "QB",
+          "old_rank": 3,
+          "rank": 2,
+          "old_ppr": 21.5,
+          "ppr": 21.5,
+          "warning": "Limited Tuesday (ribs); coach expects availability. Monitor final status."
+        },
+        {
+          "name": "Caleb Williams",
+          "position": "QB",
+          "old_rank": 4,
+          "rank": 3,
+          "old_ppr": 20.95,
+          "ppr": 20.95,
+          "warning": ""
+        },
+        {
+          "name": "Jared Goff",
+          "position": "QB",
+          "old_rank": 5,
+          "rank": 4,
+          "old_ppr": 20.85,
+          "ppr": 20.85,
+          "warning": ""
+        },
+        {
+          "name": "Brock Purdy",
+          "position": "QB",
+          "old_rank": 6,
+          "rank": 5,
+          "old_ppr": 20.25,
+          "ppr": 20.25,
+          "warning": ""
+        },
+        {
+          "name": "Trevor Lawrence",
+          "position": "QB",
+          "old_rank": 2,
+          "rank": 6,
+          "old_ppr": 22.7,
+          "ppr": 20.15,
+          "warning": "Concussion protocol; coach optimistic about increased practice work, but clearance unconfirmed. Reduced projection conditional on playing."
+        },
+        {
+          "name": "Cam Ward",
+          "position": "QB",
+          "old_rank": 9,
+          "rank": 9,
+          "old_ppr": 19.7,
+          "ppr": 19.7,
+          "warning": "Monitor Carnell Tate (ankle); hold projection pending confirmed receiver availability."
+        },
+        {
+          "name": "Jayden Daniels",
+          "position": "QB",
+          "old_rank": 22,
+          "rank": 20,
+          "old_ppr": 12.75,
+          "ppr": 13.2,
+          "warning": "Full participant Tuesday; prior fantasy-feed questionable designation not treated as current official game status. Difficult matchup limits upside."
+        },
+        {
+          "name": "Baker Mayfield",
+          "position": "QB",
+          "old_rank": 20,
+          "rank": 21,
+          "old_ppr": 13.15,
+          "ppr": 13.15,
+          "warning": ""
+        },
+        {
+          "name": "J.J. McCarthy",
+          "position": "QB",
+          "old_rank": 21,
+          "rank": 22,
+          "old_ppr": 12.85,
+          "ppr": 12.85,
+          "warning": ""
+        },
+        {
+          "name": "Tampa Bay Buccaneers",
+          "position": "DST",
+          "old_rank": 3,
+          "rank": 3,
+          "old_ppr": 8.4,
+          "ppr": 8.4,
+          "warning": "Editorial fantasy-point estimate; D/ST model output unavailable. Monitor defensive personnel availability."
+        },
+        {
+          "name": "New York Jets",
+          "position": "DST",
+          "old_rank": 5,
+          "rank": 5,
+          "old_ppr": 8.3,
+          "ppr": 8.3,
+          "warning": "Editorial fantasy-point estimate; D/ST model output unavailable. Drake Maye ruled out, creating potential upside."
+        }
+      ],
+      "sources": [
+        "https://www.cbssports.com/fantasy/football/news/bengals-chase-brown-present-for-wednesdays-practice/",
+        "https://www.seahawks.com/news/week-16-injury-report-rams-at-seahawks",
+        "https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve",
+        "https://www.rotoballer.com/player-news?pid=22108&sport=nfl"
       ]
     }
   }
