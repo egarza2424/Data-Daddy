@@ -1719,6 +1719,39 @@ function renderWeek14PublishedSleepers(grid, weekBadge) {
     grid.appendChild(card);
   }
 }
+// Week 16 RB sleepers explicitly approved December 23, 2026.
+const WEEK16_PUBLISHED_SLEEPERS = [{"name":"Samaje Perine","dd":12,"espn":40,"ppr":15.4,"matchup":25,"team":"CIN","opponent":"@ IND","reason":"A potential lead-back workload if Chase Brown cannot play is the main reason for the 28-spot edge. Cincinnati's scoring-environment score of 100 supports touchdown upside, but the recent matchup score is unfavorable.","warning":"Questionable (hip); Brown also has an ankle issue. The projection assumes Perine plays and receives an expanded role. Confirm both players' statuses.","position":"RB","rank":1,"gap":28},{"name":"Emanuel Wilson","dd":17,"espn":45,"ppr":13.65,"matchup":47,"team":"SEA","opponent":"vs LAR","reason":"Wilson has a path to increased touches while Zach Charbonnet is in concussion protocol. The projected workload gives him flex upside despite a middling matchup score.","warning":"Conditional on Seattle's backfield availability. If Charbonnet clears protocol and resumes his normal workload, Wilson's upside drops.","position":"RB","rank":2,"gap":28},{"name":"Cam Skattebo","dd":22,"espn":31,"ppr":11.55,"matchup":42,"team":"NYG","opponent":"@ DET","reason":"Our usage signal (51) and opportunity signal (49) support a potential flex workload. The ranking edge is role-driven rather than matchup-driven.","warning":"","position":"RB","rank":3,"gap":9},{"name":"Justice Hill","dd":24,"espn":33,"ppr":11.25,"matchup":56,"team":"BAL","opponent":"vs CLE","reason":"A relatively favorable recent matchup and potential receiving work give Hill PPR flex upside if his role holds. The lower opportunity score (35) makes volume uncertain.","warning":"Questionable in the fantasy feed; availability is not confirmed. Verify active status and expected backfield role.","position":"RB","rank":4,"gap":9},{"name":"J.K. Dobbins","dd":39,"espn":48,"ppr":7.95,"matchup":64,"team":"JAX","opponent":"@ DAL","reason":"The strongest matchup score among these five and a scoring-environment score of 94 provide upside. Our opportunity score of 27 and modest projection indicate a deep-league option rather than a dependable starter.","warning":"","position":"RB","rank":5,"gap":9}];
+function renderWeek16PublishedSleepers(grid, weekBadge) {
+  if (weekBadge) weekBadge.textContent = "WEEK 16";
+  grid.replaceChildren();
+  const picks = WEEK16_PUBLISHED_SLEEPERS.filter(p => currentSleeperPosition === "ALL" || currentSleeperPosition === p.position);
+  const note = document.createElement("p");
+  note.className = "sleepers-loading";
+  note.style.gridColumn = "1 / -1";
+  note.textContent = picks.length ? "Week 16 RB sleepers: DATA DADDY ranks each player at least 8 spots higher than ESPN. Matchup score ranges from 20–80 and reflects the last three games. Projections are not guarantees." : "No approved Week 16 sleepers for this position yet.";
+  grid.appendChild(note);
+  for (const p of picks) {
+    const card = document.createElement("article"); card.className = "sleeper-card";
+    const top = document.createElement("div"); top.className = "sleeper-card-top"; top.textContent = "#" + p.rank + " • " + p.position + " • WEEK 16 SLEEPER";
+    const title = document.createElement("h3"); title.textContent = p.name;
+    const subtitle = document.createElement("p"); subtitle.textContent = p.team + " • " + p.opponent;
+    const metrics = document.createElement("div"); metrics.className = "sleeper-metrics";
+    for (const [label,value] of [["DD AI RANK",p.position+p.dd],["ESPN RANK",p.position+p.espn],["RANK EDGE","+"+p.gap],["MATCHUP SCORE",p.matchup+"/80"],["PROJECTED PPR",p.ppr.toFixed(2)]]) {
+      const metric=document.createElement("div"), lbl=document.createElement("span"), val=document.createElement("strong");
+      lbl.textContent=label; val.textContent=value; metric.append(lbl,val); metrics.appendChild(metric);
+    }
+    const reason = document.createElement("p"); reason.className="sleeper-reason"; reason.textContent="Why he's a sleeper: "+p.reason;
+    card.append(top,title,subtitle,metrics,reason);
+    if (p.warning) {
+      const warning=document.createElement("div"); warning.className="sleeper-injury-warning";
+      warning.style.cssText="margin-top:12px;padding:10px 12px;border:1px solid #b7791f;border-radius:8px;background:rgba(183,121,31,.12);color:#eab65b;font-size:.85rem;line-height:1.45";
+      const label=document.createElement("strong");label.textContent="⚠ INJURY / ROLE WATCH";
+      const detail=document.createElement("p");detail.style.margin="5px 0 0";detail.textContent=p.warning;
+      warning.append(label,detail);card.appendChild(warning);
+    }
+    grid.appendChild(card);
+  }
+}
 function renderWeeklySleepers() {
   const grid =
     document.getElementById(
@@ -1739,7 +1772,7 @@ function renderWeeklySleepers() {
   const sleeperCalendarWeek = Math.max(1, Math.min(18, Math.floor((Date.now() - Date.UTC(2026,8,8,4))/(7*86400000))+1));
   const requestedSleeperWeek = snapshotWeek ? Number(snapshotWeek) : Math.max(Number(document.documentElement.dataset.targetWeek)||0, sleeperCalendarWeek);
   // Register a new renderer only after the corresponding week's sleepers are explicitly approved.
-  const approvedSleeperRenderers = {13:renderWeek13PublishedSleepers,14:renderWeek14PublishedSleepers};
+  const approvedSleeperRenderers = {13:renderWeek13PublishedSleepers,14:renderWeek14PublishedSleepers,16:renderWeek16PublishedSleepers};
   const renderApprovedSleepers = approvedSleeperRenderers[requestedSleeperWeek];
   if (renderApprovedSleepers) {
     renderApprovedSleepers(grid, weekBadge);
