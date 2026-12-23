@@ -7,7 +7,8 @@
     "RB",
     "WR",
     "TE",
-    "DST"
+    "DST",
+    "QB"
   ],
   "rankings": [
     {
@@ -135,6 +136,20 @@
       "position": "WR",
       "rank": 4,
       "gap": 8
+    },
+    {
+      "name": "Kirk Cousins",
+      "position": "QB",
+      "rank": 1,
+      "dd": 14,
+      "espn": 24,
+      "gap": 10,
+      "ppr": 16.85,
+      "matchup": 59,
+      "team": "MIN",
+      "opponent": "vs WAS",
+      "reason": "The opportunity score (94) and scoring-environment score (73), along with a relatively favorable recent matchup (59/80), support streaming and superflex upside beyond ESPN's QB24 ranking. Our QB14 projection still carries normal weekly performance risk.",
+      "warning": ""
     },
     {
       "name": "Tommy Tremble",
