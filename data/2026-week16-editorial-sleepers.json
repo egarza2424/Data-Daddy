@@ -12,32 +12,32 @@
   ],
   "rankings": [
     {
-      "name": "Samaje Perine",
-      "dd": 12,
-      "espn": 40,
-      "ppr": 15.4,
-      "matchup": 25,
-      "team": "CIN",
-      "opponent": "@ IND",
-      "reason": "A potential lead-back workload if Chase Brown cannot play is the main reason for the 28-spot edge. Cincinnati's scoring-environment score of 100 supports touchdown upside, but the recent matchup score is unfavorable.",
-      "warning": "Questionable (hip); Brown also has an ankle issue. The projection assumes Perine plays and receives an expanded role. Confirm both players' statuses.",
-      "position": "RB",
-      "rank": 1,
-      "gap": 28
-    },
-    {
       "name": "Emanuel Wilson",
-      "dd": 17,
+      "dd": 16,
       "espn": 45,
       "ppr": 13.65,
       "matchup": 47,
       "team": "SEA",
       "opponent": "vs LAR",
       "reason": "Wilson has a path to increased touches while Zach Charbonnet is in concussion protocol. The projected workload gives him flex upside despite a middling matchup score.",
-      "warning": "Conditional on Seattle's backfield availability. If Charbonnet clears protocol and resumes his normal workload, Wilson's upside drops.",
+      "warning": "Zach Charbonnet was a Tuesday estimated nonparticipant (concussion); RB13–15 if Charbonnet is ruled out, reduced role if cleared.",
+      "position": "RB",
+      "rank": 1,
+      "gap": 29
+    },
+    {
+      "name": "Samaje Perine",
+      "dd": 19,
+      "espn": 40,
+      "ppr": 12.5,
+      "matchup": 25,
+      "team": "CIN",
+      "opponent": "@ IND",
+      "reason": "Still a +21 ranking edge over ESPN, with potential lead-back work if Chase Brown cannot play. Reduced projection accounts for Brown's Wednesday practice appearance and Perine's hip issue; unfavorable matchup (25/80).",
+      "warning": "Limited Tuesday (hip); Chase Brown (ankle) was in uniform Wednesday. Reduced projection reflects uncertain expanded workload; RB10–12 if Brown is ruled out and Perine is healthy.",
       "position": "RB",
       "rank": 2,
-      "gap": 28
+      "gap": 21
     },
     {
       "name": "Cam Skattebo",
@@ -110,22 +110,8 @@
       "gap": 9
     },
     {
-      "name": "Stefon Diggs",
-      "dd": 30,
-      "espn": 39,
-      "ppr": 10.55,
-      "matchup": 30,
-      "team": "WAS",
-      "opponent": "@ MIN",
-      "reason": "We project more PPR value than ESPN's WR39 ranking implies, but a difficult matchup and low scoring environment (40) limit his ceiling. A conditional flex option, not a matchup-driven start.",
-      "warning": "Questionable in the fantasy feed; Week 16 availability has not been confirmed. Projection assumes he plays.",
-      "position": "WR",
-      "rank": 3,
-      "gap": 9
-    },
-    {
       "name": "Jaylen Waddle",
-      "dd": 37,
+      "dd": 36,
       "espn": 45,
       "ppr": 9.9,
       "matchup": 67,
@@ -134,8 +120,8 @@
       "reason": "The strongest matchup score of our WR sleepers, combined with a scoring-environment score of 73, provides upside relative to ESPN's WR45 ranking. His modest projected workload makes him a deeper flex option.",
       "warning": "",
       "position": "WR",
-      "rank": 4,
-      "gap": 8
+      "rank": 3,
+      "gap": 9
     },
     {
       "name": "Kirk Cousins",
@@ -198,5 +184,23 @@
       "projection_type": "editorial_estimate"
     }
   ],
-  "dst_qualifiers": 2
+  "dst_qualifiers": 2,
+  "last_updated": "2026-12-23",
+  "injury_review_removed": [
+    {
+      "name": "Stefon Diggs",
+      "dd": 38,
+      "espn": 39,
+      "ppr": 9.7,
+      "matchup": 30,
+      "team": "WAS",
+      "opponent": "@ MIN",
+      "reason": "We project more PPR value than ESPN's WR39 ranking implies, but a difficult matchup and low scoring environment (40) limit his ceiling. A conditional flex option, not a matchup-driven start.",
+      "warning": "Did not practice Tuesday (knee/foot); projected role and availability uncertain. Reduced projection pending updated practice and game status.",
+      "position": "WR",
+      "rank": 3,
+      "gap": 1,
+      "removal_reason": "Below +8 threshold following approved injury-related projection reduction; availability not confirmed."
+    }
+  ]
 }
