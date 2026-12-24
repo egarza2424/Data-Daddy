@@ -1,18 +1,18 @@
 {
-  "generated_at_utc": "2026-12-24T19:18:03.196159+00:00",
+  "generated_at_utc": "2026-12-24T23:38:09.539910+00:00",
   "window_days": 8,
   "summary": {
     "verified": 0,
     "unverified": 0,
-    "missing_near_kickoff": 0,
-    "pending": 17
+    "missing_near_kickoff": 1,
+    "pending": 16
   },
   "games": [
     {
       "game_id": "2026_16_HOU_PHI",
       "week": 16,
       "kickoff_utc": "2026-12-25T01:15:00+00:00",
-      "status": "pending",
+      "status": "missing_near_kickoff",
       "official_inactives_verified": false,
       "source_url": null
     },
