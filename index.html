@@ -30,6 +30,7 @@
       <a href="#rankings">Rankings</a>
       <a href="#projections">Projections</a>
       <a href="#sleepers">Sleepers</a>
+      <a href="#sit-caution">Sit / Caution</a>
       <a href="#waiver-wire">Waiver Wire</a>
       <a href="#team-offensive-trends">Team Trends</a>
       <a href="#ranking-hits">Performance Tracker</a>
@@ -981,6 +982,44 @@
       </div>
     </section>
 
+
+<section class="panel sleepers-panel" id="sit-caution" aria-labelledby="sitCautionHeading">
+  <div class="sleepers-header">
+    <div>
+      <span class="eyebrow" style="color:#fca5a5">DATA DADDY RANKING DISAGREEMENTS</span>
+      <h2 id="sitCautionHeading">Weekly Sit / Caution</h2>
+      <p>Players we're lower on than ESPN. A lower rank is a caution flag, not an automatic bench recommendation.</p>
+    </div>
+    <div class="projection-week-badge" id="sitCautionWeek">WEEK 16</div>
+  </div>
+  <div class="sleepers-summary">
+    <div class="sleepers-summary-copy">
+      <strong>Our sit/caution threshold: at least 8 spots lower than ESPN.</strong>
+      <span>16 ranking-based picks · 5 separate injury-watch players · ESPN comparison updated December 24.</span>
+    </div>
+    <div class="sleepers-legend"><span>DD rank vs ESPN</span><span>Projected points</span><span>Matchup score: 20–80</span></div>
+  </div>
+  <div class="sleepers-controls">
+    <div class="projection-position-filters" aria-label="Sit / Caution position filters">
+      <button type="button" class="projection-filter active" data-sit-position="ALL" aria-pressed="true">ALL</button>
+      <button type="button" class="projection-filter" data-sit-position="QB" aria-pressed="false">QB</button>
+      <button type="button" class="projection-filter" data-sit-position="RB" aria-pressed="false">RB</button>
+      <button type="button" class="projection-filter" data-sit-position="WR" aria-pressed="false">WR</button>
+      <button type="button" class="projection-filter" data-sit-position="TE" aria-pressed="false">TE</button>
+      <button type="button" class="projection-filter" data-sit-position="DST" aria-pressed="false">D/ST</button>
+    </div>
+  </div>
+  <div class="sleepers-grid" id="sitCautionGrid" aria-live="polite"><p class="sleepers-loading">Loading approved Week 16 sit / caution picks…</p></div>
+  <div class="sleepers-method-note"><strong>How to read this list:</strong> Negative gaps mean DATA DADDY ranks the player lower than ESPN. NR means outside our published positional rankings; the gap is at least the stated number of positions and no exact ranking or projection is implied. Matchup scores reflect the opponent's last three games. D/ST points are editorial estimates; matchup scores are unavailable. Injury-watch players are separate from the 16 ranking-based recommendations.</div>
+</section>
+<style>
+#sit-caution{scroll-margin-top:90px}
+#sit-caution .sit-group{grid-column:1 / -1;margin:12px 0 0;color:#fca5a5}
+#sit-caution .sit-gap{color:#fca5a5}
+#sit-caution .sit-watch{color:#fbbf24}
+#sit-caution .sit-card-featured{border-color:rgba(248,113,113,.42)}
+</style>
+
 <section class="panel" id="team-offensive-trends">
   <div class="eyebrow">DATA DADDY SCHEME INTELLIGENCE</div>
   <h2>Team Offensive Trends</h2>
@@ -1331,6 +1370,7 @@ Players rostered in 60% or fewer of ESPN leagues, ranked using recent performanc
 </style>
 <script src="team-offensive-trends.js?v=1" defer></script>
 <script src="weekly-performance.js?v=week15-te24-only-20261222" defer></script>
+<script src="sit-caution.js?v=week16-20261224" defer></script>
 <script src="ai-vs-ppr-chart.js?v=8" defer></script>
 <style>
 #dstProjectionPanel[hidden],#playerProjectionWrapper[hidden],#projectionPagination[hidden]{display:none!important}
