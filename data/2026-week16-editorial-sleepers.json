@@ -26,20 +26,6 @@
       "gap": 29
     },
     {
-      "name": "Samaje Perine",
-      "dd": 19,
-      "espn": 40,
-      "ppr": 12.5,
-      "matchup": 25,
-      "team": "CIN",
-      "opponent": "@ IND",
-      "reason": "Still a +21 ranking edge over ESPN, with potential lead-back work if Chase Brown cannot play. Reduced projection accounts for Brown's Wednesday practice appearance and Perine's hip issue; unfavorable matchup (25/80).",
-      "warning": "Limited Tuesday (hip); Chase Brown (ankle) was in uniform Wednesday. Reduced projection reflects uncertain expanded workload; RB10–12 if Brown is ruled out and Perine is healthy.",
-      "position": "RB",
-      "rank": 2,
-      "gap": 21
-    },
-    {
       "name": "Cam Skattebo",
       "dd": 22,
       "espn": 31,
@@ -50,7 +36,7 @@
       "reason": "Our usage signal (51) and opportunity signal (49) support a potential flex workload. The ranking edge is role-driven rather than matchup-driven.",
       "warning": "",
       "position": "RB",
-      "rank": 3,
+      "rank": 2,
       "gap": 9
     },
     {
@@ -64,7 +50,7 @@
       "reason": "A relatively favorable recent matchup and potential receiving work give Hill PPR flex upside if his role holds. The lower opportunity score (35) makes volume uncertain.",
       "warning": "Questionable in the fantasy feed; availability is not confirmed. Verify active status and expected backfield role.",
       "position": "RB",
-      "rank": 4,
+      "rank": 3,
       "gap": 9
     },
     {
@@ -78,7 +64,7 @@
       "reason": "The strongest matchup score among these five and a scoring-environment score of 94 provide upside. Our opportunity score of 27 and modest projection indicate a deep-league option rather than a dependable starter.",
       "warning": "",
       "position": "RB",
-      "rank": 5,
+      "rank": 4,
       "gap": 9
     },
     {
@@ -201,6 +187,21 @@
       "rank": 3,
       "gap": 1,
       "removal_reason": "Below +8 threshold following approved injury-related projection reduction; availability not confirmed."
+    },
+    {
+      "name": "Samaje Perine",
+      "dd": 19,
+      "espn": 40,
+      "ppr": 12.5,
+      "matchup": 25,
+      "team": "CIN",
+      "opponent": "@ IND",
+      "reason": "Still a +21 ranking edge over ESPN, with potential lead-back work if Chase Brown cannot play. Reduced projection accounts for Brown's Wednesday practice appearance and Perine's hip issue; unfavorable matchup (25/80).",
+      "warning": "Limited Tuesday (hip); Chase Brown (ankle) was in uniform Wednesday. Reduced projection reflects uncertain expanded workload; RB10–12 if Brown is ruled out and Perine is healthy.",
+      "position": "RB",
+      "rank": 2,
+      "gap": 21,
+      "removal_reason": "Editorial exclusion approved December 23: uncertainty around role and Chase Brown's availability; ranking and projection unchanged."
     }
   ]
 }
