@@ -1,21 +1,13 @@
 {
-  "generated_at_utc": "2026-12-22T04:08:21.354997+00:00",
+  "generated_at_utc": "2026-12-24T05:38:26.058752+00:00",
   "window_days": 8,
   "summary": {
     "verified": 0,
     "unverified": 0,
-    "missing_near_kickoff": 1,
-    "pending": 16
+    "missing_near_kickoff": 0,
+    "pending": 17
   },
   "games": [
-    {
-      "game_id": "2026_15_NE_KC",
-      "week": 15,
-      "kickoff_utc": "2026-12-22T01:15:00+00:00",
-      "status": "missing_near_kickoff",
-      "official_inactives_verified": false,
-      "source_url": null
-    },
     {
       "game_id": "2026_16_HOU_PHI",
       "week": 16,
@@ -140,6 +132,14 @@
       "game_id": "2026_16_NYG_DET",
       "week": 16,
       "kickoff_utc": "2026-12-29T01:15:00+00:00",
+      "status": "pending",
+      "official_inactives_verified": false,
+      "source_url": null
+    },
+    {
+      "game_id": "2026_17_BAL_CIN",
+      "week": 17,
+      "kickoff_utc": "2027-01-01T01:15:00+00:00",
       "status": "pending",
       "official_inactives_verified": false,
       "source_url": null
