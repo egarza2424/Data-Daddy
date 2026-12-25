@@ -804,6 +804,39 @@
       "status": "OUT",
       "verified_date": "2026-12-20",
       "source": "https://www.nfl.com/news/nfl-week-15-injury-report-2026-season"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "player_id": "9753",
+      "player_name": "Zach Charbonnet",
+      "position": "RB",
+      "team": "SEA",
+      "source": "https://www.therams.com/news/rams-injury-report-week-16-2026-at-seahawks-davante-adams-ruled-out-and-omar-speights-ruled-out-josh-wallace-no-game-status-designation",
+      "status": "OUT",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "player_id": "2133",
+      "player_name": "Davante Adams",
+      "position": "WR",
+      "team": "LAR",
+      "source": "https://www.therams.com/news/rams-injury-report-week-16-2026-at-seahawks-davante-adams-ruled-out-and-omar-speights-ruled-out-josh-wallace-no-game-status-designation",
+      "status": "OUT",
+      "verified_date": "2026-12-25"
+    },
+    {
+      "season": 2026,
+      "week": 16,
+      "player_id": "8135",
+      "player_name": "Treylon Burks",
+      "position": "WR",
+      "team": "WAS",
+      "source": "https://www.commanders.com/news/game-status-burks-omenihu-martin-ruled-out-vs-vikings",
+      "status": "OUT",
+      "verified_date": "2026-12-25"
     }
   ]
 }

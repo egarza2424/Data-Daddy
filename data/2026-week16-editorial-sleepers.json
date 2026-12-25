@@ -19,8 +19,8 @@
       "matchup": 47,
       "team": "SEA",
       "opponent": "vs LAR",
-      "reason": "Wilson has a path to increased touches while Zach Charbonnet is in concussion protocol. The projected workload gives him flex upside despite a middling matchup score.",
-      "warning": "Zach Charbonnet remains in concussion protocol and missed Wednesday practice. Final availability is not confirmed; increased workload if he is ruled out, reduced role if cleared.",
+      "reason": "Charbonnet ruled out, but Mixon's reported elevation adds workload uncertainty. Current projection remains a flex option pending an official roster announcement.",
+      "warning": "Zach Charbonnet is OUT (concussion). Joe Mixon is reportedly set for practice-squad elevation, but official activation and workload are not yet confirmed; current projection retained pending news.",
       "position": "RB",
       "rank": 1,
       "gap": 10
@@ -99,7 +99,7 @@
     },
     {
       "name": "Harrison Wallace III",
-      "dd": 23,
+      "dd": 24,
       "espn": 32,
       "ppr": 12.4,
       "matchup": 56,
@@ -109,20 +109,6 @@
       "warning": "",
       "position": "WR",
       "rank": 3,
-      "gap": 9
-    },
-    {
-      "name": "Jaylen Waddle",
-      "dd": 36,
-      "espn": 44,
-      "ppr": 9.9,
-      "matchup": 67,
-      "team": "DEN",
-      "opponent": "vs BUF",
-      "reason": "The strongest matchup score of our WR sleepers, combined with a scoring-environment score of 73, provides upside relative to ESPN's WR44 ranking. His modest projected workload makes him a deeper flex option.",
-      "warning": "",
-      "position": "WR",
-      "rank": 4,
       "gap": 8
     },
     {
@@ -151,42 +137,42 @@
       "team": "CAR",
       "opponent": "@ PIT",
       "reason": "Our recent production score (100) and opportunity score (68) support upside despite a difficult matchup (27/80). A potential streaming TE rather than a safe matchup-based starter.",
-      "warning": "Darren Waller missed Wednesday practice (knee); monitor his final availability and Tremble's role."
+      "warning": "Darren Waller (knee) missed Wednesday and Thursday; hold projection pending final availability."
     },
     {
       "name": "Brenton Strange",
-      "dd": 13,
+      "dd": 12,
       "espn": 21,
-      "ppr": 8.65,
+      "ppr": 9.15,
       "matchup": 51,
       "team": "JAX",
       "opponent": "@ DAL",
-      "reason": "Our TE13 ranking and 8.65 PPR projection support a potential streaming play with a moderate recent matchup (51/80). ESPN moved him from TE20 to TE21, creating an eight-rank edge.",
-      "warning": "",
+      "reason": "Lawrence cleared concussion protocol, improving Jacksonville's passing outlook. Our TE12 ranking and 9.15 PPR estimate support streaming upside with a moderate 51/80 matchup.",
+      "warning": "Lawrence cleared concussion protocol; improved passing outlook supports a modest target-quality and PPR increase.",
       "position": "TE",
       "rank": 2,
-      "gap": 8
+      "gap": 9
     },
     {
       "name": "New England Patriots",
       "position": "DST",
       "rank": 1,
-      "dd": 10,
+      "dd": 11,
       "espn": null,
       "espn_min_rank": 21,
-      "gap": 11,
+      "gap": 10,
       "gap_is_lower_bound": true,
       "ppr": 7.7,
       "matchup": null,
       "team": "NE",
       "opponent": "@ NYJ",
-      "reason": "DATA DADDY places New England inside the top 10 while ESPN's supplied top 20 omits them. The 7.70-point editorial estimate supports streaming consideration; no verified D/ST matchup score is available.",
+      "reason": "DATA DADDY ranks New England D/ST11; ESPN's supplied top 20 omits them. The 7.70-point editorial estimate supports streaming consideration; no verified D/ST matchup score is available.",
       "warning": "",
       "projection_type": "editorial_estimate"
     }
   ],
   "dst_qualifiers": 1,
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "injury_review_removed": [
     {
       "name": "Stefon Diggs",
@@ -235,8 +221,36 @@
       "warning": "",
       "projection_type": "editorial_estimate",
       "removal_reason": "ESPN moved Tampa Bay from D/ST11 to D/ST10 on December 24; ranking edge is now +7, below the +8 threshold. DD ranking and projection unchanged."
+    },
+    {
+      "name": "Jaylen Waddle",
+      "dd": 37,
+      "espn": 44,
+      "ppr": 9.9,
+      "matchup": 67,
+      "team": "DEN",
+      "opponent": "vs BUF",
+      "reason": "The strongest matchup score of our WR sleepers, combined with a scoring-environment score of 73, provides upside relative to ESPN's WR44 ranking. His modest projected workload makes him a deeper flex option.",
+      "warning": "",
+      "position": "WR",
+      "rank": 4,
+      "gap": 7,
+      "previous_dd": 36,
+      "previous_gap": 8,
+      "removal_reason": "Falls below +8 threshold after approved Dec 25 injury-driven rank alignment; ESPN comparison snapshot unchanged."
     }
   ],
   "comparison_review_approved_on": "2026-12-24",
-  "espn_comparison_snapshot": "User-provided ESPN consensus rankings screenshots, Dec 24 2026, 12:11–12:12 PM PT. RB/WR Top 48, QB/TE Top 24, D/ST Top 20. NR differences use the lower bound from the supplied list, not an exact ESPN rank."
+  "espn_comparison_snapshot": "User-provided ESPN consensus rankings screenshots, Dec 24 2026, 12:11–12:12 PM PT. RB/WR Top 48, QB/TE Top 24, D/ST Top 20. NR differences use the lower bound from the supplied list, not an exact ESPN rank.",
+  "injury_review_update": {
+    "date": "2026-12-25",
+    "note": "Approved injury adjustments synced against the existing Dec 24 ESPN ranking snapshot; confirmed role changes only. No retrospective change to completed-game projections.",
+    "sources": [
+      "https://www.jaguars.com/news/lawrence-clears-protocol-doing-great",
+      "https://www.therams.com/news/rams-injury-report-week-16-2026-at-seahawks-davante-adams-ruled-out-and-omar-speights-ruled-out-josh-wallace-no-game-status-designation",
+      "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/source-seahawks-currently-plan-to-start-rb-joe-mixon-vs-rams",
+      "https://www.panthers.com/news/week-16-thursday-injury-report-four-still-missing-jalen-coker-added",
+      "https://www.steelers.com/news/week-16-injury-report-panthers"
+    ]
+  }
 }
