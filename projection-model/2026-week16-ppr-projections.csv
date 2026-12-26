@@ -31,10 +31,10 @@ snapshot_week,player_id,player_name,position,team,opponent,roster_status,injury_
 16,8138,James Cook III,RB,BUF,@ DEN,Active,,65.3,59.4,6,18.05,13.88,6,59,52,64,55,81,43,88,Week16_editorial_expert_calibrated,2025,
 16,12490,Bhayshul Tuten,RB,JAX,@ DAL,Active,,62.2,60.5,7,17.7,12.43,7,63,35,61,76,83,64,94,Week16_editorial_expert_calibrated,2025,
 16,12527,Ashton Jeanty,RB,LV,vs TEN,Active,,62.1,58,8,16.4,14.19,8,68,48,73,24,83,41,84,Week16_editorial_expert_calibrated,2025,
-16,9506,Sean Tucker,RB,TB,@ ATL,Active,,60.5,47,9,16.15,7.46,9,30,23,34,17,30,63,64,Week16_editorial_expert_calibrated,2025,Bucky Irving (ankle/personal) missed Wednesday practice; retain lead-back projection pending final availability.
-16,11586,Blake Corum,RB,LAR,@ SEA,Active,,59.9,56.1,10,15.9,15.08,10,68,48,75,64,77,20,43,Week16_editorial_expert_calibrated,2025,
-16,6813,Jonathan Taylor,RB,IND,vs CIN,Active,,59.4,65.3,11,15.55,15.89,11,84,65,74,55,72,48,66,Week16_editorial_expert_calibrated,2025,
-16,8154,Brian Robinson Jr.,RB,ATL,vs TB,Active,,58.9,35.1,12,14.7,6.19,12,29,11,31,22,59,50,49,Week16_editorial_expert_calibrated,2025,Bijan Robinson missed Wednesday practice (knee); retain current projection while availability is uncertain. RB10–12 if Bijan is ruled out.
+16,9506,Sean Tucker,RB,TB,@ ATL,Active,,60.5,47,9,16.15,7.46,9,30,23,34,17,30,63,64,Week16_editorial_expert_calibrated,2025,Bucky Irving officially out; existing lead-back projection retained.
+16,8154,Brian Robinson Jr.,RB,ATL,vs TB,Active,,60.00,35.1,10,16.00,6.19,10,75,11,72,58,76,50,49,Week16_editorial_expert_calibrated,2025,Bijan Robinson officially out; expanded lead-back role. Approved Dec 26 pregame editorial adjustment.
+16,11586,Blake Corum,RB,LAR,@ SEA,Active,,59.9,56.1,11,15.9,15.08,11,68,48,75,64,77,20,43,Week16_editorial_expert_calibrated,2025,
+16,6813,Jonathan Taylor,RB,IND,vs CIN,Active,,59.4,65.3,12,15.55,15.89,12,84,65,74,55,72,48,66,Week16_editorial_expert_calibrated,2025,
 16,5850,Josh Jacobs,RB,GB,@ CHI,Active,Questionable,58,57.6,13,14.55,14.53,13,75,45,76,41,84,38,62,Week16_editorial_expert_calibrated,2025,Limited Tuesday (finger/illness); monitor final status.
 16,6790,D'Andre Swift,RB,CHI,vs GB,Active,,57.6,51.5,14,14.45,11.61,14,47,48,52,21,72,44,79,Week16_editorial_expert_calibrated,2025,
 16,7543,Travis Etienne Jr.,RB,NO,vs ARI,Active,,57.3,57.3,15,14.25,12.27,15,53,42,57,57,92,61,77,Week16_editorial_expert_calibrated,2025,
@@ -99,19 +99,19 @@ snapshot_week,player_id,player_name,position,team,opponent,roster_status,injury_
 16,11635,Ladd McConkey,WR,LAC,@ MIA,Active,,45.9,47.6,26,11.1,11.32,26,43,50,24,12,68,64,65,Week16_editorial_expert_calibrated,2025,
 16,10213,Tre Tucker,WR,LV,vs TEN,Active,,45.6,39.5,27,10.85,7.93,27,26,39,15,5,57,44,84,Week16_editorial_expert_calibrated,2025,
 16,5872,Deebo Samuel Sr.,WR,SF,@ KC,Active,Questionable,45.5,47.8,28,10.7,13.43,28,60,48,32,9,70,23,73,Week16_editorial_expert_calibrated,2025,Shoulder aggravated; Week 16 availability not confirmed. Projection conditional on playing.
-16,13298,KC Concepcion Jr.,WR,CLE,@ BAL,Active,,45.4,41,29,10.6,9.92,29,34,48,20,2,58,60,44,Week16_editorial_expert_calibrated,2025,
-16,11646,Jalen Coker,WR,CAR,@ PIT,Active,,44.6,38.2,30,10.4,8.27,30,38,28,19,5,51,42,64,Week16_editorial_expert_calibrated,2025,
-16,13296,Caleb Douglas,WR,MIA,vs LAC,Active,,44.3,34.4,31,10.35,7.32,31,23,32,15,7,56,40,43,Week16_editorial_expert_calibrated,2025,
-16,9756,Jordan Addison,WR,MIN,vs WAS,Active,,43.1,45.9,32,10.3,10.03,32,45,47,19,3,64,69,73,Week16_editorial_expert_calibrated,2025,
-16,5846,DK Metcalf,WR,PIT,vs CAR,Active,,41.9,47,33,10.1,10.52,33,43,41,22,0,92,80,49,Week16_editorial_expert_calibrated,2025,
-16,12514,Emeka Egbuka,WR,TB,@ ATL,Active,,41.1,39.4,34,10.05,7.93,34,34,28,17,16,68,46,64,Week16_editorial_expert_calibrated,2025,
-16,13301,Antonio Williams,WR,WAS,@ MIN,Active,Questionable,41,39.1,35,10,11.04,35,43,51,23,5,57,30,40,Week16_editorial_expert_calibrated,2025,Limited Tuesday (knee); monitor for increased receiving role if Stefon Diggs is ruled out.
-16,7526,Jaylen Waddle,WR,DEN,vs BUF,Active,,39.5,44.6,36,9.9,9.41,36,40,37,19,7,85,67,73,Week16_editorial_expert_calibrated,2025,
-16,13281,Jordyn Tyson,WR,NO,vs ARI,Active,,39.4,37.3,37,9.85,7.01,37,26,30,13,12,71,39,77,Week16_editorial_expert_calibrated,2025,
-16,2449,Stefon Diggs,WR,WAS,@ MIN,Active,Pending,39.3,35.8,38,9.7,9.85,38,34,32,24,3,78,30,40,Week16_editorial_expert_calibrated,2025,Did not practice Tuesday (knee/foot); projected role and availability uncertain. Reduced projection pending updated practice and game status.
-16,13293,Ja'Kobi Lane,WR,BAL,vs CLE,Active,,39.1,41.9,39,9.35,9.46,39,47,36,19,7,78,47,59,Week16_editorial_expert_calibrated,2025,
-16,9500,Josh Downs,WR,KC,vs SF,Active,,38.8,36.4,40,9.15,7.33,40,36,26,16,10,44,39,59,Week16_editorial_expert_calibrated,2025,
-16,8119,Jahan Dotson,WR,ATL,vs TB,Active,,38.2,41.1,41,8.6,8,41,36,35,15,7,62,40,49,Week16_editorial_expert_calibrated,2025,
+16,8119,Jahan Dotson,WR,ATL,vs TB,Active,,45.45,41.1,29,10.65,8,29,60,35,35,18,70,40,49,Week16_editorial_expert_calibrated,2025,Drake London officially out; increased receiving opportunities. Approved Dec 26 pregame editorial adjustment.
+16,13298,KC Concepcion Jr.,WR,CLE,@ BAL,Active,,45.4,41,30,10.6,9.92,30,34,48,20,2,58,60,44,Week16_editorial_expert_calibrated,2025,
+16,11646,Jalen Coker,WR,CAR,@ PIT,Active,,44.6,38.2,31,10.4,8.27,31,38,28,19,5,51,42,64,Week16_editorial_expert_calibrated,2025,
+16,13296,Caleb Douglas,WR,MIA,vs LAC,Active,,44.3,34.4,32,10.35,7.32,32,23,32,15,7,56,40,43,Week16_editorial_expert_calibrated,2025,
+16,9756,Jordan Addison,WR,MIN,vs WAS,Active,,43.1,45.9,33,10.3,10.03,33,45,47,19,3,64,69,73,Week16_editorial_expert_calibrated,2025,
+16,5846,DK Metcalf,WR,PIT,vs CAR,Active,,41.9,47,34,10.1,10.52,34,43,41,22,0,92,80,49,Week16_editorial_expert_calibrated,2025,
+16,12514,Emeka Egbuka,WR,TB,@ ATL,Active,,41.1,39.4,35,10.05,7.93,35,34,28,17,16,68,46,64,Week16_editorial_expert_calibrated,2025,
+16,13301,Antonio Williams,WR,WAS,@ MIN,Active,Questionable,41,39.1,36,10,11.04,36,43,51,23,5,57,30,40,Week16_editorial_expert_calibrated,2025,Limited Tuesday (knee); monitor for increased receiving role if Stefon Diggs is ruled out.
+16,7526,Jaylen Waddle,WR,DEN,vs BUF,Active,,39.5,44.6,37,9.9,9.41,37,40,37,19,7,85,67,73,Week16_editorial_expert_calibrated,2025,
+16,13281,Jordyn Tyson,WR,NO,vs ARI,Active,,39.4,37.3,38,9.85,7.01,38,26,30,13,12,71,39,77,Week16_editorial_expert_calibrated,2025,
+16,2449,Stefon Diggs,WR,WAS,@ MIN,Active,Pending,39.3,35.8,39,9.7,9.85,39,34,32,24,3,78,30,40,Week16_editorial_expert_calibrated,2025,Did not practice Tuesday (knee/foot); projected role and availability uncertain. Reduced projection pending updated practice and game status.
+16,13293,Ja'Kobi Lane,WR,BAL,vs CLE,Active,,39.1,41.9,40,9.35,9.46,40,47,36,19,7,78,47,59,Week16_editorial_expert_calibrated,2025,
+16,9500,Josh Downs,WR,KC,vs SF,Active,,38.8,36.4,41,9.15,7.33,41,36,26,16,10,44,39,59,Week16_editorial_expert_calibrated,2025,
 16,12718,Konata Mumpfield,WR,LAR,@ SEA,Active,,37.3,48.6,42,8.2,9.83,42,38,39,21,12,77,40,43,Week16_editorial_expert_calibrated,2025,
 16,10229,Rashee Rice,WR,KC,vs SF,Active,,36.8,36.8,43,8.15,6.99,43,32,21,15,10,73,39,59,Week16_editorial_expert_calibrated,2025,
 16,13297,Reggie Virgil,WR,ARI,@ NO,Active,,36.4,46.7,44,7.65,10.53,44,38,57,19,10,62,56,46,Week16_editorial_expert_calibrated,2025,
@@ -125,9 +125,9 @@ snapshot_week,player_id,player_name,position,team,opponent,roster_status,injury_
 16,1466,Travis Kelce,TE,KC,vs SF,Active,,60.5,61.3,4,13.15,14.32,4,89,75,27,16,68,80,59,Week16_editorial_expert_calibrated,2025,
 16,12506,Harold Fannin Jr.,TE,CLE,@ BAL,Active,,59.3,61,5,12.9,15.43,5,82,92,33,5,83,72,44,Week16_editorial_expert_calibrated,2025,
 16,8130,Trey McBride,TE,ARI,@ NO,Active,,57.8,62.6,6,12.8,13.77,6,86,84,26,19,78,51,46,Week16_editorial_expert_calibrated,2025,
-16,8131,Isaiah Likely,TE,NYG,@ DET,Active,,57.4,59.3,7,12.1,15.16,7,100,65,33,16,69,55,62,Week16_editorial_expert_calibrated,2025,
-16,12518,Tyler Warren,TE,IND,vs CIN,Active,,57.2,57.4,8,11.8,14.6,8,89,65,30,3,73,79,66,Week16_editorial_expert_calibrated,2025,Not listed on Indianapolis Tuesday injury report; monitor subsequent official reports.
-16,7553,Kyle Pitts Sr.,TE,ATL,vs TB,Active,,57,57,9,11.4,11.51,9,75,69,18,7,76,71,49,Week16_editorial_expert_calibrated,2025,Limited Wednesday (foot); monitor final game status.
+16,7553,Kyle Pitts Sr.,TE,ATL,vs TB,Active,,57.60,57,7,12.20,11.51,7,82,69,30,20,82,71,49,Week16_editorial_expert_calibrated,2025,Drake London officially out; increased receiving role. Approved Dec 26 pregame editorial adjustment.
+16,8131,Isaiah Likely,TE,NYG,@ DET,Active,,57.4,59.3,8,12.1,15.16,8,100,65,33,16,69,55,62,Week16_editorial_expert_calibrated,2025,
+16,12518,Tyler Warren,TE,IND,vs CIN,Active,,57.2,57.4,9,11.8,14.6,9,89,65,30,3,73,79,66,Week16_editorial_expert_calibrated,2025,Not listed on Indianapolis Tuesday injury report; monitor subsequent official reports.
 16,5844,T.J. Hockenson,TE,MIN,vs WAS,Active,Questionable,54.5,53,10,9.9,11.45,10,71,71,17,19,74,45,73,Week16_editorial_expert_calibrated,2025,Limited Tuesday (chest); monitor final status.
 16,7694,Tommy Tremble,TE,CAR,@ PIT,Active,,53,57.2,11,9.65,12.63,11,68,100,20,10,76,27,64,Week16_editorial_expert_calibrated,2025,
 16,10236,Dalton Kincaid,TE,BUF,@ DEN,Active,,52.6,46.2,12,8.7,9.58,12,57,33,18,9,66,55,88,Week16_editorial_expert_calibrated,2025,
