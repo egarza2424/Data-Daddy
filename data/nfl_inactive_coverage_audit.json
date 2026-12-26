@@ -1,18 +1,18 @@
 {
-  "generated_at_utc": "2026-12-26T15:35:04.887492+00:00",
+  "generated_at_utc": "2026-12-26T19:42:11.896518+00:00",
   "window_days": 8,
   "summary": {
     "verified": 0,
     "unverified": 0,
-    "missing_near_kickoff": 0,
-    "pending": 15
+    "missing_near_kickoff": 1,
+    "pending": 22
   },
   "games": [
     {
       "game_id": "2026_16_CIN_IND",
       "week": 16,
       "kickoff_utc": "2026-12-26T21:30:00+00:00",
-      "status": "pending",
+      "status": "missing_near_kickoff",
       "official_inactives_verified": false,
       "source_url": null
     },
@@ -124,6 +124,70 @@
       "game_id": "2026_17_KC_LAC",
       "week": 17,
       "kickoff_utc": "2027-01-03T01:00:00+00:00",
+      "status": "pending",
+      "official_inactives_verified": false,
+      "source_url": null
+    },
+    {
+      "game_id": "2026_17_NO_ATL",
+      "week": 17,
+      "kickoff_utc": "2027-01-03T18:00:00+00:00",
+      "status": "pending",
+      "official_inactives_verified": false,
+      "source_url": null
+    },
+    {
+      "game_id": "2026_17_SEA_CAR",
+      "week": 17,
+      "kickoff_utc": "2027-01-03T18:00:00+00:00",
+      "status": "pending",
+      "official_inactives_verified": false,
+      "source_url": null
+    },
+    {
+      "game_id": "2026_17_IND_CLE",
+      "week": 17,
+      "kickoff_utc": "2027-01-03T18:00:00+00:00",
+      "status": "pending",
+      "official_inactives_verified": false,
+      "source_url": null
+    },
+    {
+      "game_id": "2026_17_NYG_DAL",
+      "week": 17,
+      "kickoff_utc": "2027-01-03T18:00:00+00:00",
+      "status": "pending",
+      "official_inactives_verified": false,
+      "source_url": null
+    },
+    {
+      "game_id": "2026_17_BUF_MIA",
+      "week": 17,
+      "kickoff_utc": "2027-01-03T18:00:00+00:00",
+      "status": "pending",
+      "official_inactives_verified": false,
+      "source_url": null
+    },
+    {
+      "game_id": "2026_17_MIN_NYJ",
+      "week": 17,
+      "kickoff_utc": "2027-01-03T18:00:00+00:00",
+      "status": "pending",
+      "official_inactives_verified": false,
+      "source_url": null
+    },
+    {
+      "game_id": "2026_17_LA_TB",
+      "week": 17,
+      "kickoff_utc": "2027-01-03T18:00:00+00:00",
+      "status": "pending",
+      "official_inactives_verified": false,
+      "source_url": null
+    },
+    {
+      "game_id": "2026_17_PIT_TEN",
+      "week": 17,
+      "kickoff_utc": "2027-01-03T18:00:00+00:00",
       "status": "pending",
       "official_inactives_verified": false,
       "source_url": null
