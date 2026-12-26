@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T22:11:46.975846+00:00",
+  "generated_at_utc": "2026-12-26T02:23:02.892039+00:00",
   "window_days": 8,
   "summary": {
     "verified": 0,
@@ -8,14 +8,6 @@
     "pending": 15
   },
   "games": [
-    {
-      "game_id": "2026_16_GB_CHI",
-      "week": 16,
-      "kickoff_utc": "2026-12-25T18:00:00+00:00",
-      "status": "missing_near_kickoff",
-      "official_inactives_verified": false,
-      "source_url": null
-    },
     {
       "game_id": "2026_16_BUF_DEN",
       "week": 16,
@@ -28,7 +20,7 @@
       "game_id": "2026_16_LA_SEA",
       "week": 16,
       "kickoff_utc": "2026-12-26T01:15:00+00:00",
-      "status": "pending",
+      "status": "missing_near_kickoff",
       "official_inactives_verified": false,
       "source_url": null
     },
@@ -140,6 +132,14 @@
       "game_id": "2026_17_WAS_JAX",
       "week": 17,
       "kickoff_utc": "2027-01-02T21:30:00+00:00",
+      "status": "pending",
+      "official_inactives_verified": false,
+      "source_url": null
+    },
+    {
+      "game_id": "2026_17_KC_LAC",
+      "week": 17,
+      "kickoff_utc": "2027-01-03T01:00:00+00:00",
       "status": "pending",
       "official_inactives_verified": false,
       "source_url": null
