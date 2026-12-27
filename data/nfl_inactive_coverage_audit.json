@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-27T16:29:06.316831+00:00",
+  "generated_at_utc": "2026-12-27T20:57:09.846664+00:00",
   "window_days": 8,
   "summary": {
     "verified": 0,
     "unverified": 0,
-    "missing_near_kickoff": 6,
-    "pending": 19
+    "missing_near_kickoff": 8,
+    "pending": 17
   },
   "games": [
     {
@@ -60,7 +60,7 @@
       "game_id": "2026_16_TEN_LV",
       "week": 16,
       "kickoff_utc": "2026-12-27T21:05:00+00:00",
-      "status": "pending",
+      "status": "missing_near_kickoff",
       "official_inactives_verified": false,
       "source_url": null
     },
@@ -68,7 +68,7 @@
       "game_id": "2026_16_SF_KC",
       "week": 16,
       "kickoff_utc": "2026-12-27T21:25:00+00:00",
-      "status": "pending",
+      "status": "missing_near_kickoff",
       "official_inactives_verified": false,
       "source_url": null
     },
