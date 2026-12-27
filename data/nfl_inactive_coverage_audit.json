@@ -1,29 +1,13 @@
 {
-  "generated_at_utc": "2026-12-27T02:32:20.919568+00:00",
+  "generated_at_utc": "2026-12-27T09:24:04.779804+00:00",
   "window_days": 8,
   "summary": {
     "verified": 0,
     "unverified": 0,
-    "missing_near_kickoff": 2,
+    "missing_near_kickoff": 0,
     "pending": 25
   },
   "games": [
-    {
-      "game_id": "2026_16_CIN_IND",
-      "week": 16,
-      "kickoff_utc": "2026-12-26T21:30:00+00:00",
-      "status": "missing_near_kickoff",
-      "official_inactives_verified": false,
-      "source_url": null
-    },
-    {
-      "game_id": "2026_16_WAS_MIN",
-      "week": 16,
-      "kickoff_utc": "2026-12-27T01:00:00+00:00",
-      "status": "missing_near_kickoff",
-      "official_inactives_verified": false,
-      "source_url": null
-    },
     {
       "game_id": "2026_16_TB_ATL",
       "week": 16,
