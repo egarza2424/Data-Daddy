@@ -1213,6 +1213,7 @@ Players rostered in 60% or fewer of ESPN leagues, ranked using recent performanc
       <button type="button" class="tracker-tab" data-tracker-category="misses">Biggest Misses</button>
       <button type="button" class="tracker-tab" data-tracker-category="sleepers">Sleeper Hits</button>
       <button type="button" class="tracker-tab" data-tracker-category="waiver">Waiver Wire Hits</button>
+      <button type="button" class="tracker-tab" data-tracker-category="sits">Sit Hits</button>
     </div>
     <div class="tracker-filters">
     <div class="tracker-control">
@@ -1296,7 +1297,7 @@ Players rostered in 60% or fewer of ESPN leagues, ranked using recent performanc
 /* Weekly performance tracker: scoped to avoid global button overrides */
 #weeklyPerformanceTracker .tracker-tabs {
   display:grid !important;
-  grid-template-columns:repeat(4,minmax(0,1fr));
+  grid-template-columns:repeat(5,minmax(0,1fr));
   gap:10px;
   margin:20px 0 18px;
 }
@@ -1369,7 +1370,7 @@ Players rostered in 60% or fewer of ESPN leagues, ranked using recent performanc
 @media(max-width:600px){.team-trends-grid{grid-template-columns:1fr}}
 </style>
 <script src="team-offensive-trends.js?v=1" defer></script>
-<script src="weekly-performance.js?v=week16-completed-20261230" defer></script>
+<script src="weekly-performance.js?v=week16-sit-hits-20261230" defer></script>
 <!-- Sit / Caution loader intentionally disabled until explicit approval; historical data retained. -->
 <script src="ai-vs-ppr-chart.js?v=8" defer></script>
 <style>

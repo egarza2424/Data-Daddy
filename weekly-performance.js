@@ -87,6 +87,21 @@
     const injury = r=>r.in_game_injury?" · Injured During Game ("+r.in_game_injury.injury+")":"";
     const status = r=>r.status==="verified_inactive"?" · Inactive":r.status==="unavailable"?" · Result unverified":"";
     const espn = r=>r.espn===null?(r.espn_min_rank?"unranked (#"+r.espn_min_rank+" or later)":"unranked"):"#"+r.espn;
+    if(category==="sits"){
+      const picks=(audit.sits||[]).filter(selected);
+      if(!picks.length){note.textContent="Week "+audit.week+" · No approved Sit results at this position.";list.innerHTML="<p>No qualifying recommendations.</p>";return;}
+      const eligible=picks.filter(r=>r.eligible===true);
+      const hits=eligible.filter(r=>r.hit===true);
+      const featured=eligible.filter(r=>r.featured===true);
+      const featuredHits=featured.filter(r=>r.hit===true);
+      const excluded=picks.length-eligible.length;
+      note.textContent="Week "+audit.week+" · "+hits.length+"/"+eligible.length+" Sit hits"+(eligible.length?" ("+(100*hits.length/eligible.length).toFixed(1)+"%)":"")+". "+(featured.length?"Featured Top 5: "+featuredHits.length+"/"+featured.length+" hits. ":"")+"Hits score strictly below the position threshold: QB 16 · RB/WR 10 · TE 8 · D/ST 6. "+(excluded?excluded+" nonparticipant(s) or unverified result(s) excluded. ":"")+"In-game injuries remain included and flagged.";
+      const ordered=[...picks].sort((a,b)=>Number(b.eligible)-Number(a.eligible)||Number(b.hit===true)-Number(a.hit===true)||a.rank-b.rank);
+      list.innerHTML=ordered.map(r=>card(label(r)+" · "+(!r.eligible?"EXCLUDED":r.hit?"HIT":"MISS")+(r.featured?" · Top 5":""),
+        "DD "+(r.dd===null?"unranked (outside Top "+(r.dd_min_rank-1)+")":"#"+r.dd)+" · ESPN #"+r.espn+" → actual "+finish(r),
+        r.eligible?pts(r,r.actual)+" · Hit threshold: below "+r.threshold+injury(r):r.exclusion_reason||"Result unavailable")).join("");
+      return;
+    }
     if(category==="sleepers"||category==="waiver"){
       const sleeper=category==="sleepers";
       const picks=(sleeper?audit.sleepers:audit.waivers).filter(selected);
@@ -135,6 +150,7 @@
     const note=root.querySelector("#trackerNote"), list=root.querySelector("#trackerCards");
     let items=[];
     if (reports.completedAudit) { renderCompletedAudit(reports.completedAudit,category,position,note,list); return; }
+    if(category==="sits"){note.textContent="Week "+week+" · No approved Sit audit available.";list.innerHTML="<p>No qualifying recommendations.</p>";return;}
     if(week>=13 && (category==="sleepers" || !["rankings","misses"].includes(category))){
       const sleeper=category==="sleepers", rows=sleeper?reports.editorialSleepers:reports.editorialWaivers;
       if(rows){
