@@ -60,8 +60,7 @@
       '<p class="tracker-chart-caption">Official AI ranking accuracy: top-24 QB/TE and top-36 RB/WR overlap uses the matched-player cohort only. For Week 14, published ranks and scoring-feed finish ranks are used; missing and unverified zero-point players are excluded. Higher is better.</p>';
   }
 
-  // Week 15: immutable postgame review of the approved pre-kickoff board. This
-  // is separate from weekly rankings release approval and cannot expose Week 16.
+  // Completed, immutable postgame audits are separate from weekly rankings release approval.
   function renderCompletedAuditChart(audit) {
     const chart = document.getElementById("trackerAccuracyChart");
     if (!chart) return;
@@ -73,19 +72,21 @@
         '<div class="tracker-chart-track"><div class="tracker-chart-fill" style="width:'+r.editorial.rate.toFixed(1)+'%"></div></div>'+
         '<strong class="tracker-chart-value">'+r.editorial.rate.toFixed(1)+'%</strong>'+
         '<small class="tracker-chart-count">'+r.editorial.hits+'/'+r.cutoff+'</small></div>').join("")+
-      '<p class="tracker-chart-caption">Published selections are compared with actual positional finishes. Ties at the cutoff qualify; injured players remain included. D/ST uses reconstructed ESPN-style points (no yards-allowed bonus), not official ESPN fantasy totals.</p>'+
+      '<p class="tracker-chart-caption">Published selections are compared with actual positional finishes. Ties at the cutoff qualify; injured players remain included. '+(audit.week===16?'D/ST uses Edgehalla season-long fantasy scoring, not verified official ESPN totals. One TE result was unavailable and is not counted as a hit.':'D/ST uses reconstructed ESPN-style points (no yards-allowed bonus), not official ESPN fantasy totals.')+'</p>'+
       '<p class="tracker-chart-caption"><strong>Analyst impact (original AI → published):</strong> '+rows.filter(r=>r.original_ai).map(r=>esc(r.position+' Top '+r.cutoff)+': '+r.original_ai.hits+' → '+r.editorial.hits+' hits').join(' · ')+'.</p>'+
-      '<p class="tracker-chart-caption"><strong>Projection error (original → adjusted, same players):</strong> '+rows.filter(r=>r.paired_projection_error).map(r=>esc(r.position+' Top '+r.cutoff)+': '+r.paired_projection_error.original_mae.toFixed(2)+' → '+r.paired_projection_error.editorial_mae.toFixed(2)).join(' · ')+'. Lower is better. Original D/ST model results unavailable.</p>';
+      (audit.week===16?'<p class="tracker-chart-caption"><strong>Published projection error (MAE):</strong> '+rows.map(r=>esc(r.position)+' '+r.editorial.mean_absolute_error.toFixed(2)).join(' · ')+'. Lower is better. Original AI comparison uses Dec 22 pregame ranks; original frozen PPR projections and D/ST AI results are unavailable.</p>':'<p class="tracker-chart-caption"><strong>Projection error (original → adjusted, same players):</strong> '+rows.filter(r=>r.paired_projection_error).map(r=>esc(r.position+' Top '+r.cutoff)+': '+r.paired_projection_error.original_mae.toFixed(2)+' → '+r.paired_projection_error.editorial_mae.toFixed(2)).join(' · ')+'. Lower is better. Original D/ST model results unavailable.</p>');
   }
   function renderCompletedAudit(audit,category,position,note,list) {
     const selected = r=>position==="ALL"||r.position===position;
     const top = {QB:24,RB:36,WR:36,TE:24,DST:12};
     const posName = p=>p==="DST"?"D/ST":p;
-    const pts = (r,v)=>Number(v).toFixed(2)+" "+(r.position==="DST"?"fantasy points":"PPR");
+    const pts = (r,v)=>v===null?"Result unavailable":Number(v).toFixed(2)+" "+(r.position==="DST"?"fantasy points":"PPR");
     const label = r=>r.name+" · "+posName(r.position);
     const finish = r=>r.finish===null?"no finish":"#"+r.finish;
     const predicted = r=>r.kickoff_rank===null?"Unranked":"#"+r.kickoff_rank;
     const injury = r=>r.in_game_injury?" · Injured During Game ("+r.in_game_injury.injury+")":"";
+    const status = r=>r.status==="verified_inactive"?" · Inactive":r.status==="unavailable"?" · Result unverified":"";
+    const espn = r=>r.espn===null?(r.espn_min_rank?"unranked (#"+r.espn_min_rank+" or later)":"unranked"):"#"+r.espn;
     if(category==="sleepers"||category==="waiver"){
       const sleeper=category==="sleepers";
       const picks=(sleeper?audit.sleepers:audit.waivers).filter(selected);
@@ -98,7 +99,7 @@
       note.textContent="Week "+audit.week+" · "+hits.length+"/"+picks.length+" hits ("+(100*hits.length/picks.length).toFixed(1)+"%). "+(sleeper?"Sleeper hits beat ESPN's pregame rank and meet the scoring minimum.":"Waiver hits meet the scoring minimum.")+" QB 16 · RB/WR 10 · TE 8 · D/ST 6.";
       const ordered=[...picks].sort((a,b)=>Number(b.hit)-Number(a.hit)||a.rank-b.rank);
       list.innerHTML=ordered.map(r=>card(label(r)+" · "+(r.hit?"HIT":"MISS"),
-        sleeper?"DATA DADDY #"+r.dd+" · ESPN #"+r.espn+" → actual "+finish(r):"Overall waiver pick #"+r.rank+" · actual "+finish(r),
+        sleeper?"DATA DADDY #"+r.dd+" · ESPN "+espn(r)+" → actual "+finish(r):"Overall waiver pick #"+r.rank+" · actual "+finish(r),
         (r.actual===null?"Result unavailable":pts(r,r.actual))+(r.status==="verified_inactive"?" · Inactive":""))).join("");
       return;
     }
@@ -112,15 +113,15 @@
         pts(r,r.actual)+(r.projection===null?"":" · "+r.projection.toFixed(2)+" projected")+injury(r))).join("")||"<p>No qualifying hits.</p>";
       return;
     }
-    const isMiss=r=>r.finish!==null&&((r.published_rank!==null&&r.published_rank<=top[r.position]&&r.finish>top[r.position])||(r.finish<=top[r.position]&&(r.published_rank===null||r.published_rank>top[r.position])));
+    const isMiss=r=>(r.finish!==null&&((r.published_rank!==null&&r.published_rank<=top[r.position]&&r.finish>top[r.position])||(r.finish<=top[r.position]&&(r.published_rank===null||r.published_rank>top[r.position]))))||(audit.week===16&&r.published_rank!==null&&r.published_rank<=top[r.position]&&r.finish===null);
     const misses=rows.filter(isMiss);
-    const magnitude=r=>r.kickoff_rank===null?top[r.position]*2-r.finish:Math.abs(r.kickoff_rank-r.finish);
+    const magnitude=r=>r.finish===null?top[r.position]*2-(r.kickoff_rank??top[r.position]):r.kickoff_rank===null?top[r.position]*2-r.finish:Math.abs(r.kickoff_rank-r.finish);
     const ordered=misses.sort((a,b)=>magnitude(b)-magnitude(a)||a.finish-b.finish);
-    const injured=rows.filter(r=>r.in_game_injury&&r.kickoff_rank!==null&&r.actual!==null&&r.projection!==null&&(isMiss(r)||r.actual<r.projection));
+    const injured=rows.filter(r=>r.in_game_injury&&(audit.week===16||(r.kickoff_rank!==null&&r.actual!==null&&r.projection!==null&&(isMiss(r)||r.actual<r.projection))));
     const shown=position==="ALL"?Array.from(new Set([...ordered.slice(0,15),...injured])):Array.from(new Set([...ordered,...injured]));
     note.textContent="Week "+audit.week+" · Biggest positional misses and verified in-game injuries. Injuries are flagged but do not remove results from the accuracy calculation.";
     list.innerHTML=shown.map(r=>card(label(r), "Pregame "+predicted(r)+" → actual "+finish(r),
-      pts(r,r.actual)+(r.projection===null?"":" · "+r.projection.toFixed(2)+" projected")+injury(r))).join("")||"<p>No qualifying misses.</p>";
+      pts(r,r.actual)+(r.projection===null?"":" · "+r.projection.toFixed(2)+" projected")+injury(r)+status(r))).join("")||"<p>No qualifying misses.</p>";
   }
 
   function render() {
@@ -213,13 +214,15 @@
       // Latest completed model-validation report; missing future weeks are not displayed.
       let latest=null, ranking=null;
       for(let week=22;week>=1;week--){
-        if(week===15){
+        if(week===15||week===16){
           try {
-            const response=await fetch("data/2026-week15-completed-audit.json?t="+Date.now(),{cache:"no-store"});
-            if(!response.ok) throw new Error("Completed Week 15 review unavailable");
+            const response=await fetch("data/2026-week"+week+"-completed-audit.json?t="+Date.now(),{cache:"no-store"});
+            if(!response.ok) throw new Error("Completed Week "+week+" review unavailable");
             const audit=await response.json();
-            if(audit.status!=="completed"||audit.week!==15||audit.completed_games!==16||audit.defensive_teams!==32||audit.sleepers.length!==9||audit.waivers.length!==20) throw new Error("Incomplete review");
-            state.week=15; state.reports.completedAudit=audit; state.provisional=false;
+            const expectedSleepers=week===16?11:9;
+            const expectedGroups=[["QB",24],["RB",36],["WR",36],["TE",24],["DST",12]];
+            if(audit.status!=="completed"||audit.week!==week||audit.completed_games!==16||audit.defensive_teams!==32||audit.sleepers?.length!==expectedSleepers||audit.waivers?.length!==20||!Array.isArray(audit.players)||!expectedGroups.every(([p,n])=>audit.metrics?.some(r=>r.position===p&&r.cutoff===n&&Number.isFinite(r.editorial?.rate)))) throw new Error("Incomplete review");
+            state.week=week; state.reports.completedAudit=audit; state.provisional=false;
             const select=root.querySelector("#trackerPosition");
             if(!Array.from(select.options).some(o=>o.value==="DST")){
               const option=document.createElement("option"); option.value="DST"; option.textContent="D/ST"; select.append(option);
@@ -227,7 +230,7 @@
             renderCompletedAuditChart(audit);
             render();
             return;
-          }catch(e){ /* Preserve earlier audit fallback if complete Week 15 report unavailable. */ }
+          }catch(e){ /* Preserve earlier audit fallback if complete report unavailable. */ }
         }
         try { let result; try { result=await load("model-validation/2026-week"+week+"-validation.csv"); } catch(e) { result=await load("model-validation/2026-week"+week+"-provisional-validation.csv"); state.provisional=true; } if(result.length){latest=week;ranking=result;break;} }
         catch(e){if(week===11||week===12||week===13||week===14){try{const rows=await load("projection-model/validation/week"+week+"_preliminary_player_level.csv");if(rows.length){latest=week;ranking=rows;state.preliminaryMatched=true;state.provisional=false;break;}}catch(_){} }continue;}
