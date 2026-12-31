@@ -14,7 +14,7 @@
     "5_1": 3
   },
   "league_high_weighted_opportunities_per_game": 13.0,
-  "generated_at_utc": "2026-12-31T02:22:05.479028+00:00",
+  "generated_at_utc": "2026-12-31T10:27:12.911542+00:00",
   "players": {
     "00-0030061": {
       "player_name": "Zach Ertz",
@@ -306,7 +306,7 @@
       "team": "NYG",
       "games_evaluated": 4,
       "weeks_evaluated": [
-        6,
+        9,
         10,
         11,
         13
@@ -315,8 +315,8 @@
         "20_11": {
           "carries": 0,
           "targets": 0,
-          "team_carries": 9,
-          "team_targets": 13,
+          "team_carries": 8,
+          "team_targets": 10,
           "carry_share": 0.0,
           "target_share": 0.0
         },
@@ -332,7 +332,7 @@
           "carries": 0,
           "targets": 0,
           "team_carries": 7,
-          "team_targets": 5,
+          "team_targets": 3,
           "carry_share": 0.0,
           "target_share": 0.0
         }
@@ -3615,7 +3615,7 @@
           "carries": 0,
           "targets": 0,
           "team_carries": 5,
-          "team_targets": 1,
+          "team_targets": 2,
           "carry_share": 0.0,
           "target_share": 0.0
         },
@@ -6232,9 +6232,9 @@
           "carries": 0,
           "targets": 0,
           "team_carries": 5,
-          "team_targets": 0,
+          "team_targets": 1,
           "carry_share": 0.0,
-          "target_share": null
+          "target_share": 0.0
         }
       },
       "weighted_opportunities": 5,
@@ -9115,7 +9115,7 @@
           "carries": 0,
           "targets": 0,
           "team_carries": 7,
-          "team_targets": 2,
+          "team_targets": 3,
           "carry_share": 0.0,
           "target_share": 0.0
         }
@@ -10895,7 +10895,7 @@
           "carries": 0,
           "targets": 0,
           "team_carries": 15,
-          "team_targets": 8,
+          "team_targets": 9,
           "carry_share": 0.0,
           "target_share": 0.0
         },
@@ -11140,7 +11140,7 @@
           "carries": 0,
           "targets": 0,
           "team_carries": 8,
-          "team_targets": 4,
+          "team_targets": 5,
           "carry_share": 0.0,
           "target_share": 0.0
         },
@@ -11832,7 +11832,7 @@
           "carries": 4,
           "targets": 0,
           "team_carries": 10,
-          "team_targets": 4,
+          "team_targets": 5,
           "carry_share": 0.4,
           "target_share": 0.0
         },
@@ -21969,7 +21969,7 @@
           "carries": 0,
           "targets": 0,
           "team_carries": 1,
-          "team_targets": 6,
+          "team_targets": 7,
           "carry_share": 0.0,
           "target_share": 0.0
         }
