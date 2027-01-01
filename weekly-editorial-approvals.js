@@ -10755,7 +10755,7 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
     "week": 17,
     "approved": true,
     "approved_on": "2026-12-31",
-    "method": "User-approved editorial RB rankings in displayed Winks order from Dec 31 screenshots, except Christian McCaffrey excluded on expected absence and Kaelon Black promoted to RB5. Emari Demercado retained from prior draft as RB48 to fill the vacancy. Bijan Robinson identified from the ATL B. Robinson screenshot row based on his expected return. Original model scores and signal values retained from Week 17 snapshot; PPR estimates pending. Other positions not approved and withheld. WR order approved Dec 31 from the supplied screenshots sorted by Winks (WR1–48); matchup venues follow existing Week 17 RB release for consistency. No PPR estimates assigned pending projection review. TE order approved Dec 31 from the supplied screenshots sorted by Winks (TE1–24); opponent venues retained consistently with RB/WR release; PPR estimates pending. QB order approved Dec 31 from the supplied screenshots sorted by Winks (QB1–24); opponent venues retained consistently with RB/WR/TE release; PPR estimates pending. D/ST remains unapproved.",
+    "method": "User-approved editorial RB rankings in displayed Winks order from Dec 31 screenshots, except Christian McCaffrey excluded on expected absence and Kaelon Black promoted to RB5. Emari Demercado retained from prior draft as RB48 to fill the vacancy. Bijan Robinson identified from the ATL B. Robinson screenshot row based on his expected return. Original model scores and signal values retained from Week 17 snapshot; PPR estimates pending. Other positions not approved and withheld. WR order approved Dec 31 from the supplied screenshots sorted by Winks (WR1–48); matchup venues follow existing Week 17 RB release for consistency. No PPR estimates assigned pending projection review. TE order approved Dec 31 from the supplied screenshots sorted by Winks (TE1–24); opponent venues retained consistently with RB/WR release; PPR estimates pending. QB order approved Dec 31 from the supplied screenshots sorted by Winks (QB1–24); opponent venues retained consistently with RB/WR/TE release; PPR estimates pending. D/ST order approved Dec 31 from supplied screenshots sorted by Winks (DST1–24); matchup venues retained consistently with approved player rankings. Expert-table projection references preserved separately; no D/ST AI model scores or DATA DADDY projected points assigned pending projection review.",
     "source_snapshot_sha": "84807fb510dfd1bbdf42aca6bb832e0793ddab5a",
     "matchup_source": "projection-model/current-live-model-snapshot.csv (Week 17)",
     "sources": {
@@ -14659,7 +14659,464 @@ window.DATA_DADDY_WEEKLY_RELEASES = {
           "model_confidence_score": 39
         }
       ],
-      "DST": []
+      "DST": [
+        {
+          "rank": 1,
+          "name": "San Francisco 49ers",
+          "position": "DST",
+          "player_id": "dst:SF",
+          "team": "SF",
+          "opponent": "vs PHI",
+          "original_ppr": null,
+          "original_model_score": null,
+          "original_position_rank": null,
+          "original_projected_position_rank": null,
+          "model_score": null,
+          "projected_ppr": null,
+          "warning": "Editorial D/ST ranking; model scores and projections unavailable.",
+          "matchup_score": null,
+          "source_projections": {
+            "supplied_expert_table": 9.42
+          }
+        },
+        {
+          "rank": 2,
+          "name": "Buffalo Bills",
+          "position": "DST",
+          "player_id": "dst:BUF",
+          "team": "BUF",
+          "opponent": "@ MIA",
+          "original_ppr": null,
+          "original_model_score": null,
+          "original_position_rank": null,
+          "original_projected_position_rank": null,
+          "model_score": null,
+          "projected_ppr": null,
+          "warning": "Editorial D/ST ranking; model scores and projections unavailable.",
+          "matchup_score": null,
+          "source_projections": {
+            "supplied_expert_table": 8.44
+          }
+        },
+        {
+          "rank": 3,
+          "name": "Minnesota Vikings",
+          "position": "DST",
+          "player_id": "dst:MIN",
+          "team": "MIN",
+          "opponent": "@ NYJ",
+          "original_ppr": null,
+          "original_model_score": null,
+          "original_position_rank": null,
+          "original_projected_position_rank": null,
+          "model_score": null,
+          "projected_ppr": null,
+          "warning": "Editorial D/ST ranking; model scores and projections unavailable.",
+          "matchup_score": null,
+          "source_projections": {
+            "supplied_expert_table": 8
+          }
+        },
+        {
+          "rank": 4,
+          "name": "Denver Broncos",
+          "position": "DST",
+          "player_id": "dst:DEN",
+          "team": "DEN",
+          "opponent": "@ NE",
+          "original_ppr": null,
+          "original_model_score": null,
+          "original_position_rank": null,
+          "original_projected_position_rank": null,
+          "model_score": null,
+          "projected_ppr": null,
+          "warning": "Editorial D/ST ranking; model scores and projections unavailable.",
+          "matchup_score": null,
+          "source_projections": {
+            "supplied_expert_table": 7.68
+          }
+        },
+        {
+          "rank": 5,
+          "name": "Kansas City Chiefs",
+          "position": "DST",
+          "player_id": "dst:KC",
+          "team": "KC",
+          "opponent": "@ LAC",
+          "original_ppr": null,
+          "original_model_score": null,
+          "original_position_rank": null,
+          "original_projected_position_rank": null,
+          "model_score": null,
+          "projected_ppr": null,
+          "warning": "Editorial D/ST ranking; model scores and projections unavailable.",
+          "matchup_score": null,
+          "source_projections": {
+            "supplied_expert_table": 7.61
+          }
+        },
+        {
+          "rank": 6,
+          "name": "Los Angeles Rams",
+          "position": "DST",
+          "player_id": "dst:LAR",
+          "team": "LAR",
+          "opponent": "@ TB",
+          "original_ppr": null,
+          "original_model_score": null,
+          "original_position_rank": null,
+          "original_projected_position_rank": null,
+          "model_score": null,
+          "projected_ppr": null,
+          "warning": "Editorial D/ST ranking; model scores and projections unavailable.",
+          "matchup_score": null,
+          "source_projections": {
+            "supplied_expert_table": 7.18
+          }
+        },
+        {
+          "rank": 7,
+          "name": "Pittsburgh Steelers",
+          "position": "DST",
+          "player_id": "dst:PIT",
+          "team": "PIT",
+          "opponent": "@ TEN",
+          "original_ppr": null,
+          "original_model_score": null,
+          "original_position_rank": null,
+          "original_projected_position_rank": null,
+          "model_score": null,
+          "projected_ppr": null,
+          "warning": "Editorial D/ST ranking; model scores and projections unavailable.",
+          "matchup_score": null,
+          "source_projections": {
+            "supplied_expert_table": 6.5
+          }
+        },
+        {
+          "rank": 8,
+          "name": "Cleveland Browns",
+          "position": "DST",
+          "player_id": "dst:CLE",
+          "team": "CLE",
+          "opponent": "vs IND",
+          "original_ppr": null,
+          "original_model_score": null,
+          "original_position_rank": null,
+          "original_projected_position_rank": null,
+          "model_score": null,
+          "projected_ppr": null,
+          "warning": "Editorial D/ST ranking; model scores and projections unavailable.",
+          "matchup_score": null,
+          "source_projections": {
+            "supplied_expert_table": 7.69
+          }
+        },
+        {
+          "rank": 9,
+          "name": "Las Vegas Raiders",
+          "position": "DST",
+          "player_id": "dst:LV",
+          "team": "LV",
+          "opponent": "@ ARI",
+          "original_ppr": null,
+          "original_model_score": null,
+          "original_position_rank": null,
+          "original_projected_position_rank": null,
+          "model_score": null,
+          "projected_ppr": null,
+          "warning": "Editorial D/ST ranking; model scores and projections unavailable.",
+          "matchup_score": null,
+          "source_projections": {
+            "supplied_expert_table": 6.87
+          }
+        },
+        {
+          "rank": 10,
+          "name": "New Orleans Saints",
+          "position": "DST",
+          "player_id": "dst:NO",
+          "team": "NO",
+          "opponent": "@ ATL",
+          "original_ppr": null,
+          "original_model_score": null,
+          "original_position_rank": null,
+          "original_projected_position_rank": null,
+          "model_score": null,
+          "projected_ppr": null,
+          "warning": "Editorial D/ST ranking; model scores and projections unavailable.",
+          "matchup_score": null,
+          "source_projections": {
+            "supplied_expert_table": 6.24
+          }
+        },
+        {
+          "rank": 11,
+          "name": "Seattle Seahawks",
+          "position": "DST",
+          "player_id": "dst:SEA",
+          "team": "SEA",
+          "opponent": "@ CAR",
+          "original_ppr": null,
+          "original_model_score": null,
+          "original_position_rank": null,
+          "original_projected_position_rank": null,
+          "model_score": null,
+          "projected_ppr": null,
+          "warning": "Editorial D/ST ranking; model scores and projections unavailable.",
+          "matchup_score": null,
+          "source_projections": {
+            "supplied_expert_table": 6.35
+          }
+        },
+        {
+          "rank": 12,
+          "name": "Houston Texans",
+          "position": "DST",
+          "player_id": "dst:HOU",
+          "team": "HOU",
+          "opponent": "@ GB",
+          "original_ppr": null,
+          "original_model_score": null,
+          "original_position_rank": null,
+          "original_projected_position_rank": null,
+          "model_score": null,
+          "projected_ppr": null,
+          "warning": "Editorial D/ST ranking; model scores and projections unavailable.",
+          "matchup_score": null,
+          "source_projections": {
+            "supplied_expert_table": 5.96
+          }
+        },
+        {
+          "rank": 13,
+          "name": "Green Bay Packers",
+          "position": "DST",
+          "player_id": "dst:GB",
+          "team": "GB",
+          "opponent": "vs HOU",
+          "original_ppr": null,
+          "original_model_score": null,
+          "original_position_rank": null,
+          "original_projected_position_rank": null,
+          "model_score": null,
+          "projected_ppr": null,
+          "warning": "Editorial D/ST ranking; model scores and projections unavailable.",
+          "matchup_score": null,
+          "source_projections": {
+            "supplied_expert_table": 6.74
+          }
+        },
+        {
+          "rank": 14,
+          "name": "Indianapolis Colts",
+          "position": "DST",
+          "player_id": "dst:IND",
+          "team": "IND",
+          "opponent": "@ CLE",
+          "original_ppr": null,
+          "original_model_score": null,
+          "original_position_rank": null,
+          "original_projected_position_rank": null,
+          "model_score": null,
+          "projected_ppr": null,
+          "warning": "Editorial D/ST ranking; model scores and projections unavailable.",
+          "matchup_score": null,
+          "source_projections": {
+            "supplied_expert_table": 6.02
+          }
+        },
+        {
+          "rank": 15,
+          "name": "New York Jets",
+          "position": "DST",
+          "player_id": "dst:NYJ",
+          "team": "NYJ",
+          "opponent": "vs MIN",
+          "original_ppr": null,
+          "original_model_score": null,
+          "original_position_rank": null,
+          "original_projected_position_rank": null,
+          "model_score": null,
+          "projected_ppr": null,
+          "warning": "Editorial D/ST ranking; model scores and projections unavailable.",
+          "matchup_score": null,
+          "source_projections": {
+            "supplied_expert_table": 6.2
+          }
+        },
+        {
+          "rank": 16,
+          "name": "Jacksonville Jaguars",
+          "position": "DST",
+          "player_id": "dst:JAX",
+          "team": "JAX",
+          "opponent": "vs WAS",
+          "original_ppr": null,
+          "original_model_score": null,
+          "original_position_rank": null,
+          "original_projected_position_rank": null,
+          "model_score": null,
+          "projected_ppr": null,
+          "warning": "Editorial D/ST ranking; model scores and projections unavailable.",
+          "matchup_score": null,
+          "source_projections": {
+            "supplied_expert_table": 6.71
+          }
+        },
+        {
+          "rank": 17,
+          "name": "New England Patriots",
+          "position": "DST",
+          "player_id": "dst:NE",
+          "team": "NE",
+          "opponent": "vs DEN",
+          "original_ppr": null,
+          "original_model_score": null,
+          "original_position_rank": null,
+          "original_projected_position_rank": null,
+          "model_score": null,
+          "projected_ppr": null,
+          "warning": "Editorial D/ST ranking; model scores and projections unavailable.",
+          "matchup_score": null,
+          "source_projections": {
+            "supplied_expert_table": 5.32
+          }
+        },
+        {
+          "rank": 18,
+          "name": "Carolina Panthers",
+          "position": "DST",
+          "player_id": "dst:CAR",
+          "team": "CAR",
+          "opponent": "vs SEA",
+          "original_ppr": null,
+          "original_model_score": null,
+          "original_position_rank": null,
+          "original_projected_position_rank": null,
+          "model_score": null,
+          "projected_ppr": null,
+          "warning": "Editorial D/ST ranking; model scores and projections unavailable.",
+          "matchup_score": null,
+          "source_projections": {
+            "supplied_expert_table": 5.44
+          }
+        },
+        {
+          "rank": 19,
+          "name": "Tampa Bay Buccaneers",
+          "position": "DST",
+          "player_id": "dst:TB",
+          "team": "TB",
+          "opponent": "vs LAR",
+          "original_ppr": null,
+          "original_model_score": null,
+          "original_position_rank": null,
+          "original_projected_position_rank": null,
+          "model_score": null,
+          "projected_ppr": null,
+          "warning": "Editorial D/ST ranking; model scores and projections unavailable.",
+          "matchup_score": null,
+          "source_projections": {
+            "supplied_expert_table": 5.09
+          }
+        },
+        {
+          "rank": 20,
+          "name": "Cincinnati Bengals",
+          "position": "DST",
+          "player_id": "dst:CIN",
+          "team": "CIN",
+          "opponent": "vs BAL",
+          "original_ppr": null,
+          "original_model_score": null,
+          "original_position_rank": null,
+          "original_projected_position_rank": null,
+          "model_score": null,
+          "projected_ppr": null,
+          "warning": "Editorial D/ST ranking; model scores and projections unavailable.",
+          "matchup_score": null,
+          "source_projections": {
+            "supplied_expert_table": 7.05
+          }
+        },
+        {
+          "rank": 21,
+          "name": "Chicago Bears",
+          "position": "DST",
+          "player_id": "dst:CHI",
+          "team": "CHI",
+          "opponent": "vs DET",
+          "original_ppr": null,
+          "original_model_score": null,
+          "original_position_rank": null,
+          "original_projected_position_rank": null,
+          "model_score": null,
+          "projected_ppr": null,
+          "warning": "Editorial D/ST ranking; model scores and projections unavailable.",
+          "matchup_score": null,
+          "source_projections": {
+            "supplied_expert_table": 6.05
+          }
+        },
+        {
+          "rank": 22,
+          "name": "Tennessee Titans",
+          "position": "DST",
+          "player_id": "dst:TEN",
+          "team": "TEN",
+          "opponent": "vs PIT",
+          "original_ppr": null,
+          "original_model_score": null,
+          "original_position_rank": null,
+          "original_projected_position_rank": null,
+          "model_score": null,
+          "projected_ppr": null,
+          "warning": "Editorial D/ST ranking; model scores and projections unavailable.",
+          "matchup_score": null,
+          "source_projections": {
+            "supplied_expert_table": 5.73
+          }
+        },
+        {
+          "rank": 23,
+          "name": "Dallas Cowboys",
+          "position": "DST",
+          "player_id": "dst:DAL",
+          "team": "DAL",
+          "opponent": "vs NYG",
+          "original_ppr": null,
+          "original_model_score": null,
+          "original_position_rank": null,
+          "original_projected_position_rank": null,
+          "model_score": null,
+          "projected_ppr": null,
+          "warning": "Editorial D/ST ranking; model scores and projections unavailable.",
+          "matchup_score": null,
+          "source_projections": {
+            "supplied_expert_table": 6.44
+          }
+        },
+        {
+          "rank": 24,
+          "name": "Arizona Cardinals",
+          "position": "DST",
+          "player_id": "dst:ARI",
+          "team": "ARI",
+          "opponent": "vs LV",
+          "original_ppr": null,
+          "original_model_score": null,
+          "original_position_rank": null,
+          "original_projected_position_rank": null,
+          "model_score": null,
+          "projected_ppr": null,
+          "warning": "Editorial D/ST ranking; model scores and projections unavailable.",
+          "matchup_score": null,
+          "source_projections": {
+            "supplied_expert_table": 5.71
+          }
+        }
+      ]
     },
     "editorial_adjustments": [
       {
