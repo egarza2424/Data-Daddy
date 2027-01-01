@@ -1,21 +1,13 @@
 {
-  "generated_at_utc": "2027-01-01T01:41:42.709694+00:00",
+  "generated_at_utc": "2027-01-01T08:56:06.665288+00:00",
   "window_days": 8,
   "summary": {
     "verified": 0,
     "unverified": 0,
-    "missing_near_kickoff": 1,
+    "missing_near_kickoff": 0,
     "pending": 15
   },
   "games": [
-    {
-      "game_id": "2026_17_BAL_CIN",
-      "week": 17,
-      "kickoff_utc": "2027-01-01T01:15:00+00:00",
-      "status": "missing_near_kickoff",
-      "official_inactives_verified": false,
-      "source_url": null
-    },
     {
       "game_id": "2026_17_WAS_JAX",
       "week": 17,
